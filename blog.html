@@ -1,0 +1,683 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Journal — Aussie Prime Farms</title>
+  <meta name="description" content="Insights on Australian agriculture, investing, and rural property from the Aussie Prime Farms team.">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="The Journal — Aussie Prime Farms">
+  <meta property="og:description" content="Insights on Australian agriculture, investing, and rural property from the Aussie Prime Farms team.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://aussieprimefarms.com.au/blog.html">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1625246333195-78d9c38ad449?w=1200">
+  <meta property="og:site_name" content="Aussie Prime Farms">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="The Journal — Aussie Prime Farms">
+  <meta name="twitter:description" content="Insights on Australian agriculture, investing, and rural property from the Aussie Prime Farms team.">
+  <meta name="twitter:image" content="https://images.unsplash.com/photo-1625246333195-78d9c38ad449?w=1200">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'><circle cx='20' cy='20' r='20' fill='%232D5016'/><path d='M20 8 C20 8 10 14 10 22 C10 28 14.5 33 20 33 C25.5 33 30 28 30 22 C30 14 20 8 20 8Z' fill='%238FAF6A'/><path d='M20 12 C20 12 16 20 20 28' stroke='%232D5016' stroke-width='1.5' stroke-linecap='round'/></svg>">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="css/styles.css">
+
+  <style>
+    /* ── Blog-specific styles ── */
+
+    /* Category pills */
+    .category-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      justify-content: center;
+    }
+    .pill {
+      padding: 9px 22px;
+      border-radius: 50px;
+      border: 2px solid #2D5016;
+      background: transparent;
+      color: #2D5016;
+      font-family: 'Inter', sans-serif;
+      font-size: 0.875rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.25s ease;
+    }
+    .pill:hover,
+    .pill.active {
+      background: #2D5016;
+      color: #FAF8F3;
+    }
+
+    /* Page hero – straw bg */
+    .blog-hero {
+      background: #FAF8F3;
+      padding: 160px 0 80px;
+      text-align: center;
+    }
+    .blog-hero .eyebrow {
+      display: inline-block;
+      color: #C8960C;
+      font-family: 'Inter', sans-serif;
+      font-size: 0.8rem;
+      font-weight: 700;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      margin-bottom: 16px;
+    }
+    .blog-hero h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(2.2rem, 5vw, 3.4rem);
+      color: #1a1a1a;
+      margin: 0 0 16px;
+      line-height: 1.2;
+    }
+    .blog-hero p {
+      font-family: 'Inter', sans-serif;
+      font-size: 1.1rem;
+      color: #555;
+      max-width: 540px;
+      margin: 0 auto;
+    }
+
+    /* Featured article */
+    .blog-featured-section {
+      background: #fff;
+      padding: 0 0 80px;
+    }
+    .blog-featured {
+      position: relative;
+      border-radius: 16px;
+      overflow: hidden;
+      min-height: 440px;
+      display: flex;
+      align-items: flex-end;
+      background-size: cover;
+      background-position: center;
+    }
+    .blog-featured-overlay {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(to top, rgba(0,0,0,0.82) 0%, rgba(0,0,0,0.35) 60%, rgba(0,0,0,0.05) 100%);
+    }
+    .blog-featured-content {
+      position: relative;
+      z-index: 2;
+      padding: 48px 48px 48px;
+      max-width: 700px;
+    }
+    .blog-featured-content h3 {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(1.5rem, 3vw, 2rem);
+      color: #fff;
+      margin: 12px 0 16px;
+      line-height: 1.3;
+    }
+    .blog-featured-content p {
+      font-family: 'Inter', sans-serif;
+      font-size: 0.975rem;
+      color: rgba(255,255,255,0.85);
+      line-height: 1.7;
+      margin-bottom: 24px;
+    }
+    .blog-meta {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-bottom: 12px;
+    }
+    .blog-meta span {
+      font-family: 'Inter', sans-serif;
+      font-size: 0.8rem;
+      color: rgba(255,255,255,0.7);
+    }
+    .blog-meta span.sep {
+      width: 4px;
+      height: 4px;
+      border-radius: 50%;
+      background: rgba(255,255,255,0.4);
+      flex-shrink: 0;
+    }
+
+    /* Tags */
+    .tag-green {
+      display: inline-block;
+      padding: 4px 12px;
+      border-radius: 4px;
+      background: rgba(45,80,22,0.85);
+      color: #fff;
+      font-family: 'Inter', sans-serif;
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+    .tag-gold {
+      display: inline-block;
+      padding: 4px 12px;
+      border-radius: 4px;
+      background: rgba(200,150,12,0.9);
+      color: #fff;
+      font-family: 'Inter', sans-serif;
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+    /* Card tags (non-overlay) */
+    .blog-card .tag-green,
+    .blog-card .tag-gold {
+      background: #2D5016;
+    }
+    .blog-card .tag-gold {
+      background: #C8960C;
+    }
+
+    /* Blog grid section */
+    .blog-grid-section {
+      background: #FAF8F3;
+      padding: 80px 0;
+    }
+
+    /* Blog card */
+    .blog-card {
+      background: #fff;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+    }
+    .blog-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 8px 32px rgba(0,0,0,0.12);
+    }
+    .blog-card-img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+      display: block;
+    }
+    .blog-card-body {
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+    }
+    .blog-card-meta {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 12px;
+      flex-wrap: wrap;
+    }
+    .blog-card-meta-text {
+      font-family: 'Inter', sans-serif;
+      font-size: 0.78rem;
+      color: #888;
+    }
+    .blog-card h3 {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.15rem;
+      color: #1a1a1a;
+      line-height: 1.4;
+      margin: 0 0 12px;
+    }
+    .blog-card p {
+      font-family: 'Inter', sans-serif;
+      font-size: 0.875rem;
+      color: #555;
+      line-height: 1.7;
+      flex: 1;
+      margin: 0 0 20px;
+    }
+    .read-more {
+      font-family: 'Inter', sans-serif;
+      font-size: 0.875rem;
+      font-weight: 600;
+      color: #2D5016;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: gap 0.2s ease;
+    }
+    .read-more:hover {
+      gap: 10px;
+    }
+    .read-more::after {
+      content: '→';
+    }
+
+    /* Grid 3 */
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 28px;
+    }
+    @media (max-width: 900px) {
+      .grid-3 {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+    @media (max-width: 600px) {
+      .grid-3 {
+        grid-template-columns: 1fr;
+      }
+      .blog-featured-content {
+        padding: 28px 24px;
+      }
+    }
+
+    /* Email signup banner */
+    .email-banner {
+      background: #2D5016;
+      padding: 80px 0;
+      text-align: center;
+    }
+    .email-banner h2 {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(1.8rem, 4vw, 2.6rem);
+      color: #fff;
+      margin: 0 0 14px;
+    }
+    .email-banner > .container > p {
+      font-family: 'Inter', sans-serif;
+      font-size: 1rem;
+      color: rgba(255,255,255,0.8);
+      margin: 0 0 36px;
+    }
+    .email-banner input::placeholder {
+      color: rgba(255,255,255,0.55);
+    }
+    .email-banner input:focus {
+      border-color: rgba(255,255,255,0.6) !important;
+    }
+
+    /* ── Nav overrides for active state ── */
+    .nav-link.active {
+      color: #2D5016;
+      font-weight: 600;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ══════════════════════════════════
+       NAV
+  ══════════════════════════════════ -->
+  <nav class="nav" id="mainNav">
+    <div class="nav-container">
+      <a href="index.html" class="nav-logo">
+        <svg class="nav-logo-mark" viewBox="0 0 40 40" fill="none">
+          <circle cx="20" cy="20" r="20" fill="#2D5016"/>
+          <path d="M20 8 C20 8 10 14 10 22 C10 28 14.5 33 20 33 C25.5 33 30 28 30 22 C30 14 20 8 20 8Z" fill="#8FAF6A"/>
+          <path d="M20 12 C20 12 16 20 20 28" stroke="#2D5016" stroke-width="1.5" stroke-linecap="round"/>
+        </svg>
+        <span class="nav-logo-text">Aussie Prime Farms</span>
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="about.html" class="nav-link">About</a></li>
+        <li><a href="invest.html" class="nav-link">Invest</a></li>
+        <li><a href="blog.html" class="nav-link active">Blog</a></li>
+        <li><a href="contact.html" class="nav-link">Contact</a></li>
+      </ul>
+
+      <a href="get-started.html" class="btn btn-primary nav-cta">Start Investing</a>
+
+      <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+
+    <!-- Mobile menu -->
+    <div class="mobile-menu" id="mobileMenu">
+      <ul class="mobile-nav-links">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="about.html" class="nav-link">About</a></li>
+        <li><a href="invest.html" class="nav-link">Invest</a></li>
+        <li><a href="blog.html" class="nav-link active">Blog</a></li>
+        <li><a href="contact.html" class="nav-link">Contact</a></li>
+      </ul>
+      <a href="get-started.html" class="btn btn-primary" style="margin-top:16px;display:inline-block;">Start Investing</a>
+    </div>
+  </nav>
+
+  <!-- ══════════════════════════════════
+       SECTION 1 — PAGE HERO
+  ══════════════════════════════════ -->
+  <section class="blog-hero">
+    <div class="container">
+      <span class="eyebrow">Knowledge Hub</span>
+      <h1>The Aussie Prime Farms Journal</h1>
+      <p>Insights on Australian agriculture, investing, and rural property</p>
+
+      <div class="category-pills" style="margin-top:32px;">
+        <button class="pill active" data-category="all">All</button>
+        <button class="pill" data-category="investment">Investment</button>
+        <button class="pill" data-category="market">Market Trends</button>
+        <button class="pill" data-category="farming">Farm Insights</button>
+        <button class="pill" data-category="coownership">Co-Ownership</button>
+        <button class="pill" data-category="returns">Returns</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════
+       SECTION 2 — FEATURED ARTICLE
+  ══════════════════════════════════ -->
+  <section class="blog-featured-section">
+    <div class="container">
+      <div
+        class="blog-featured"
+        style="background-image: url('https://images.unsplash.com/photo-1625246333195-78d9c38ad449?w=1400');"
+      >
+        <div class="blog-featured-overlay"></div>
+        <div class="blog-featured-content">
+          <div class="blog-meta">
+            <span class="tag-green">Investment Strategy</span>
+            <span class="sep"></span>
+            <span>March 2025</span>
+            <span class="sep"></span>
+            <span>8 min read</span>
+          </div>
+          <h3>Why Australian Farmland Is the Investment Opportunity Most Australians Are Missing</h3>
+          <p>While property markets fluctuate and equities remain volatile, Australian agricultural land has quietly delivered consistent returns for over a decade — yet fewer than 2% of Australian investors hold any agricultural assets.</p>
+          <a href="#" class="btn btn-gold">Read Article</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════
+       SECTION 3 — BLOG GRID
+  ══════════════════════════════════ -->
+  <section class="blog-grid-section">
+    <div class="container">
+      <h2 style="text-align:center;margin-bottom:48px;font-family:'Playfair Display',serif;font-size:clamp(1.8rem,4vw,2.4rem);color:#1a1a1a;">More from the Journal</h2>
+
+      <div class="grid-3">
+
+        <!-- Article 1 -->
+        <article class="blog-card" data-category="market">
+          <img
+            class="blog-card-img"
+            src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=800"
+            alt="Australian farmland at golden hour"
+            loading="lazy"
+          >
+          <div class="blog-card-body">
+            <div class="blog-card-meta">
+              <span class="tag-green">Market Trends</span>
+              <span class="blog-card-meta-text">February 2025 &middot; 5 min read</span>
+            </div>
+            <h3>The Rise of Agri-Investment in Australia</h3>
+            <p>Institutional investors have quietly been increasing agricultural allocations for years. Now, co-ownership platforms are opening the same opportunities to everyday Australians.</p>
+            <a href="#" class="read-more">Read article</a>
+          </div>
+        </article>
+
+        <!-- Article 2 -->
+        <article class="blog-card" data-category="investment">
+          <img
+            class="blog-card-img"
+            src="https://images.unsplash.com/photo-1548550023-2bdb3c5beed7?w=800"
+            alt="Cattle on an Australian farm"
+            loading="lazy"
+          >
+          <div class="blog-card-body">
+            <div class="blog-card-meta">
+              <span class="tag-gold">Investment Guide</span>
+              <span class="blog-card-meta-text">January 2025 &middot; 6 min read</span>
+            </div>
+            <h3>Cattle vs Cropping: Which Farm Type Suits Your Portfolio?</h3>
+            <p>Understanding the different return profiles, seasonal risks, and capital requirements of cattle stations versus cropping farms is essential for making the right investment decision.</p>
+            <a href="#" class="read-more">Read article</a>
+          </div>
+        </article>
+
+        <!-- Article 3 -->
+        <article class="blog-card" data-category="coownership">
+          <img
+            class="blog-card-img"
+            src="https://images.unsplash.com/photo-1570042225831-d98fa7577f1e?w=800"
+            alt="Australian rural landscape"
+            loading="lazy"
+          >
+          <div class="blog-card-body">
+            <div class="blog-card-meta">
+              <span class="tag-green">Co-Ownership</span>
+              <span class="blog-card-meta-text">December 2024 &middot; 4 min read</span>
+            </div>
+            <h3>How Co-Ownership Is Democratising Australian Land Ownership</h3>
+            <p>For the first time in history, everyday Australians can access the same asset class that has traditionally been reserved for wealthy farming families and institutional investors.</p>
+            <a href="#" class="read-more">Read article</a>
+          </div>
+        </article>
+
+        <!-- Article 4 -->
+        <article class="blog-card" data-category="returns">
+          <img
+            class="blog-card-img"
+            src="https://images.unsplash.com/photo-1464226184884-fa280b87c399?w=800"
+            alt="Crops growing in a field"
+            loading="lazy"
+          >
+          <div class="blog-card-body">
+            <div class="blog-card-meta">
+              <span class="tag-gold">Returns</span>
+              <span class="blog-card-meta-text">November 2024 &middot; 7 min read</span>
+            </div>
+            <h3>Understanding Quarterly Farm Returns: A Simple Guide</h3>
+            <p>Farm investment returns come from two sources: operational distributions and land appreciation. Here's exactly how we calculate and pay your quarterly income.</p>
+            <a href="#" class="read-more">Read article</a>
+          </div>
+        </article>
+
+        <!-- Article 5 -->
+        <article class="blog-card" data-category="farming">
+          <img
+            class="blog-card-img"
+            src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=800"
+            alt="Australian outback landscape"
+            loading="lazy"
+          >
+          <div class="blog-card-body">
+            <div class="blog-card-meta">
+              <span class="tag-green">Farm Insights</span>
+              <span class="blog-card-meta-text">October 2024 &middot; 5 min read</span>
+            </div>
+            <h3>Australia's Drought-Resilient Farming Strategies</h3>
+            <p>With climate variability a growing concern, we explore the rotational grazing, water harvesting and soil management techniques our farm managers use to protect productivity.</p>
+            <a href="#" class="read-more">Read article</a>
+          </div>
+        </article>
+
+        <!-- Article 6 -->
+        <article class="blog-card" data-category="market">
+          <img
+            class="blog-card-img"
+            src="https://images.unsplash.com/photo-1601995163168-0894a017d6d1?w=800"
+            alt="Aerial view of farmland"
+            loading="lazy"
+          >
+          <div class="blog-card-body">
+            <div class="blog-card-meta">
+              <span class="tag-green">Market Analysis</span>
+              <span class="blog-card-meta-text">September 2024 &middot; 6 min read</span>
+            </div>
+            <h3>What the ABARES Outlook Means for Agricultural Investors</h3>
+            <p>The latest ABARES Agricultural Commodities report reveals strong fundamentals for Australian farm investment. We break down what the data means for co-investors.</p>
+            <a href="#" class="read-more">Read article</a>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════
+       SECTION 4 — EMAIL SIGNUP BANNER
+  ══════════════════════════════════ -->
+  <section class="email-banner">
+    <div class="container">
+      <h2>Get the Journal Delivered to Your Inbox</h2>
+      <p>Weekly insights on Australian agriculture and investment, free.</p>
+
+      <form data-email-form style="display:flex;gap:12px;max-width:580px;margin:0 auto;flex-wrap:wrap;">
+        <input
+          type="text"
+          placeholder="Your name"
+          style="flex:1;min-width:160px;padding:14px 20px;border-radius:8px;border:2px solid rgba(255,255,255,.2);background:rgba(255,255,255,.1);color:white;font-size:.95rem;outline:none;"
+          required
+        >
+        <input
+          type="email"
+          placeholder="Email address"
+          style="flex:1.5;min-width:200px;padding:14px 20px;border-radius:8px;border:2px solid rgba(255,255,255,.2);background:rgba(255,255,255,.1);color:white;font-size:.95rem;outline:none;"
+          required
+        >
+        <button type="submit" class="btn btn-gold">Subscribe &rarr;</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════
+       FOOTER
+  ══════════════════════════════════ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+
+        <!-- Col 1: Brand -->
+        <div class="footer-col footer-brand">
+          <a href="index.html" class="footer-logo">
+            <svg class="nav-logo-mark" viewBox="0 0 40 40" fill="none">
+              <circle cx="20" cy="20" r="20" fill="#2D5016"/>
+              <path d="M20 8 C20 8 10 14 10 22 C10 28 14.5 33 20 33 C25.5 33 30 28 30 22 C30 14 20 8 20 8Z" fill="#8FAF6A"/>
+              <path d="M20 12 C20 12 16 20 20 28" stroke="#2D5016" stroke-width="1.5" stroke-linecap="round"/>
+            </svg>
+            <span class="footer-logo-text">Aussie Prime Farms</span>
+          </a>
+          <p class="footer-tagline">Own the Land That Feeds a Nation</p>
+          <p class="footer-brand-desc">Aussie Prime Farms connects everyday Australians with premium agricultural land investments through transparent co-ownership structures. Build lasting wealth backed by real land, real produce, and real returns.</p>
+          <div class="footer-socials">
+            <a href="#" class="social-icon" aria-label="LinkedIn">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+            </a>
+            <a href="#" class="social-icon" aria-label="Facebook">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+            </a>
+            <a href="#" class="social-icon" aria-label="X (Twitter)">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+            </a>
+            <a href="#" class="social-icon" aria-label="Instagram">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Col 2: Quick Links -->
+        <div class="footer-col">
+          <h5 class="footer-heading">Quick Links</h5>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="invest.html">How to Invest</a></li>
+            <li><a href="blog.html">The Journal</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+            <li><a href="get-started.html">Start Investing</a></li>
+            <li><a href="book-call.html">Book a Call</a></li>
+            <li><a href="download-guide.html">Download the Guide</a></li>
+          </ul>
+        </div>
+
+        <!-- Col 3: Contact + Newsletter -->
+        <div class="footer-col">
+          <h5 class="footer-heading">Contact</h5>
+          <ul class="footer-contact-list">
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81 19.79 19.79 0 01.22 1.18 2 2 0 012.22 0h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L6.91 7.91a16 16 0 006.18 6.18l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 14.92z"/></svg>
+              <a href="tel:1800277743">1800 APF FARM</a>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              <a href="mailto:invest@aussieprimefarms.com.au">invest@aussieprimefarms.com.au</a>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              <span>Level 12, 1 Eagle Street<br>Brisbane QLD 4000</span>
+            </li>
+          </ul>
+
+          <h5 class="footer-heading" style="margin-top:28px;">Stay Informed</h5>
+          <form class="footer-newsletter" data-newsletter-form>
+            <input type="email" placeholder="Your email address" required>
+            <button type="submit" class="btn btn-gold" style="padding:12px 20px;font-size:0.85rem;">Subscribe</button>
+          </form>
+        </div>
+
+      </div><!-- /footer-grid -->
+
+      <!-- Footer bottom -->
+      <div class="footer-bottom">
+        <div class="footer-bottom-left">
+          <p>ABN 12 345 678 901 &nbsp;&bull;&nbsp; &copy; 2025 Aussie Prime Farms Pty Ltd. All rights reserved.</p>
+        </div>
+        <div class="footer-bottom-right">
+          <a href="privacy.html">Privacy Policy</a>
+          <a href="terms.html">Terms of Use</a>
+          <a href="disclaimer.html">Disclaimer</a>
+        </div>
+      </div>
+
+      <!-- Disclaimer -->
+      <div class="footer-disclaimer">
+        <p>Aussie Prime Farms Pty Ltd (ABN 12 345 678 901) provides general information only and does not hold an Australian Financial Services Licence (AFSL). Nothing on this website constitutes financial product advice, a recommendation, or an offer to invest. Past performance is not a reliable indicator of future performance. You should consider seeking independent legal, financial, and taxation advice before making any investment decision. Investment in agricultural assets carries risk, including the possible loss of capital. This website is intended for Australian residents only.</p>
+      </div>
+
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+
+  <script>
+    // Category pill filter
+    (function () {
+      const pills = document.querySelectorAll('.pill[data-category]');
+      const cards = document.querySelectorAll('.blog-card[data-category]');
+
+      pills.forEach(function (pill) {
+        pill.addEventListener('click', function () {
+          // Update active pill
+          pills.forEach(function (p) { p.classList.remove('active'); });
+          pill.classList.add('active');
+
+          var selected = pill.getAttribute('data-category');
+
+          cards.forEach(function (card) {
+            if (selected === 'all' || card.getAttribute('data-category') === selected) {
+              card.style.display = 'flex';
+            } else {
+              card.style.display = 'none';
+            }
+          });
+        });
+      });
+    })();
+  </script>
+
+</body>
+</html>

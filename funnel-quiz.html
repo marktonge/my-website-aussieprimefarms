@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>What Type of Farm Investor Are You? — Aussie Prime Farms</title>
+  <meta name="description" content="Take our 2-minute investor quiz to get personalised Australian farm investment recommendations matched to your goals.">
+  <meta property="og:title" content="What Type of Farm Investor Are You? — Aussie Prime Farms">
+  <meta property="og:description" content="4 quick questions. Personalised farm investment matches. Free.">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=1200">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌿</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,900;1,400;1,700&family=Lato:wght@300;400;700;900&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- Trust Bar -->
+  <div class="trust-bar">
+    Takes just <span>2 minutes</span> · Personalised farm investment matches · Completely free
+  </div>
+
+  <!-- Funnel Nav -->
+  <nav class="funnel-nav">
+    <div class="container">
+      <a href="index.html" style="display:flex;align-items:center;gap:10px;text-decoration:none;">
+        <svg width="36" height="36" viewBox="0 0 40 40" fill="none">
+          <circle cx="20" cy="20" r="20" fill="#2D5016"/>
+          <path d="M20 8 C20 8 10 14 10 22 C10 28 14.5 33 20 33 C25.5 33 30 28 30 22 C30 14 20 8 20 8Z" fill="#8FAF6A"/>
+          <path d="M20 12 C20 12 16 20 20 28" stroke="#2D5016" stroke-width="1.5" stroke-linecap="round"/>
+          <path d="M20 20 C20 20 15 18 13 15" stroke="#2D5016" stroke-width="1" stroke-linecap="round"/>
+          <path d="M20 23 C20 23 25 21 27 18" stroke="#2D5016" stroke-width="1" stroke-linecap="round"/>
+        </svg>
+        <span style="font-family:var(--font-heading);font-size:1.1rem;font-weight:700;color:var(--green-deep);">Aussie Prime Farms</span>
+      </a>
+      <a href="contact.html" style="font-family:var(--font-sub);font-size:.85rem;color:var(--gray-text);">Need help? 1800 000 000</a>
+    </div>
+  </nav>
+
+  <!-- Main -->
+  <section style="background:var(--bg);padding:72px 0 96px;">
+    <div class="container">
+
+      <!-- Header -->
+      <div style="text-align:center;margin-bottom:48px;">
+        <div style="font-family:var(--font-sub);font-size:.85rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--gold);margin-bottom:12px;">Investor Quiz</div>
+        <h1 style="font-size:clamp(1.8rem,4vw,2.8rem);max-width:620px;margin:0 auto 16px;">What Type of Farm Investor Are You?</h1>
+        <p style="font-size:1.05rem;max-width:480px;margin:0 auto;color:var(--gray-text);">Answer 4 quick questions to receive personalised Australian farm investment recommendations.</p>
+      </div>
+
+      <!-- Quiz Wrapper -->
+      <div class="quiz-wrap" id="quiz-wrap">
+
+        <!-- Progress Bar -->
+        <div class="quiz-progress">
+          <div class="quiz-progress-fill" id="quiz-progress-fill" style="width:0%"></div>
+        </div>
+
+        <!-- Step Counter -->
+        <div style="text-align:center;font-family:var(--font-sub);font-size:.875rem;color:var(--gray-text);margin-bottom:36px;" id="quiz-step-counter">Question 1 of 4</div>
+
+        <!-- Q1 -->
+        <div class="quiz-step active" id="quiz-step-1" data-step="1">
+          <p class="quiz-question">What best describes your investment goal?</p>
+          <div class="quiz-options">
+            <button class="quiz-option" data-answer="A">
+              <div class="quiz-option-letter">A</div>
+              Regular passive income from quarterly distributions
+            </button>
+            <button class="quiz-option" data-answer="B">
+              <div class="quiz-option-letter">B</div>
+              Long-term capital growth through land appreciation
+            </button>
+            <button class="quiz-option" data-answer="C">
+              <div class="quiz-option-letter">C</div>
+              Diversifying my portfolio with real assets
+            </button>
+            <button class="quiz-option" data-answer="D">
+              <div class="quiz-option-letter">D</div>
+              All of the above — income, growth &amp; diversification
+            </button>
+          </div>
+        </div>
+
+        <!-- Q2 -->
+        <div class="quiz-step" id="quiz-step-2" data-step="2">
+          <p class="quiz-question">What is your investment budget?</p>
+          <div class="quiz-options">
+            <button class="quiz-option" data-answer="A">
+              <div class="quiz-option-letter">A</div>
+              $25,000 – $50,000
+            </button>
+            <button class="quiz-option" data-answer="B">
+              <div class="quiz-option-letter">B</div>
+              $50,000 – $100,000
+            </button>
+            <button class="quiz-option" data-answer="C">
+              <div class="quiz-option-letter">C</div>
+              $100,000 – $250,000
+            </button>
+            <button class="quiz-option" data-answer="D">
+              <div class="quiz-option-letter">D</div>
+              $250,000+
+            </button>
+          </div>
+        </div>
+
+        <!-- Q3 -->
+        <div class="quiz-step" id="quiz-step-3" data-step="3">
+          <p class="quiz-question">What type of farming interests you most?</p>
+          <div class="quiz-options">
+            <button class="quiz-option" data-answer="A">
+              <div class="quiz-option-letter">A</div>
+              🐄 Beef Cattle Stations
+            </button>
+            <button class="quiz-option" data-answer="B">
+              <div class="quiz-option-letter">B</div>
+              🌾 Cropping and Grains
+            </button>
+            <button class="quiz-option" data-answer="C">
+              <div class="quiz-option-letter">C</div>
+              🚜 Mixed Farming
+            </button>
+            <button class="quiz-option" data-answer="D">
+              <div class="quiz-option-letter">D</div>
+              🤷 No preference — show me the best returns
+            </button>
+          </div>
+        </div>
+
+        <!-- Q4 -->
+        <div class="quiz-step" id="quiz-step-4" data-step="4">
+          <p class="quiz-question">What is your preferred investment term?</p>
+          <div class="quiz-options">
+            <button class="quiz-option" data-answer="A">
+              <div class="quiz-option-letter">A</div>
+              3 Years — shorter commitment
+            </button>
+            <button class="quiz-option" data-answer="B">
+              <div class="quiz-option-letter">B</div>
+              5 Years — balanced approach
+            </button>
+            <button class="quiz-option" data-answer="C">
+              <div class="quiz-option-letter">C</div>
+              7–10 Years — maximise growth
+            </button>
+            <button class="quiz-option" data-answer="D">
+              <div class="quiz-option-letter">D</div>
+              Flexible — I want options
+            </button>
+          </div>
+        </div>
+
+        <!-- Results -->
+        <div class="quiz-step" id="quiz-step-result">
+          <div class="quiz-results">
+            <div style="font-family:var(--font-sub);font-size:.85rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--gold);margin-bottom:12px;">Your Result</div>
+            <h2 style="margin-bottom:8px;">You're a <span id="result-match-title" style="color:var(--green-deep);">Mixed Farming Investor</span></h2>
+            <p style="color:var(--gray-text);margin-bottom:36px;">Here's your personalised property match based on your answers.</p>
+
+            <!-- Result card -->
+            <div class="result-match" style="display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:center;margin-bottom:40px;text-align:left;">
+              <div>
+                <div style="font-family:var(--font-sub);font-size:.75rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--gold);margin-bottom:10px;">Your Match</div>
+                <h3 id="result-match-title-2" style="color:white;font-size:1.3rem;margin-bottom:12px;">Mixed Farming Investor</h3>
+                <p id="result-match-desc" style="color:rgba(255,255,255,.82);font-size:.9rem;line-height:1.7;margin-bottom:20px;">You want the best of all worlds — diversified income streams, capital growth, and resilience across market cycles.</p>
+                <div style="display:flex;flex-direction:column;gap:10px;">
+                  <div style="display:flex;justify-content:space-between;padding-bottom:8px;border-bottom:1px solid rgba(255,255,255,.1);">
+                    <span style="color:rgba(255,255,255,.6);font-size:.85rem;font-family:var(--font-sub);">Best Match Property</span>
+                    <span style="color:white;font-weight:700;font-size:.85rem;font-family:var(--font-sub);" id="result-match-property">Kimberley Downs, WA</span>
+                  </div>
+                  <div style="display:flex;justify-content:space-between;">
+                    <span style="color:rgba(255,255,255,.6);font-size:.85rem;font-family:var(--font-sub);">Target Annual Return</span>
+                    <span style="color:var(--gold);font-weight:700;font-size:1rem;font-family:var(--font-heading);" id="result-match-return">13–16% p.a.</span>
+                  </div>
+                </div>
+              </div>
+              <div>
+                <img id="result-match-image"
+                     src="https://images.unsplash.com/photo-1464226184884-fa280b87c399?w=600"
+                     alt="Matched farm property"
+                     style="width:100%;height:220px;object-fit:cover;border-radius:12px;box-shadow:0 8px 32px rgba(0,0,0,.3);"
+                     loading="lazy">
+              </div>
+            </div>
+
+            <!-- Lead capture form -->
+            <div class="funnel-form-card" data-form-wrap style="text-align:left;max-width:600px;margin:0 auto;">
+              <h3 style="margin-bottom:6px;">Get Your Personalised Property Matches</h3>
+              <p style="font-size:.9rem;color:var(--gray-text);margin-bottom:24px;">We'll email you properties perfectly matched to your investment profile — free, no obligation.</p>
+
+              <form data-form action="#">
+                <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;">
+                  <div class="form-group">
+                    <label class="form-label">Full Name *</label>
+                    <input class="form-input" type="text" required placeholder="Jane Smith">
+                  </div>
+                  <div class="form-group">
+                    <label class="form-label">Email Address *</label>
+                    <input class="form-input" type="email" required placeholder="jane@example.com">
+                  </div>
+                </div>
+                <div class="form-group">
+                  <label class="form-label">Phone Number</label>
+                  <input class="form-input" type="tel" placeholder="0400 000 000">
+                </div>
+                <button type="submit" class="btn btn-gold btn-full btn-lg">Send My Matches →</button>
+                <p class="privacy-note" style="margin-top:10px;">🔒 No spam. Unsubscribe any time.</p>
+              </form>
+
+              <div class="success-message">
+                <div class="success-icon">🎯</div>
+                <h3 style="color:var(--green-deep);">Matches Sent!</h3>
+                <p>Check your inbox for your personalised farm investment matches. Our investor relations team may also reach out to help you explore your options.</p>
+                <div style="display:flex;gap:12px;justify-content:center;margin-top:24px;flex-wrap:wrap;">
+                  <a href="invest.html" class="btn btn-green">Browse All Properties →</a>
+                  <a href="funnel-consultation.html" class="btn btn-outline-gold">Book a Free Call</a>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Minimal Footer -->
+  <footer style="background:#1a2e0a;padding:32px 0;text-align:center;">
+    <div class="container">
+      <p style="color:rgba(255,255,255,.5);font-size:.8rem;margin-bottom:8px;">© 2025 Aussie Prime Farms · ABN: 00 000 000 000</p>
+      <p style="color:rgba(255,255,255,.35);font-size:.75rem;max-width:600px;margin:0 auto;">This is not financial advice. Quiz results are illustrative suggestions only. Investing in agricultural properties involves risk. Please read the PDS and seek independent financial advice before investing.</p>
+      <div style="margin-top:16px;display:flex;gap:24px;justify-content:center;flex-wrap:wrap;">
+        <a href="#" style="color:rgba(255,255,255,.4);font-size:.8rem;">Privacy Policy</a>
+        <a href="#" style="color:rgba(255,255,255,.4);font-size:.8rem;">Terms of Use</a>
+        <a href="contact.html" style="color:rgba(255,255,255,.4);font-size:.8rem;">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script>
+    // Update step counter when quiz progresses
+    document.addEventListener('DOMContentLoaded', () => {
+      const counter = document.getElementById('quiz-step-counter');
+      const quizWrap = document.getElementById('quiz-wrap');
+      if (!counter || !quizWrap) return;
+      const observer = new MutationObserver(() => {
+        const active = quizWrap.querySelector('.quiz-step.active');
+        if (!active) return;
+        if (active.dataset.step) {
+          counter.textContent = 'Question ' + active.dataset.step + ' of 4';
+          counter.style.display = '';
+        } else {
+          counter.style.display = 'none';
+        }
+      });
+      observer.observe(quizWrap, { subtree: true, attributeFilter: ['class'] });
+    });
+  </script>
+</body>
+</html>

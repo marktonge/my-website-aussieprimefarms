@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Book a Free Consultation — Aussie Prime Farms</title>
+  <meta name="description" content="Speak directly with an Australian agricultural investment specialist. Book your free 30-minute consultation today — no obligation.">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'><circle cx='20' cy='20' r='20' fill='%232D5016'/><path d='M20 8 C20 8 10 14 10 22 C10 28 14.5 33 20 33 C25.5 33 30 28 30 22 C30 14 20 8 20 8Z' fill='%238FAF6A'/><path d='M20 12 C20 12 16 20 20 28' stroke='%232D5016' stroke-width='1.5' stroke-linecap='round'/></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <style>
+    /* Funnel-specific styles */
+    .funnel-nav {
+      background: white;
+      border-bottom: 1px solid rgba(0,0,0,.08);
+      padding: 16px 0;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+    .funnel-nav .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+    .funnel-nav .nav-logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+    }
+    .funnel-nav .nav-logo span {
+      font-family: var(--font-heading);
+      font-size: 1.15rem;
+      color: var(--green-deep);
+      font-weight: 600;
+    }
+    .funnel-nav .nav-phone {
+      font-family: var(--font-sub);
+      font-size: .875rem;
+      color: var(--charcoal);
+      font-weight: 500;
+    }
+    .funnel-nav .nav-phone a {
+      color: var(--green-deep);
+      font-weight: 700;
+      text-decoration: none;
+    }
+
+    /* Time picker */
+    .time-picker {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .time-slot {
+      padding: 8px 14px;
+      border: 1.5px solid rgba(45,80,22,.2);
+      border-radius: 8px;
+      font-family: var(--font-sub);
+      font-size: .8rem;
+      font-weight: 600;
+      color: var(--green-deep);
+      cursor: pointer;
+      transition: all .2s;
+      background: white;
+    }
+    .time-slot:hover {
+      background: var(--green-deep);
+      color: white;
+      border-color: var(--green-deep);
+    }
+    .time-slot.selected {
+      background: var(--green-deep);
+      color: white;
+      border-color: var(--green-deep);
+    }
+    .time-slot.unavailable {
+      background: #f0f0f0;
+      color: #aaa;
+      border-color: #e0e0e0;
+      cursor: not-allowed;
+      text-decoration: line-through;
+    }
+
+    /* Consultant cards */
+    .consultant-cards {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+    }
+    .consultant-mini {
+      background: var(--straw);
+      border-radius: 12px;
+      padding: 16px;
+      text-align: center;
+    }
+    .consultant-mini img {
+      width: 64px;
+      height: 64px;
+      border-radius: 50%;
+      object-fit: cover;
+      margin-bottom: 10px;
+      border: 3px solid white;
+    }
+    .consultant-mini h5 {
+      font-family: var(--font-heading);
+      font-size: .9rem;
+      margin-bottom: 2px;
+      color: var(--charcoal);
+    }
+    .consultant-mini p {
+      font-family: var(--font-sub);
+      font-size: .78rem;
+      color: var(--gray-text);
+      margin: 0;
+    }
+
+    /* Two-column funnel layout */
+    .funnel-two-col {
+      display: grid;
+      grid-template-columns: 1.2fr 1fr;
+      gap: 64px;
+      align-items: start;
+    }
+
+    @media (max-width: 900px) {
+      .funnel-two-col {
+        grid-template-columns: 1fr;
+        gap: 40px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Trust Bar -->
+  <div class="trust-bar">No obligation · <span>100% free</span> · Speak with a real expert · Available Mon–Fri</div>
+
+  <!-- Funnel Nav -->
+  <nav class="funnel-nav">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">
+        <svg width="36" height="36" viewBox="0 0 40 40" fill="none"><circle cx="20" cy="20" r="20" fill="#2D5016"/><path d="M20 8 C20 8 10 14 10 22 C10 28 14.5 33 20 33 C25.5 33 30 28 30 22 C30 14 20 8 20 8Z" fill="#8FAF6A"/><path d="M20 12 C20 12 16 20 20 28" stroke="#2D5016" stroke-width="1.5" stroke-linecap="round"/></svg>
+        <span>Aussie Prime Farms</span>
+      </a>
+      <div class="nav-phone">Need help? <a href="tel:1800000000">1800 000 000</a></div>
+    </div>
+  </nav>
+
+  <!-- Main Content -->
+  <main style="background:white;padding:80px 0;">
+    <div class="container">
+
+      <!-- Centered Header -->
+      <div style="text-align:center;margin-bottom:48px;">
+        <div style="font-family:var(--font-sub);font-size:.85rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--gold);margin-bottom:12px;">Free 30-Minute Call</div>
+        <h1 style="font-size:clamp(1.8rem,4vw,2.8rem);max-width:680px;margin:0 auto 24px;">Speak Directly with an Australian Agricultural Investment Specialist</h1>
+        <div style="display:flex;justify-content:center;gap:32px;flex-wrap:wrap;">
+          <div style="display:flex;align-items:center;gap:8px;font-family:var(--font-sub);font-size:.9rem;font-weight:600;color:var(--green-deep);">
+            <svg width="18" height="18" viewBox="0 0 18 18" fill="none"><circle cx="9" cy="9" r="9" fill="#2D5016"/><path d="M5 9l3 3 5-5" stroke="white" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            No obligation
+          </div>
+          <div style="display:flex;align-items:center;gap:8px;font-family:var(--font-sub);font-size:.9rem;font-weight:600;color:var(--green-deep);">
+            <svg width="18" height="18" viewBox="0 0 18 18" fill="none"><circle cx="9" cy="9" r="9" fill="#2D5016"/><path d="M5 9l3 3 5-5" stroke="white" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            100% free
+          </div>
+          <div style="display:flex;align-items:center;gap:8px;font-family:var(--font-sub);font-size:.9rem;font-weight:600;color:var(--green-deep);">
+            <svg width="18" height="18" viewBox="0 0 18 18" fill="none"><circle cx="9" cy="9" r="9" fill="#2D5016"/><path d="M5 9l3 3 5-5" stroke="white" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            Expert advice tailored to you
+          </div>
+        </div>
+      </div>
+
+      <!-- What We'll Cover -->
+      <div style="text-align:center;margin-bottom:48px;">
+        <h3 style="margin-bottom:20px;">What We'll Cover</h3>
+        <ul class="bullet-list" style="max-width:480px;margin:0 auto 48px;text-align:left;">
+          <li>Your investment goals and risk appetite</li>
+          <li>Which farm types and properties best suit your situation</li>
+          <li>How co-ownership returns and distributions work</li>
+          <li>Next steps to make your first investment</li>
+        </ul>
+      </div>
+
+      <!-- Two Column Layout -->
+      <div class="funnel-two-col">
+
+        <!-- LEFT — Booking Form -->
+        <div class="funnel-form-card" data-form-wrap>
+          <h3 style="margin-bottom:24px;">Book Your Free Consultation</h3>
+          <form data-form action="#">
+            <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;">
+              <div class="form-group">
+                <label class="form-label">Full Name *</label>
+                <input class="form-input" type="text" required placeholder="Jane Smith">
+              </div>
+              <div class="form-group">
+                <label class="form-label">Email Address *</label>
+                <input class="form-input" type="email" required placeholder="jane@example.com">
+              </div>
+            </div>
+            <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;">
+              <div class="form-group">
+                <label class="form-label">Phone Number *</label>
+                <input class="form-input" type="tel" required placeholder="0400 000 000">
+              </div>
+              <div class="form-group">
+                <label class="form-label">State</label>
+                <select class="form-select">
+                  <option value="">Select...</option>
+                  <option>QLD</option><option>NSW</option><option>VIC</option>
+                  <option>WA</option><option>SA</option><option>TAS</option><option>ACT</option><option>NT</option>
+                </select>
+              </div>
+            </div>
+            <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;">
+              <div class="form-group">
+                <label class="form-label">Preferred Date</label>
+                <input class="form-input" type="date" min="">
+              </div>
+              <div class="form-group">
+                <label class="form-label">Preferred Time</label>
+                <select class="form-select">
+                  <option value="">Select...</option>
+                  <option>Morning (8:30am–12pm)</option>
+                  <option>Afternoon (12pm–3pm)</option>
+                  <option>Late Afternoon (3pm–5pm)</option>
+                </select>
+              </div>
+            </div>
+            <div class="form-group">
+              <label class="form-label">What would you most like to discuss?</label>
+              <textarea class="form-textarea" rows="4" placeholder="E.g. I'm looking to invest $75,000 in a cattle station and want to understand the returns..."></textarea>
+            </div>
+            <button type="submit" class="btn btn-gold btn-full btn-lg">Book My Free Consultation →</button>
+            <p class="privacy-note" style="margin-top:10px;">🔒 Your details are secure. No spam, ever.</p>
+          </form>
+          <div class="success-message">
+            <div class="success-icon">📅</div>
+            <h3>Booking Confirmed!</h3>
+            <p>We'll send a calendar invite within 1 hour. Look forward to speaking with you!</p>
+            <a href="invest.html" class="btn btn-green" style="margin-top:20px;">Explore Properties While You Wait →</a>
+          </div>
+        </div>
+
+        <!-- RIGHT — Time Slots + Consultants -->
+        <div>
+          <h4 style="margin-bottom:16px;font-family:var(--font-heading);">Available This Week</h4>
+
+          <!-- Monday -->
+          <div style="margin-bottom:24px;">
+            <div style="font-family:var(--font-sub);font-size:.85rem;font-weight:700;color:var(--charcoal);margin-bottom:10px;">Monday 14 April</div>
+            <div class="time-picker">
+              <div class="time-slot">9:00am</div>
+              <div class="time-slot selected">10:00am</div>
+              <div class="time-slot unavailable">11:00am</div>
+              <div class="time-slot">2:00pm</div>
+              <div class="time-slot">3:00pm</div>
+              <div class="time-slot unavailable">4:00pm</div>
+            </div>
+          </div>
+
+          <!-- Tuesday -->
+          <div style="margin-bottom:24px;">
+            <div style="font-family:var(--font-sub);font-size:.85rem;font-weight:700;color:var(--charcoal);margin-bottom:10px;">Tuesday 15 April</div>
+            <div class="time-picker">
+              <div class="time-slot unavailable">9:00am</div>
+              <div class="time-slot">10:00am</div>
+              <div class="time-slot">11:00am</div>
+              <div class="time-slot">2:00pm</div>
+              <div class="time-slot unavailable">3:00pm</div>
+              <div class="time-slot">4:00pm</div>
+            </div>
+          </div>
+
+          <!-- Consultants -->
+          <h4 style="margin-bottom:16px;font-family:var(--font-heading);">Your Consultants</h4>
+          <div class="consultant-cards">
+            <div class="consultant-mini">
+              <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=200" alt="James Hartley" loading="lazy">
+              <h5>James Hartley</h5>
+              <p>CEO &amp; Co-Founder</p>
+            </div>
+            <div class="consultant-mini">
+              <img src="https://images.unsplash.com/photo-1494790108755-2616b612b786?w=200" alt="Sophie Anderson" loading="lazy">
+              <h5>Sophie Anderson</h5>
+              <p>Investor Relations</p>
+            </div>
+          </div>
+        </div>
+
+      </div><!-- end two-col -->
+    </div><!-- end container -->
+  </main>
+
+  <!-- Footer -->
+  <footer style="background:#1a2e0a;padding:32px 0;text-align:center;">
+    <div class="container">
+      <p style="color:rgba(255,255,255,.5);font-size:.8rem;margin-bottom:8px;">© 2025 Aussie Prime Farms · ABN: 00 000 000 000</p>
+      <p style="color:rgba(255,255,255,.35);font-size:.75rem;">This is not financial advice. Investing involves risk. Please read the PDS and seek independent advice.</p>
+      <div style="margin-top:12px;display:flex;gap:20px;justify-content:center;">
+        <a href="#" style="color:rgba(255,255,255,.4);font-size:.8rem;">Privacy Policy</a>
+        <a href="contact.html" style="color:rgba(255,255,255,.4);font-size:.8rem;">Contact</a>
+      </div>
+    </div>
+  </footer>
+  <script src="js/main.js"></script>
+
+  <script>
+    // Set min date on date input to today
+    document.addEventListener('DOMContentLoaded', () => {
+      const dateInput = document.querySelector('input[type="date"]');
+      if (dateInput) {
+        const today = new Date().toISOString().split('T')[0];
+        dateInput.min = today;
+      }
+
+      // Time slot click handler (visual selection only)
+      document.querySelectorAll('.time-slot:not(.unavailable)').forEach(slot => {
+        slot.addEventListener('click', () => {
+          const picker = slot.closest('.time-picker');
+          picker.querySelectorAll('.time-slot').forEach(s => s.classList.remove('selected'));
+          slot.classList.add('selected');
+        });
+      });
+    });
+  </script>
+
+</body>
+</html>

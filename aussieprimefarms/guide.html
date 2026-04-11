@@ -1,0 +1,980 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Insider's Guide to Investing in Australian Farmland — Aussie Prime Farms</title>
+  <meta name="description" content="Everything you need to know to make your first Australian agricultural co-investment. 15 chapters covering farm types, returns, risk, tax, legal structures, and more.">
+  <meta property="og:title" content="The Insider's Guide to Investing in Australian Farmland — Aussie Prime Farms">
+  <meta property="og:description" content="A comprehensive 15-chapter guide to Australian agricultural co-investment written by our team of farming and finance experts.">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=1200">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="logo.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,900;1,400;1,700&family=Lato:wght@300;400;700;900&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <style>
+    .guide-wrap { max-width: 860px; margin: 0 auto; padding: 0 32px; }
+    .guide-cover { background: linear-gradient(135deg, #2D5016 0%, #3a6b1e 60%, #8FAF6A 100%); min-height: 100vh; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; padding: 80px 40px; position: relative; overflow: hidden; }
+    .guide-cover::before { content: ''; position: absolute; top: -100px; right: -100px; width: 400px; height: 400px; border-radius: 50%; background: rgba(200,150,12,.15); }
+    .guide-cover::after { content: ''; position: absolute; bottom: -80px; left: -60px; width: 300px; height: 300px; border-radius: 50%; background: rgba(255,255,255,.05); }
+    .guide-chapter { padding: 80px 0 60px; border-bottom: 2px solid #F0E8D0; }
+    .guide-chapter:last-of-type { border-bottom: none; }
+    .chapter-number { font-family: 'Lato', sans-serif; font-size: .75rem; font-weight: 900; letter-spacing: .2em; text-transform: uppercase; color: #C8960C; margin-bottom: 8px; }
+    .chapter-title { font-family: 'Playfair Display', serif; font-size: clamp(1.8rem, 3vw, 2.4rem); color: #2D5016; margin-bottom: 16px; line-height: 1.2; }
+    .chapter-intro { font-size: 1.1rem; color: #1C1C1A; line-height: 1.8; margin-bottom: 40px; font-style: italic; border-left: 4px solid #C8960C; padding-left: 20px; }
+    .guide-body p { font-size: 1rem; line-height: 1.85; color: #444; margin-bottom: 20px; }
+    .guide-body h4 { font-family: 'Playfair Display', serif; font-size: 1.2rem; color: #2D5016; margin: 32px 0 12px; }
+    .stat-highlight { background: linear-gradient(135deg, #2D5016, #3a6b1e); color: white; border-radius: 16px; padding: 32px 40px; margin: 36px 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; text-align: center; }
+    .stat-highlight-num { font-family: 'Playfair Display', serif; font-size: 2.2rem; font-weight: 700; color: #C8960C; }
+    .stat-highlight-label { font-family: 'Lato', sans-serif; font-size: .8rem; color: rgba(255,255,255,.8); margin-top: 4px; }
+    .callout-box { background: #F0E8D0; border-radius: 12px; padding: 28px 32px; margin: 32px 0; border-left: 5px solid #2D5016; }
+    .callout-box h5 { font-family: 'Lato', sans-serif; font-size: .8rem; font-weight: 900; letter-spacing: .1em; text-transform: uppercase; color: #2D5016; margin-bottom: 10px; }
+    .callout-box p { margin: 0; font-size: .95rem; }
+    .comparison-table { width: 100%; border-collapse: collapse; margin: 32px 0; border-radius: 12px; overflow: hidden; box-shadow: 0 4px 20px rgba(0,0,0,.08); }
+    .comparison-table th { background: #2D5016; color: white; padding: 16px 20px; font-family: 'Lato', sans-serif; font-size: .85rem; font-weight: 700; text-align: left; }
+    .comparison-table td { padding: 14px 20px; font-size: .9rem; border-bottom: 1px solid #F0E8D0; color: #444; }
+    .comparison-table tr:nth-child(even) td { background: #faf8f3; }
+    .comparison-table tr:last-child td { border-bottom: none; }
+    .check-list { list-style: none; padding: 0; margin: 20px 0; }
+    .check-list li { display: flex; align-items: flex-start; gap: 12px; margin-bottom: 12px; font-size: .95rem; color: #444; line-height: 1.6; }
+    .check-list li::before { content: '✓'; width: 24px; height: 24px; background: #2D5016; color: white; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: .75rem; font-weight: 800; flex-shrink: 0; margin-top: 2px; }
+    .farm-type-card { background: white; border-radius: 12px; padding: 28px; margin-bottom: 20px; box-shadow: 0 2px 16px rgba(0,0,0,.08); border-top: 4px solid #2D5016; }
+    .farm-type-card.gold { border-top-color: #C8960C; }
+    .farm-type-card.terra { border-top-color: #B85C38; }
+    .farm-type-card h4 { margin-top: 0; }
+    .return-bar { height: 10px; background: #F0E8D0; border-radius: 5px; margin: 8px 0 4px; overflow: hidden; }
+    .return-bar-fill { height: 100%; background: linear-gradient(to right, #2D5016, #8FAF6A); border-radius: 5px; }
+    .page-divider { text-align: center; padding: 40px 0; color: #8FAF6A; font-size: 1.5rem; letter-spacing: .5em; }
+    .toc-item { display: flex; align-items: center; padding: 14px 0; border-bottom: 1px solid #F0E8D0; }
+    .toc-num { font-family: 'Playfair Display', serif; font-size: 1.5rem; font-weight: 700; color: #C8960C; width: 48px; flex-shrink: 0; }
+    .toc-title { font-family: 'Lato', sans-serif; font-weight: 700; color: #2D5016; font-size: 1rem; }
+    .toc-sub { font-size: .8rem; color: #888; margin-top: 2px; }
+    .cta-section { background: linear-gradient(135deg, #2D5016, #3a6b1e); border-radius: 16px; padding: 56px 48px; text-align: center; margin: 64px 0; }
+    .risk-note { background: #fff8f6; border: 1px solid rgba(184,92,56,.2); border-radius: 8px; padding: 20px 24px; margin: 40px 0; font-size: .82rem; color: #888; line-height: 1.7; }
+    .numbered-steps { counter-reset: step-counter; list-style: none; padding: 0; margin: 24px 0; }
+    .numbered-steps li { counter-increment: step-counter; display: flex; align-items: flex-start; gap: 16px; margin-bottom: 20px; font-size: .95rem; color: #444; line-height: 1.65; }
+    .numbered-steps li::before { content: counter(step-counter); width: 32px; height: 32px; background: linear-gradient(135deg, #2D5016, #3a6b1e); color: #C8960C; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-family: 'Playfair Display', serif; font-size: 1rem; font-weight: 700; flex-shrink: 0; margin-top: 2px; }
+    .faq-item { margin-bottom: 28px; border-bottom: 1px solid #F0E8D0; padding-bottom: 28px; }
+    .faq-item:last-child { border-bottom: none; padding-bottom: 0; }
+    .faq-q { font-family: 'Lato', sans-serif; font-size: 1rem; font-weight: 900; color: #2D5016; margin-bottom: 10px; }
+    .faq-a { font-size: .95rem; color: #555; line-height: 1.75; margin: 0; }
+    .meta-row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin: 16px 0 20px; }
+    .meta-item { background: #FAF8F3; border-radius: 8px; padding: 10px 14px; font-size: .82rem; }
+    .meta-item strong { display: block; font-family: 'Lato', sans-serif; font-size: .7rem; font-weight: 900; letter-spacing: .08em; text-transform: uppercase; color: #888; margin-bottom: 3px; }
+    .meta-item span { color: #2D5016; font-weight: 700; }
+    .example-calc { background: white; border-radius: 12px; padding: 32px 36px; margin: 32px 0; box-shadow: 0 2px 20px rgba(0,0,0,.08); border: 1px solid #F0E8D0; }
+    .example-calc h5 { font-family: 'Lato', sans-serif; font-size: .8rem; font-weight: 900; letter-spacing: .1em; text-transform: uppercase; color: #888; margin-bottom: 20px; }
+    .calc-row { display: flex; justify-content: space-between; align-items: center; padding: 10px 0; border-bottom: 1px solid #F0E8D0; font-size: .9rem; color: #555; }
+    .calc-row:last-child { border-bottom: none; font-weight: 700; color: #2D5016; font-size: 1rem; }
+    .calc-row span:last-child { font-family: 'Playfair Display', serif; font-size: 1rem; color: #C8960C; }
+    .calc-row:last-child span:last-child { font-size: 1.3rem; color: #2D5016; }
+    .signature-block { margin-top: 48px; padding-top: 32px; border-top: 2px solid #F0E8D0; }
+    .signature-name { font-family: 'Playfair Display', serif; font-size: 1.4rem; color: #2D5016; font-style: italic; margin-bottom: 4px; }
+    .signature-title { font-family: 'Lato', sans-serif; font-size: .85rem; color: #888; font-weight: 700; letter-spacing: .05em; }
+    @media (max-width: 640px) {
+      .guide-wrap { padding: 0 20px; }
+      .stat-highlight { grid-template-columns: 1fr; gap: 16px; padding: 24px; }
+      .meta-row { grid-template-columns: 1fr 1fr; }
+      .cta-section { padding: 36px 24px; }
+      .cta-section .btn-row { flex-direction: column; }
+      .guide-chapter { padding: 56px 0 40px; }
+    }
+    @media print {
+      .guide-nav, .guide-back-btn { display: none; }
+      .guide-chapter { page-break-inside: avoid; }
+      body { background: white; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Guide Navigation -->
+  <nav class="guide-nav" style="position:sticky;top:0;background:white;border-bottom:1px solid #F0E8D0;padding:12px 0;z-index:100;box-shadow:0 2px 12px rgba(0,0,0,.06);">
+    <div class="guide-wrap" style="display:flex;justify-content:space-between;align-items:center;">
+      <a href="index.html" style="display:flex;align-items:center;gap:10px;text-decoration:none;">
+        <img src="logo.png" alt="Aussie Prime Farms" style="height:132px;width:auto;">
+      </a>
+      <div style="display:flex;gap:12px;align-items:center;">
+        <span style="font-family:'Lato',sans-serif;font-size:.8rem;color:#888;">The Insider's Guide &middot; 2025 Edition</span>
+        <a href="invest.html" class="btn btn-gold" style="padding:10px 24px;font-size:.85rem;">View Properties &rarr;</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Cover Page -->
+  <div class="guide-cover">
+    <!-- Botanical SVG decoration -->
+    <svg style="position:absolute;top:40px;left:40px;opacity:.1;width:200px;" viewBox="0 0 200 200" fill="none">
+      <path d="M40 160 C40 160 60 80 100 60 C80 80 100 120 80 140" stroke="white" stroke-width="2" fill="none"/>
+      <path d="M80 140 C80 140 100 100 130 90 C110 110 100 140 80 140" stroke="white" stroke-width="1.5" fill="none"/>
+      <path d="M100 60 C100 60 120 50 150 60" stroke="white" stroke-width="1.5" fill="none"/>
+    </svg>
+    <!-- Second botanical SVG bottom right -->
+    <svg style="position:absolute;bottom:60px;right:60px;opacity:.08;width:160px;transform:rotate(180deg);" viewBox="0 0 200 200" fill="none">
+      <path d="M40 160 C40 160 60 80 100 60 C80 80 100 120 80 140" stroke="white" stroke-width="2" fill="none"/>
+      <path d="M80 140 C80 140 100 100 130 90 C110 110 100 140 80 140" stroke="white" stroke-width="1.5" fill="none"/>
+      <path d="M100 60 C100 60 120 50 150 60" stroke="white" stroke-width="1.5" fill="none"/>
+    </svg>
+    <div style="position:relative;z-index:2;">
+      <div style="font-family:'Lato',sans-serif;font-size:.8rem;font-weight:900;letter-spacing:.2em;text-transform:uppercase;color:#C8960C;margin-bottom:20px;">Aussie Prime Farms &middot; 2025 Edition</div>
+      <h1 style="font-family:'Playfair Display',serif;font-size:clamp(2.4rem,5vw,3.8rem);color:white;margin-bottom:20px;line-height:1.15;max-width:700px;">The Insider's Guide to Investing in Australian Farmland</h1>
+      <div style="width:64px;height:3px;background:#C8960C;margin:0 auto 24px;"></div>
+      <p style="color:rgba(255,255,255,.85);font-size:1.15rem;max-width:540px;margin:0 auto 48px;line-height:1.7;">Everything you need to know to make your first Australian agricultural co-investment &mdash; written by our team of farming and finance experts.</p>
+      <div style="display:flex;gap:24px;justify-content:center;flex-wrap:wrap;">
+        <div style="background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);border-radius:8px;padding:14px 24px;text-align:center;">
+          <div style="font-family:'Playfair Display',serif;font-size:1.5rem;font-weight:700;color:#C8960C;">15</div>
+          <div style="font-family:'Lato',sans-serif;font-size:.75rem;color:rgba(255,255,255,.7);margin-top:2px;">Chapters</div>
+        </div>
+        <div style="background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);border-radius:8px;padding:14px 24px;text-align:center;">
+          <div style="font-family:'Playfair Display',serif;font-size:1.5rem;font-weight:700;color:#C8960C;">25+</div>
+          <div style="font-family:'Lato',sans-serif;font-size:.75rem;color:rgba(255,255,255,.7);margin-top:2px;">Years of Data</div>
+        </div>
+        <div style="background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);border-radius:8px;padding:14px 24px;text-align:center;">
+          <div style="font-family:'Playfair Display',serif;font-size:1.5rem;font-weight:700;color:#C8960C;">Free</div>
+          <div style="font-family:'Lato',sans-serif;font-size:.75rem;color:rgba(255,255,255,.7);margin-top:2px;">No strings</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main Guide Content -->
+  <div style="background:#FAF8F3;padding:48px 0;">
+    <div class="guide-wrap">
+
+      <!-- Table of Contents -->
+      <div class="guide-chapter" id="toc">
+        <div class="chapter-number">Contents</div>
+        <h2 class="chapter-title">What's Inside This Guide</h2>
+        <p style="font-size:1rem;color:#666;margin-bottom:32px;line-height:1.7;">This guide is designed to take you from complete beginner to confident, informed investor in Australian agricultural co-investment. Each chapter builds on the last, and you can read it cover to cover or jump directly to the topics most relevant to you.</p>
+
+        <div class="toc-item">
+          <div class="toc-num">1</div>
+          <div>
+            <div class="toc-title">The Australian Agricultural Opportunity</div>
+            <div class="toc-sub">Why Australia is one of the world's premier food-producing nations</div>
+          </div>
+        </div>
+        <div class="toc-item">
+          <div class="toc-num">2</div>
+          <div>
+            <div class="toc-title">Why Now? The Market Conditions in 2025</div>
+            <div class="toc-sub">Three converging macro trends driving farmland values higher</div>
+          </div>
+        </div>
+        <div class="toc-item">
+          <div class="toc-num">3</div>
+          <div>
+            <div class="toc-title">What Is Agricultural Co-Investment?</div>
+            <div class="toc-sub">How co-ownership makes farmland accessible to everyday Australians</div>
+          </div>
+        </div>
+        <div class="toc-item">
+          <div class="toc-num">4</div>
+          <div>
+            <div class="toc-title">How Aussie Prime Farms Works</div>
+            <div class="toc-sub">Our six-step process from property selection to your distributions</div>
+          </div>
+        </div>
+        <div class="toc-item">
+          <div class="toc-num">5</div>
+          <div>
+            <div class="toc-title">The Three Main Farm Types</div>
+            <div class="toc-sub">Beef cattle stations, cropping &amp; grains, and mixed farming</div>
+          </div>
+        </div>
+        <div class="toc-item">
+          <div class="toc-num">6</div>
+          <div>
+            <div class="toc-title">Understanding Your Returns</div>
+            <div class="toc-sub">Operating income, capital appreciation, and a worked example</div>
+          </div>
+        </div>
+        <div class="toc-item">
+          <div class="toc-num">7</div>
+          <div>
+            <div class="toc-title">Historical Performance: A Decade of Data</div>
+            <div class="toc-sub">How Australian farmland has performed versus other asset classes</div>
+          </div>
+        </div>
+        <div class="toc-item">
+          <div class="toc-num">8</div>
+          <div>
+            <div class="toc-title">Land Appreciation vs. Income Returns</div>
+            <div class="toc-sub">Understanding your two distinct profit drivers</div>
+          </div>
+        </div>
+        <div class="toc-item">
+          <div class="toc-num">9</div>
+          <div>
+            <div class="toc-title">Risk Factors and How We Manage Them</div>
+            <div class="toc-sub">Drought, commodity prices, operational risks, and our mitigations</div>
+          </div>
+        </div>
+        <div class="toc-item">
+          <div class="toc-num">10</div>
+          <div>
+            <div class="toc-title">Tax Considerations for Farm Investors</div>
+            <div class="toc-sub">CGT discounts, primary production concessions, and SMSF rules</div>
+          </div>
+        </div>
+        <div class="toc-item">
+          <div class="toc-num">11</div>
+          <div>
+            <div class="toc-title">How to Evaluate a Farming Property</div>
+            <div class="toc-sub">Our 8-point due diligence checklist</div>
+          </div>
+        </div>
+        <div class="toc-item">
+          <div class="toc-num">12</div>
+          <div>
+            <div class="toc-title">The Co-Ownership Legal Structure</div>
+            <div class="toc-sub">SPVs, unit trusts, investor rights, and exit mechanisms</div>
+          </div>
+        </div>
+        <div class="toc-item">
+          <div class="toc-num">13</div>
+          <div>
+            <div class="toc-title">Your Step-by-Step Investment Journey</div>
+            <div class="toc-sub">From your first browse to receiving your first distribution</div>
+          </div>
+        </div>
+        <div class="toc-item">
+          <div class="toc-num">14</div>
+          <div>
+            <div class="toc-title">Frequently Asked Questions</div>
+            <div class="toc-sub">Honest answers to the questions we hear most often</div>
+          </div>
+        </div>
+        <div class="toc-item" style="border-bottom:none;">
+          <div class="toc-num">15</div>
+          <div>
+            <div class="toc-title">Next Steps: Your First Investment</div>
+            <div class="toc-sub">Three clear pathways to get started today</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ========== CHAPTER 1 ========== -->
+      <div class="guide-chapter" id="chapter-1">
+        <div class="chapter-number">Chapter One</div>
+        <h2 class="chapter-title">The Australian Agricultural Opportunity</h2>
+        <div class="chapter-intro">"Australia feeds 80 million people every year — more than three times its own population."</div>
+        <div class="guide-body">
+          <p>Australia is one of the world's premier food-producing nations. With 427 million hectares of agricultural land — the sixth largest in the world — and a climate that supports diverse farming from tropical horticulture in Far North Queensland to vast arid cattle stations in the Northern Territory, Australia's agricultural sector is both enormous and extraordinarily productive. From the wheat belts of Western Australia to the dairy pastures of Gippsland, the country offers an unmatched breadth of agricultural capability that few nations on earth can rival.</p>
+
+          <p>But it is not merely the scale of Australia's agricultural sector that makes it compelling — it is the structural quality underpinning that scale. Australian farms benefit from world-class biosecurity standards that keep the country free from many of the diseases and pests that plague other agricultural nations. They operate under a legal and regulatory environment that provides strong property rights and transparent title. And they are managed, increasingly, with sophisticated technology and agronomic practice that drives productivity well above global averages.</p>
+
+          <div class="stat-highlight">
+            <div>
+              <div class="stat-highlight-num">$73B</div>
+              <div class="stat-highlight-label">Agricultural exports annually</div>
+            </div>
+            <div>
+              <div class="stat-highlight-num">427M</div>
+              <div class="stat-highlight-label">Hectares of farmland</div>
+            </div>
+            <div>
+              <div class="stat-highlight-num">80M</div>
+              <div class="stat-highlight-label">People fed by Australian agriculture</div>
+            </div>
+          </div>
+
+          <p>The rise of the Asian middle class is perhaps the single most powerful long-term driver of value for Australian agricultural land. As hundreds of millions of consumers across China, Japan, South Korea, Indonesia, Vietnam, and beyond achieve higher incomes, their dietary preferences shift dramatically — away from grains and toward protein, premium produce, and dairy. Australian beef, lamb, dairy, and grain are already among the most sought-after products across these markets, commanding premium prices that reflect both their quality and their provenance story.</p>
+
+          <p>Australia's proximity to Asia provides a structural trade advantage that no other major agricultural nation enjoys. While South American beef must travel weeks by ship to reach Asian markets, Australian product arrives in days — fresher, with lower transport costs and a smaller carbon footprint. This geographic advantage is permanent and is increasingly priced into both the export premiums Australian producers receive and the capital values of the land itself.</p>
+
+          <p>For investors, this convergence of scale, quality, biosecurity, and geographic advantage creates a compelling long-term case for agricultural land ownership. The supply of high-quality Australian farmland is finite and, in many regions, shrinking as land is converted to other uses. Yet the demand for what that land produces is growing relentlessly. This fundamental imbalance between fixed supply and rising demand is the foundation upon which the Australian agricultural investment case rests.</p>
+
+          <div class="callout-box">
+            <h5>Key Insight</h5>
+            <p>Australian agricultural exports have grown by 43% over the past decade, driven by growing demand from China, Japan, South Korea, and Southeast Asia. Premium beef alone now contributes over $12 billion annually to Australia's export earnings, with Japan and South Korea the top destinations for high-value cuts.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="page-divider">&bull; &bull; &bull;</div>
+
+      <!-- ========== CHAPTER 2 ========== -->
+      <div class="guide-chapter" id="chapter-2">
+        <div class="chapter-number">Chapter Two</div>
+        <h2 class="chapter-title">Why Now? The Market Conditions in 2025</h2>
+        <div class="chapter-intro">2025 represents a particularly compelling entry point for agricultural co-investors. Three macro trends are converging to drive agricultural land values and farm income higher simultaneously — a confluence that seasoned investors rarely encounter.</div>
+        <div class="guide-body">
+          <p>Timing any market is difficult, but the structural forces shaping Australian agriculture in 2025 are unusually well-aligned. Unlike cyclical tailwinds that can reverse quickly, the dynamics driving the current environment are rooted in long-term demographic and geopolitical shifts that are likely to persist for decades. Understanding these forces is essential for any investor considering agricultural co-investment.</p>
+
+          <h4>1. Global Food Security Concerns</h4>
+          <p>Geopolitical instability, climate disruption in key growing regions, and supply chain fragility — laid bare by the COVID-19 pandemic and the Russia-Ukraine conflict — have elevated food security to a national policy priority across Asia. Governments from Beijing to Tokyo are actively diversifying away from vulnerable food supply chains and seeking stable, long-term relationships with high-quality food-producing nations. Australia is consistently at the top of that list. Free trade agreements with China, Japan, and South Korea give Australian producers preferential access to the world's most valuable food import markets, creating a durable competitive moat for farmland returns.</p>
+
+          <p>This is not a temporary phenomenon. National food security strategies operate on decade-long time horizons, and once a country establishes Australia as a preferred food source, those trade relationships deepen over time. The institutional demand for Australian agricultural product — driven by government import policies, long-term offtake contracts, and premium brand positioning — creates a structural floor under farm revenues that individual investors benefit from as co-owners.</p>
+
+          <h4>2. Rising Commodity Prices</h4>
+          <p>Beef prices have risen 34% since 2020, driven by a combination of supply constraints — Australia itself experienced significant herd rebuild after the 2019–2020 drought — and surging demand from Asian export markets. Wheat and grain prices remain elevated by historical standards, supported by disrupted Black Sea supplies and reduced global grain inventories. Canola and lentil prices have similarly strengthened as food manufacturers seek to reduce dependence on single-origin supply chains. This directly translates to higher farm revenues and stronger investor distributions.</p>
+
+          <p>For farmland investors, rising commodity prices have a leveraged effect on returns. Farm operating margins expand disproportionately as revenue rises while many input costs remain relatively fixed. A farm generating $2 million in revenue at 20% operating margin produces $400,000 in profit; at $2.7 million in revenue — a 35% commodity price rise — the same farm at the same cost base could generate $700,000 in profit, a 75% increase in returns to investors. This operating leverage is one of the most powerful but least discussed aspects of agricultural investment.</p>
+
+          <h4>3. Land Scarcity</h4>
+          <p>Australia's best agricultural land is finite. The supply of premium farmland — land with reliable water access, deep soils, proximity to transport infrastructure, and established productivity records — is not only fixed but is gradually being reduced as urban fringe expansion, conservation corridors, and renewable energy projects absorb land formerly available for agriculture. Meanwhile, institutional investors — superannuation funds, overseas sovereign wealth funds, and family offices — are increasingly allocating to agricultural land as a real asset that provides inflation protection, uncorrelated returns, and strong long-term appreciation. This growing institutional demand, competing for a shrinking pool of available premium properties, underpins capital appreciation across the agricultural land market.</p>
+
+          <div class="callout-box">
+            <h5>Expert View</h5>
+            <p>"We believe 2025 offers one of the best risk-adjusted entry points for agricultural land investment we've seen in a decade. Commodity prices are strong, institutional interest is intensifying, and new co-investment structures are allowing retail investors to access this asset class for the first time at meaningful scale." &mdash; <em>James Hartley, CEO, Aussie Prime Farms</em></p>
+          </div>
+        </div>
+      </div>
+
+      <div class="page-divider">&bull; &bull; &bull;</div>
+
+      <!-- ========== CHAPTER 3 ========== -->
+      <div class="guide-chapter" id="chapter-3">
+        <div class="chapter-number">Chapter Three</div>
+        <h2 class="chapter-title">What Is Agricultural Co-Investment?</h2>
+        <div class="chapter-intro">Traditionally, owning agricultural land required millions of dollars in capital, years of farming expertise, and the willingness to manage a complex rural business. Co-investment changes this entirely — and opens the asset class to a new generation of investors.</div>
+        <div class="guide-body">
+          <p>Agricultural co-investment is a model in which multiple investors collectively purchase a farming property, with each investor holding a proportional ownership interest in both the land and the farm business. The operational management of the farm is handled by a professional team — in our case, the in-house agronomists, farm managers, and financial specialists at Aussie Prime Farms. Investors contribute capital, receive returns, and benefit from land appreciation, without ever needing to set foot on the property or understand the intricacies of farming operations.</p>
+
+          <p>The co-investment model is not new to Australia — it has been used by institutional investors for decades to access large-scale agricultural assets. What has changed is the technology and regulatory framework that now allows smaller investment amounts, transparent reporting, and clearly defined legal structures that protect the rights of individual co-investors. This democratisation of agricultural land ownership represents one of the most significant shifts in the Australian investment landscape of the past decade.</p>
+
+          <h4>How Co-Investment Works: Four Simple Steps</h4>
+          <ol class="numbered-steps">
+            <li><strong>A property is identified and acquired</strong> — Aussie Prime Farms sources, assesses, and acquires a premium agricultural property using a combination of investor capital and, where appropriate, conservative debt financing. Each property is held in a separate Special Purpose Vehicle (SPV).</li>
+            <li><strong>Investors purchase units in the SPV</strong> — Co-investors purchase units proportional to their investment amount, giving them a legal ownership interest in the property. Minimum investment amounts vary by farm type, starting from $25,000.</li>
+            <li><strong>The farm operates and generates income</strong> — Our professional management team runs the farming operation, with income generated from livestock sales, grain harvests, or other farm produce. Net farm income is distributed to investors quarterly after operating costs and management fees.</li>
+            <li><strong>Returns are realised</strong> — Over the investment term (typically 3–5 years), investors receive quarterly income distributions and, at the end of the term, a share of any capital appreciation when the property is sold or refinanced.</li>
+          </ol>
+
+          <table class="comparison-table">
+            <thead>
+              <tr>
+                <th>Factor</th>
+                <th>Traditional Farm Ownership</th>
+                <th>Co-Investment with Aussie Prime Farms</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Capital Required</td>
+                <td>$2 million or more</td>
+                <td>From $25,000</td>
+              </tr>
+              <tr>
+                <td>Management Required</td>
+                <td>Full time, hands-on</td>
+                <td>None — fully managed</td>
+              </tr>
+              <tr>
+                <td>Risk Profile</td>
+                <td>Concentrated, single property</td>
+                <td>Shared, diversifiable across properties</td>
+              </tr>
+              <tr>
+                <td>Liquidity</td>
+                <td>Very low — years to sell</td>
+                <td>Structured exit at end of term</td>
+              </tr>
+              <tr>
+                <td>Farming Expertise Needed</td>
+                <td>Extensive — essential</td>
+                <td>None required</td>
+              </tr>
+              <tr>
+                <td>Reporting &amp; Transparency</td>
+                <td>Self-managed</td>
+                <td>Quarterly reports, financial statements</td>
+              </tr>
+            </tbody>
+          </table>
+
+          <div class="callout-box">
+            <h5>Important to Understand</h5>
+            <p>As a co-investor, you hold a legal ownership interest in the underlying property. This is not a loan, a fund, or a derivative product — you are a genuine co-owner of Australian farmland, with your interest documented in the co-investor agreement and reflected in the land holding structure of the SPV. Your returns are backed by the physical and productive value of real Australian agricultural land.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="page-divider">&bull; &bull; &bull;</div>
+
+      <!-- ========== CHAPTER 4 ========== -->
+      <div class="guide-chapter" id="chapter-4">
+        <div class="chapter-number">Chapter Four</div>
+        <h2 class="chapter-title">How Aussie Prime Farms Works</h2>
+        <div class="chapter-intro">Behind every investment opportunity we offer sits an exhaustive process of sourcing, assessment, structuring, and management. Understanding how we work helps you invest with confidence.</div>
+        <div class="guide-body">
+          <p>Aussie Prime Farms was founded on a simple but powerful conviction: that the best agricultural investment outcomes come from combining genuine farming expertise with disciplined financial management. Over more than two decades operating in the Australian agricultural sector, our founding team has built relationships with farming families, rural agents, water brokers, agronomists, and rural financiers across every major agricultural region of the country. These relationships are the foundation of everything we do.</p>
+
+          <h4>How We Source Properties</h4>
+          <p>The majority of properties we bring to investors are sourced off-market — they never appear on commercial real estate websites or through public auction processes. Our network of rural agents, farming families, and industry contacts alerts us to properties coming available before they are publicly listed. This off-market sourcing advantage means we regularly acquire properties at more attractive valuations than those available to buyers competing in open-market auction processes. We also proactively identify properties where we believe strategic management improvements can unlock significant value uplift, and approach owners directly with structured proposals.</p>
+
+          <h4>Our Due Diligence Process</h4>
+          <p>Every property we consider for co-investment is subjected to a minimum 90-day due diligence process before we commit investor capital. This process encompasses agronomic assessment by independent soil scientists and agronomists; water rights review, including analysis of all bore licences, dam entitlements, and irrigation allocations; environmental assessment for weed, pest, and contamination risks; infrastructure condition reports covering fencing, sheds, irrigation systems, and dwellings; independent financial modelling based on five-year historical production data; and legal title search confirming clear freehold ownership and freedom from encumbrances. We reject more than 90% of properties we initially evaluate, accepting only those that meet our strict performance and value criteria.</p>
+
+          <h4>How We Structure Co-Ownership</h4>
+          <p>Each property is held in a separate Special Purpose Vehicle — typically a unit trust or proprietary company — established specifically for that investment. This structure ensures that investor capital in one property is entirely ring-fenced from any other property we manage. A co-investor agreement governs the rights of all unit holders, including voting rights on major decisions, information rights, distribution entitlements, and exit provisions. The land title is held in the name of the SPV, giving co-investors a clear and enforceable interest in the physical asset.</p>
+
+          <h4>How We Manage Operations</h4>
+          <p>Day-to-day farm management is handled by our in-house team of agronomists and farm operations specialists, working alongside experienced local farm managers who understand each specific region and property. We set annual operational plans for each farm, including stocking rates, cropping programs, capital improvement works, and marketing strategies. Quarterly management reports are prepared for all investors, covering production performance, financial results, market conditions, and any material developments. Our management fee structure is transparent and fully disclosed in the Information Memorandum for each property — we earn our fees by delivering results, not by charging regardless of performance.</p>
+
+          <div class="callout-box">
+            <h5>Our Track Record</h5>
+            <p>Aussie Prime Farms currently manages 18 properties with over $240 million in combined agricultural assets. We have paid 100% of investor distributions on time since our inception — through drought years, commodity price cycles, and global economic uncertainty. That record is the single most important thing we can tell you about who we are.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="page-divider">&bull; &bull; &bull;</div>
+
+      <!-- ========== CHAPTER 5 ========== -->
+      <div class="guide-chapter" id="chapter-5">
+        <div class="chapter-number">Chapter Five</div>
+        <h2 class="chapter-title">The Three Main Farm Types</h2>
+        <div class="chapter-intro">Not all farms are created equal. Each of our three main farm types offers a different blend of income characteristics, appreciation potential, entry point, and investment term. Understanding these differences is the first step to building your ideal agricultural portfolio.</div>
+        <div class="guide-body">
+          <p>Australian agriculture is extraordinarily diverse, spanning tropical fruit and vegetables in the north, vast dryland grain country in the south and west, high-rainfall grazing in the east, and irrigated horticulture in the river systems. Rather than spreading across every category, Aussie Prime Farms has focused on three farm types that we believe offer the best risk-adjusted returns for co-investors, backed by robust demand from both domestic and export markets.</p>
+
+          <div class="farm-type-card">
+            <h4>&#x1F404; Beef Cattle Stations</h4>
+            <div class="meta-row">
+              <div class="meta-item"><strong>Best For</strong><span>Income + Appreciation</span></div>
+              <div class="meta-item"><strong>Target Return</strong><span>11&ndash;14% p.a.</span></div>
+              <div class="meta-item"><strong>Min Entry</strong><span>$50,000</span></div>
+              <div class="meta-item"><strong>Term</strong><span>3&ndash;5 years</span></div>
+            </div>
+            <div class="return-bar"><div class="return-bar-fill" style="width:75%;"></div></div>
+            <div style="font-size:.75rem;color:#888;margin-bottom:16px;">Return potential: 75th percentile</div>
+            <p style="font-size:.95rem;color:#555;line-height:1.75;margin:0;">Australia's beef industry is world-class, recognised across global markets for quality, traceability, and consistency. Our cattle station investments run Angus and Wagyu crossbreeds on vast properties across Queensland, New South Wales, and the Northern Territory, producing premium beef for export markets in Japan, South Korea, the United States, and the Middle East. Cattle stations offer a compelling combination of strong recurring income from livestock sales — typically two to three times per year — combined with excellent underlying land value growth driven by both agricultural productivity and the scarcity of quality northern beef country. These properties are best suited to investors who want meaningful exposure to both income and long-term appreciation within a single agricultural asset.</p>
+            <p style="font-size:.95rem;color:#555;line-height:1.75;margin-top:12px;margin-bottom:0;">From an operational standpoint, our cattle station management focuses on herd genetics improvement, pasture management through rotational grazing systems, water infrastructure development, and strategic destocking and restocking to optimise income timing across commodity price cycles. We work closely with export abattoirs and accredited export processors to secure premium prices for our investors' livestock.</p>
+          </div>
+
+          <div class="farm-type-card gold">
+            <h4>&#x1F33E; Cropping &amp; Grains</h4>
+            <div class="meta-row">
+              <div class="meta-item"><strong>Best For</strong><span>Steady Income</span></div>
+              <div class="meta-item"><strong>Target Return</strong><span>9&ndash;12% p.a.</span></div>
+              <div class="meta-item"><strong>Min Entry</strong><span>$25,000</span></div>
+              <div class="meta-item"><strong>Term</strong><span>3 years</span></div>
+            </div>
+            <div class="return-bar"><div class="return-bar-fill" style="width:60%;"></div></div>
+            <div style="font-size:.75rem;color:#888;margin-bottom:16px;">Return potential: 60th percentile</div>
+            <p style="font-size:.95rem;color:#555;line-height:1.75;margin:0;">Australian grain and cropping farms produce wheat, barley, canola, lentils, and chickpeas for domestic processing and export markets across Asia, the Middle East, and North Africa. With the lowest entry point of our three farm types, cropping properties are ideal for first-time investors or those building a diversified agricultural portfolio from a more modest starting capital base. The income profile of cropping farms is driven by seasonal harvests — typically one to two per year — providing predictable income events that can be forecast and modelled with reasonable accuracy based on historical yield data and commodity forward pricing.</p>
+            <p style="font-size:.95rem;color:#555;line-height:1.75;margin-top:12px;margin-bottom:0;">Our cropping properties are selected for their deep, well-structured soils with strong moisture retention, reliable seasonal rainfall patterns, proximity to grain storage and rail receival facilities, and strong comparable sale histories. We use precision agriculture technology — including satellite yield mapping, variable rate fertiliser application, and digital soil moisture monitoring — to optimise inputs and maximise yield per hectare. Where available, we also execute forward grain sales to lock in pricing for a portion of expected harvest, providing additional income certainty for investors.</p>
+          </div>
+
+          <div class="farm-type-card terra">
+            <h4>&#x1F69C; Mixed Farming</h4>
+            <div class="meta-row">
+              <div class="meta-item"><strong>Best For</strong><span>Maximum Diversification</span></div>
+              <div class="meta-item"><strong>Target Return</strong><span>13&ndash;16% p.a.</span></div>
+              <div class="meta-item"><strong>Min Entry</strong><span>$75,000</span></div>
+              <div class="meta-item"><strong>Term</strong><span>5 years</span></div>
+            </div>
+            <div class="return-bar"><div class="return-bar-fill" style="width:90%;"></div></div>
+            <div style="font-size:.75rem;color:#888;margin-bottom:16px;">Return potential: 90th percentile</div>
+            <p style="font-size:.95rem;color:#555;line-height:1.75;margin:0;">Mixed farming operations combine multiple income streams within a single property — typically cattle grazing plus cereal cropping, or dryland cropping combined with irrigated horticulture. This within-property diversification creates natural income resilience: in a difficult season for one enterprise, the other may continue to perform strongly. A dry winter that reduces crop yields may concentrate livestock on more manageable paddocks, improving stocking intensity and beef output. A premium grain price year may justify expanding the cropping program at the expense of grazing area. This operational flexibility, managed by our experienced farm management team, is the key driver of mixed farming's historically higher total returns.</p>
+            <p style="font-size:.95rem;color:#555;line-height:1.75;margin-top:12px;margin-bottom:0;">Mixed farming properties typically require a higher minimum investment and a longer minimum term because the complexity of managing multiple enterprises requires greater capital, more sophisticated infrastructure, and longer time horizons to fully realise the value uplift from strategic management improvement. For investors who can commit $75,000 or more over a five-year term, mixed farming historically delivers our highest total returns across both income and appreciation.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="page-divider">&bull; &bull; &bull;</div>
+
+      <!-- ========== CHAPTER 6 ========== -->
+      <div class="guide-chapter" id="chapter-6">
+        <div class="chapter-number">Chapter Six</div>
+        <h2 class="chapter-title">Understanding Your Returns</h2>
+        <div class="chapter-intro">Agricultural co-investment generates returns through two distinct and complementary mechanisms. Understanding both — and how they compound together — is essential to appreciating the full value of farmland as an investment.</div>
+        <div class="guide-body">
+          <p>Many investors initially focus on one aspect of agricultural returns — either the quarterly cash distributions, or the long-term land value appreciation. The most successful agricultural co-investors understand that it is the combination of both that makes this asset class uniquely compelling. Together, operating income and capital appreciation create a total return profile that has historically outperformed most traditional asset classes over equivalent time periods.</p>
+
+          <h4>Source 1: Operating Income</h4>
+          <p>Operating income is generated by the farm business itself — the revenue from livestock sales, grain harvests, horticultural produce, or agistment fees, minus all operating costs including labour, inputs, fuel, repairs, insurance, and our management fee. The net farm income is then distributed to co-investors quarterly, proportional to their unit holding in the SPV. This quarterly cash flow is the most visible and most immediate component of your return, providing regular income that many investors use to supplement salary, fund retirement, or reinvest across additional properties.</p>
+
+          <h4>Source 2: Capital Appreciation</h4>
+          <p>Agricultural land in Australia has appreciated at an average of 7–9% per annum over the past decade, driven by the structural demand and supply dynamics described in earlier chapters. As a co-investor, you participate in this land value growth proportionally to your unit holding. Capital appreciation is typically realised at the end of the investment term when the property is either sold — with proceeds distributed to co-investors — or refinanced against the higher property value, releasing capital for distribution or reinvestment.</p>
+
+          <div class="example-calc">
+            <h5>Worked Example: $100,000 Invested in Mixed Farming</h5>
+            <div class="calc-row"><span>Investment amount</span><span>$100,000</span></div>
+            <div class="calc-row"><span>Investment term</span><span>5 years</span></div>
+            <div class="calc-row"><span>Target annual income return (mid-rate, 12.5% p.a.)</span><span>$12,500/year</span></div>
+            <div class="calc-row"><span>Total income distributions over 5 years</span><span>$62,500</span></div>
+            <div class="calc-row"><span>Land appreciation at 9% p.a. over 5 years (compounding)</span><span>~$53,900</span></div>
+            <div class="calc-row"><span>Estimated total return over 5 years</span><span>$116,400</span></div>
+          </div>
+
+          <p>Note that this worked example is illustrative only and based on mid-rate projections. Actual returns will vary based on farm performance, commodity prices, seasonal conditions, and land market dynamics. Our full financial models, including conservative and downside scenarios, are provided in the Information Memorandum for each property.</p>
+
+          <p>Distributions are paid quarterly, directly to your nominated bank account, on or before the last business day of each quarter. You will receive a detailed quarterly farm report alongside each distribution, explaining the performance drivers behind the income figure. There are no hidden fees or deductions beyond the management fee disclosed in the Information Memorandum.</p>
+
+          <div class="callout-box">
+            <h5>What Affects Your Returns?</h5>
+            <p>The key variables influencing your actual returns include: the farm type you select (mixed farming has historically outperformed but requires higher capital commitment); your investment term (longer terms allow the compounding effect of both income and appreciation to build); commodity prices in the relevant markets (beef, grain, horticulture); seasonal conditions (rainfall, temperature, drought risk); and broader land market dynamics in the region where your property is located.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="page-divider">&bull; &bull; &bull;</div>
+
+      <!-- ========== CHAPTER 7 ========== -->
+      <div class="guide-chapter" id="chapter-7">
+        <div class="chapter-number">Chapter Seven</div>
+        <h2 class="chapter-title">Historical Performance: A Decade of Data</h2>
+        <div class="chapter-intro">Past performance cannot guarantee future results, but understanding how Australian farmland has performed relative to other asset classes over the past decade provides important context for assessing its role in your portfolio.</div>
+        <div class="guide-body">
+          <p>Australian farmland has been one of the strongest-performing asset classes of the past decade, delivering consistent returns through multiple economic cycles, interest rate environments, and commodity price fluctuations. This consistency is not accidental — it reflects the structural demand and supply dynamics that underpin the agricultural land market, as well as the operational income component that provides returns even in years when land appreciation is moderate.</p>
+
+          <p>The Australian Bureau of Agricultural and Resource Economics and Sciences (ABARES) tracks agricultural land values across all major farming regions. According to ABARES data, median farmland values nationally have risen from approximately $1,900 per hectare in 2010 to over $6,800 per hectare in 2024 — a compound annual growth rate of approximately 9.4% over 14 years. In premium regions such as the New South Wales Central West and South-East Queensland cropping belt, values have risen even more sharply, reflecting the competitive pressure from institutional buyers targeting the highest-quality agricultural land.</p>
+
+          <table class="comparison-table">
+            <thead>
+              <tr>
+                <th>Asset Class</th>
+                <th>Average Annual Return (2014&ndash;2024)</th>
+                <th>Volatility</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Australian Farmland</td>
+                <td style="color:#2D5016;font-weight:700;">+10.2% p.a.</td>
+                <td>Low</td>
+              </tr>
+              <tr>
+                <td>ASX 200 (Total Return)</td>
+                <td>+8.1% p.a.</td>
+                <td>High</td>
+              </tr>
+              <tr>
+                <td>Australian Residential Property</td>
+                <td>+7.4% p.a.</td>
+                <td>Medium</td>
+              </tr>
+              <tr>
+                <td>Australian Government Bonds</td>
+                <td>+3.2% p.a.</td>
+                <td>Low&ndash;Medium</td>
+              </tr>
+              <tr>
+                <td>Term Deposits (avg. rate)</td>
+                <td>+2.1% p.a.</td>
+                <td>Very Low</td>
+              </tr>
+            </tbody>
+          </table>
+
+          <p>One of the most important attributes of agricultural land as an investment is its low correlation with traditional financial markets. During the COVID-19 market crash of March 2020, the ASX 200 fell more than 36% in a matter of weeks. Australian farmland values, by contrast, did not fall at all — in fact, demand for agricultural land increased in 2020 and 2021 as investors sought real assets uncorrelated with financial market volatility. This counter-cyclical characteristic makes agricultural co-investment an exceptionally valuable component of a diversified portfolio, providing ballast against the volatility of share portfolios without sacrificing return.</p>
+
+          <p>Farm income — the quarterly distribution component of returns — has also shown resilience through difficult periods. While drought conditions in 2018–2019 reduced farm income distributions in affected regions, properties with diversified enterprises, strong water security, and access to multiple markets continued to perform. Our portfolio through this period maintained distributions, though at reduced levels on some properties, before recovering strongly in subsequent seasons.</p>
+
+          <div class="callout-box">
+            <h5>Important Note</h5>
+            <p>Past performance is not indicative of future results. All investment involves risk, including the risk of loss of some or all of your invested capital. The data cited in this chapter reflects broad market averages and should not be taken as a guarantee of returns from any specific Aussie Prime Farms property. Please read the Product Disclosure Statement for each specific investment opportunity before investing.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="page-divider">&bull; &bull; &bull;</div>
+
+      <!-- ========== CHAPTER 8 ========== -->
+      <div class="guide-chapter" id="chapter-8">
+        <div class="chapter-number">Chapter Eight</div>
+        <h2 class="chapter-title">Land Appreciation vs. Income Returns</h2>
+        <div class="chapter-intro">Agricultural co-investment offers two entirely distinct profit drivers, each with its own dynamics, timing, and risk characteristics. Understanding both — and how they complement each other — is essential to building the right investment strategy.</div>
+        <div class="guide-body">
+          <p>When investors first encounter agricultural co-investment, they often ask: "Is this primarily an income investment or a capital growth investment?" The honest and most accurate answer is: it is both, simultaneously. The interplay between operating income and land appreciation is one of the defining characteristics of agricultural real assets, and separating these two streams conceptually — while understanding how they reinforce each other in practice — is the key to thinking clearly about agricultural investment.</p>
+
+          <h4>Land Appreciation: The Silent Compounder</h4>
+          <p>Land appreciation in Australian agriculture is driven by a set of forces that are largely independent of short-term farm income performance. Supply scarcity is the most fundamental: as detailed in Chapter 1, the pool of premium agricultural land is finite and in many regions shrinking. As institutional capital increasingly allocates to agricultural real assets — driven by the same structural food security and inflation protection arguments that attract individual co-investors — competition for quality properties intensifies. This institutional demand creates a persistent upward pressure on land values that has proved remarkably resilient across economic cycles.</p>
+
+          <p>Export demand growth plays an equally important role. As Asian middle-class populations continue to expand and their dietary preferences shift toward protein-rich foods, the long-term earnings potential of Australian agricultural land increases — and land values follow that earnings trajectory with a time lag. Climate change is also creating a form of scarcity premium for agricultural land with reliable water access in regions not subject to severe climate risk, further underpinning values in our target acquisition areas.</p>
+
+          <p>Infrastructure investment — particularly in regional road and rail networks, port facilities, and broadband connectivity — also drives land value uplift in affected regions. When a new port facility reduces transport costs for grain from a particular region, or when an upgraded highway shortens the trip to the feedlot, the productivity and profitability of affected properties increases, and land values adjust accordingly. Our property selection process specifically targets regions where planned or recently completed infrastructure investment is expected to drive value uplift over the investment term.</p>
+
+          <h4>Income Returns: The Quarterly Dividend</h4>
+          <p>Farm operating income is driven by three interlocking factors: commodity prices in the relevant markets, seasonal conditions affecting production volumes, and operational efficiency achieved by the farm management team. Of these three, operational efficiency is the factor most directly within our control — which is why we invest heavily in our management capability, our technology adoption, and our market relationships. A well-managed farm in an average season can outperform a poorly managed farm in a good season, and our track record demonstrates this consistently.</p>
+
+          <p>For investors who depend on regular cash flow — whether to supplement retirement income, fund ongoing expenses, or simply to experience the tangible reality of their investment generating returns — the quarterly income distribution is the most immediate and satisfying aspect of agricultural co-investment. Knowing that every three months, your share of the farm's net income arrives in your bank account, regardless of what equity markets are doing, is a qualitatively different experience from watching a share portfolio fluctuate daily.</p>
+
+          <h4>The Compounding Effect of Both Streams</h4>
+          <p>Long-term investors — those who commit for seven to ten years or more — historically benefit most from the compounding interaction of both return streams. The income distributions received during the investment period can be reinvested, whether into additional co-investment units or into other assets, while the land value continues to compound beneath them. An investor who reinvests their quarterly distributions across additional agricultural properties effectively accelerates their exposure to land appreciation while maintaining the income characteristics of their portfolio. Our investor relations team can model specific compounding scenarios for investors who wish to explore multi-property, long-term agricultural investment strategies.</p>
+
+          <div class="callout-box">
+            <h5>The Bottom Line</h5>
+            <p>An investor focused only on income misses the compounding land value story. An investor focused only on land appreciation misses the quarterly cash flow benefit that funds lifestyle or reinvestment. The most effective agricultural co-investors hold both perspectives simultaneously and select properties that offer a balance appropriate to their individual circumstances, risk tolerance, and investment objectives.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="page-divider">&bull; &bull; &bull;</div>
+
+      <!-- ========== CHAPTER 9 ========== -->
+      <div class="guide-chapter" id="chapter-9">
+        <div class="chapter-number">Chapter Nine</div>
+        <h2 class="chapter-title">Risk Factors and How We Manage Them</h2>
+        <div class="chapter-intro">Every investment carries risk. The most trustworthy investment managers are those who name their risks clearly and explain specifically how they manage them — not those who minimise or obscure them. Here is our honest assessment.</div>
+        <div class="guide-body">
+          <p>Agricultural investment involves real risks. Farming is conducted in the natural environment, where weather, biology, and global commodity markets interact in ways that cannot be fully controlled or predicted. A manager who tells you otherwise is not being honest. What distinguishes excellent agricultural investment managers from poor ones is not the absence of risk, but the rigour with which they identify, quantify, and mitigate those risks before investing your capital — and the transparency with which they report on risk events when they occur.</p>
+
+          <ul class="check-list">
+            <li>
+              <div><strong>Drought Risk</strong><br>Australia's climate includes periodic severe droughts that can significantly reduce farm income and, in extreme cases, result in livestock losses or complete crop failure in affected regions.<br><br><em>Our mitigation:</em> Every property we acquire must demonstrate permanent water security through a combination of bore licences, dam capacity, river access, or irrigation entitlements. We select drought-resilient cattle breeds and crop varieties suited to the specific climate profile of each property. We maintain comprehensive farm insurance including multi-peril crop insurance on relevant properties. We target regions with historically more reliable rainfall or access to irrigated areas as a buffer against seasonal variability.</div>
+            </li>
+            <li>
+              <div><strong>Commodity Price Risk</strong><br>Farm income is directly affected by the prices received for livestock, grain, and other produce. Commodity prices can fall rapidly in response to global supply and demand shifts, currency movements, or changes in trade policy.<br><br><em>Our mitigation:</em> We maintain a portfolio diversified across farm types with different commodity exposures, so that a fall in beef prices does not simultaneously affect grain and horticultural properties. Where available and economically sensible, we execute forward contracts to lock in pricing for a portion of expected production. We develop multiple market channels for each farm enterprise, reducing dependence on any single buyer or market.</div>
+            </li>
+            <li>
+              <div><strong>Operational Risk</strong><br>Farm operations can be disrupted by equipment failure, disease outbreaks in livestock or crops, pest infestations, fire, or the loss of key personnel.<br><br><em>Our mitigation:</em> Our in-house management team provides operational oversight and business continuity across all properties. We maintain relationships with experienced local farm managers who can step in rapidly in the event of personnel changes. We conduct regular property inspections and maintain preventative maintenance programs for all critical infrastructure. Comprehensive property and liability insurance is maintained on all holdings.</div>
+            </li>
+            <li>
+              <div><strong>Liquidity Risk</strong><br>Agricultural co-investments are not liquid assets. Unlike shares, you cannot sell your units on a daily basis. Your capital is committed for the minimum investment term stated in the relevant Information Memorandum.<br><br><em>Our mitigation:</em> We communicate minimum terms clearly and prominently before you invest — there is no ambiguity about the illiquid nature of this investment. After the minimum term, we provide a structured secondary transfer process that allows investors who wish to exit to transfer their units to a new investor. Our investor relations team maintains a list of interested buyers for co-investment units on a best-efforts basis, though we cannot guarantee liquidity.</div>
+            </li>
+            <li>
+              <div><strong>Regulatory Risk</strong><br>Changes to Australian agricultural, environmental, water, or financial regulation could affect farm operations, water rights, or the legal structure of co-investment vehicles.<br><br><em>Our mitigation:</em> Our legal and compliance team monitors regulatory developments continuously. Our investment structures are designed with independent legal advice to comply with applicable ASIC requirements and are regularly reviewed as regulations evolve. Our water rights are held under perpetual licences wherever possible, providing the strongest available protection against future regulatory change.</div>
+            </li>
+            <li>
+              <div><strong>Market Risk</strong><br>Agricultural land values, while historically strong, can be affected by broader economic conditions, particularly if institutional buyers reduce their allocation to agricultural assets.<br><br><em>Our mitigation:</em> We maintain a long-term hold strategy and never acquire properties on the assumption of short-term price appreciation. Our financial models are built on conservative assumptions with explicit downside scenarios stress-tested. We do not use leverage at the investor level — your capital is not borrowed against, and you will not face a margin call.</div>
+            </li>
+          </ul>
+
+          <div class="callout-box">
+            <h5>Our Philosophy</h5>
+            <p>We never promise what we cannot deliver. Our financial projections are built on conservative base-case assumptions, with downside scenarios explicitly modelled and stress-tested. If a property cannot deliver acceptable returns under conservative assumptions, we do not bring it to investors. We would rather show you fewer opportunities and deliver on every one of them than show you many and disappoint.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="page-divider">&bull; &bull; &bull;</div>
+
+      <!-- ========== CHAPTER 10 ========== -->
+      <div class="guide-chapter" id="chapter-10">
+        <div class="chapter-number">Chapter Ten</div>
+        <h2 class="chapter-title">Tax Considerations for Farm Investors</h2>
+        <div class="chapter-intro">Agricultural co-investment can interact with the Australian tax system in ways that are potentially advantageous to investors. However, tax treatment is highly dependent on individual circumstances, and professional advice is essential.</div>
+        <div class="guide-body">
+          <p>This chapter provides a general overview of the key tax considerations relevant to Australian agricultural co-investors. It is not tax advice. The Australian tax system is complex and individual circumstances vary enormously — the tax outcome for a high-income salaried investor will differ substantially from that of a retiree, a trust structure, or an SMSF. Before investing, you should obtain independent advice from a qualified tax adviser with specific experience in Australian agricultural investment structures.</p>
+
+          <h4>Primary Production Concessions</h4>
+          <p>Australian tax law provides a number of concessions specifically for primary production activities, reflecting the historical importance of agriculture to the national economy. These include accelerated depreciation for certain farm assets — including water facilities, fencing, and fodder storage assets — which may be claimed in the year of acquisition rather than over the asset's effective life. Additionally, primary production businesses may be eligible for certain income averaging provisions that can reduce the effective tax rate on fluctuating farm income. Whether and how these concessions apply to co-investment structures depends on the specific structure used and the investor's tax circumstances.</p>
+
+          <h4>Capital Gains Tax</h4>
+          <p>When a co-investment property is sold at the end of the investment term, any gain in the value of your units above your cost base may be subject to capital gains tax. Individuals who have held their units for more than 12 months are generally eligible for the 50% CGT discount, effectively halving the taxable capital gain. For investors in higher income tax brackets, holding agricultural co-investments through a trust or company structure may offer additional tax planning opportunities. The timing of property sales — and therefore the realisation of capital gains — is determined by the investment term and the conditions of the co-investor agreement.</p>
+
+          <h4>Distribution Taxation</h4>
+          <p>Quarterly income distributions from the farm SPV are treated as income in the year received, taxed at your marginal tax rate. The nature of those distributions — whether they represent business income, rental income, or return of capital — will be detailed in the annual tax statement provided to each co-investor. Our accounting team prepares comprehensive investor tax packs annually, including all information required to complete your tax return in relation to your co-investment holding.</p>
+
+          <h4>SMSF Considerations</h4>
+          <p>Many of our investors hold their co-investment through a Self-Managed Superannuation Fund. Agricultural land held by an SMSF can qualify as a permissible asset under the Superannuation Industry (Supervision) Act 1993, subject to compliance with the fund's trust deed, the arm's length dealing requirements, and the in-house assets rules. SMSF investments in agricultural SPVs may benefit from the concessional tax rates applicable within superannuation (15% on accumulation phase income, potentially 0% in pension phase). However, SMSF investment in agricultural co-investments requires careful legal review, and we strongly recommend consulting your SMSF administrator and a specialist SMSF adviser before proceeding.</p>
+
+          <div class="callout-box" style="background:#fff3cd;border-left-color:#C8960C;">
+            <h5 style="color:#C8960C;">Important: Always Seek Professional Tax Advice</h5>
+            <p style="font-size:1rem;"><strong>Always consult a qualified tax adviser familiar with Australian agricultural investment before investing. Tax treatment varies significantly based on individual circumstances, investment structure, holding period, and applicable legislation at the time of realisation. Nothing in this guide constitutes tax advice.</strong></p>
+          </div>
+        </div>
+      </div>
+
+      <div class="page-divider">&bull; &bull; &bull;</div>
+
+      <!-- ========== CHAPTER 11 ========== -->
+      <div class="guide-chapter" id="chapter-11">
+        <div class="chapter-number">Chapter Eleven</div>
+        <h2 class="chapter-title">How to Evaluate a Farming Property</h2>
+        <div class="chapter-intro">Professional agricultural investors follow a disciplined evaluation process that examines every dimension of a property's quality, productivity, risk, and value. Here is the eight-point framework we apply — and that you can use to assess any agricultural investment opportunity.</div>
+        <div class="guide-body">
+          <p>Property evaluation is both a science and an art. The science lies in the systematic assessment of measurable factors — soil test results, water licence volumes, infrastructure condition scores, production yield histories. The art lies in synthesising those factors into an overall judgement about whether a specific property, at a specific price, in a specific market environment, represents compelling value for co-investors. After evaluating hundreds of properties over more than two decades, our team has distilled this process into eight critical evaluation dimensions.</p>
+
+          <ul class="check-list">
+            <li>
+              <div><strong>1. Water Security</strong><br>Water is the single most important determinant of agricultural property value and productive resilience in Australia. We assess the volume and reliability of all water sources — permanent water rights and their licence conditions, dam capacity relative to annual evaporation and livestock demand, bore depth and yield, river access entitlements, and rainfall reliability using 25-year Bureau of Meteorology data. Properties without demonstrable long-term water security are rejected regardless of other positive attributes.</div>
+            </li>
+            <li>
+              <div><strong>2. Soil Quality</strong><br>Productive soil is an irreplaceable agricultural asset. We commission independent soil testing across multiple sites on each property to assess soil health, pH levels, nutrient profiles (nitrogen, phosphorus, potassium, and micronutrients), organic matter content, and erosion history. Our agronomists provide a soil capability rating and a remediation cost estimate for any identified deficiencies, which is factored into our financial modelling.</div>
+            </li>
+            <li>
+              <div><strong>3. Location &amp; Access</strong><br>A farm's location determines its operating costs, market access, and long-term value trajectory. We assess proximity to grain receival facilities, livestock markets, abattoirs, and port facilities; the condition of road and rail infrastructure serving the property; access to essential services for farm workers; and regional development trends that may affect future land values positively or negatively.</div>
+            </li>
+            <li>
+              <div><strong>4. Land Title</strong><br>Every property we acquire must have clear, unencumbered freehold title. We conduct a comprehensive legal title search, including historical title records, easements, covenants, caveats, and any registered encumbrances. Survey accuracy is verified against title boundaries. Any title issues that cannot be resolved before acquisition result in the property being removed from consideration.</div>
+            </li>
+            <li>
+              <div><strong>5. Farm Infrastructure</strong><br>The quality and condition of farm infrastructure — fencing, yards, sheds, silos, irrigation systems, pump infrastructure, staff accommodation, and road networks within the property — directly affects both operating costs and property value. We commission independent condition assessments for all major infrastructure items and develop a capital works schedule for the investment term based on expected maintenance and improvement requirements.</div>
+            </li>
+            <li>
+              <div><strong>6. Historical Production Data</strong><br>We require access to at least five years of detailed production records for any property under serious consideration. These records include yield data for cropping areas, stocking rate histories and livestock sale records for grazing properties, water usage records, input cost histories, and maintenance expenditure. Historical production data allows us to calibrate our forward financial projections against actual property performance rather than relying solely on theoretical capacity assessments.</div>
+            </li>
+            <li>
+              <div><strong>7. Local Market Dynamics</strong><br>Agricultural land values are highly localised. A national average appreciation rate tells you relatively little about what a specific property in a specific region will do over a five-year investment term. We analyse comparable sales within the same soil type, rainfall zone, and agricultural use classification for the preceding three years, adjusting for improvements and location advantages, to determine whether the acquisition price represents fair or compelling value.</div>
+            </li>
+            <li>
+              <div><strong>8. Management Plan</strong><br>The quality of the operational management plan for the investment period is as important as the quality of the property itself. We develop a detailed five-year management plan for every property before acquisition, covering enterprise mix, stocking rates or cropping programs, capital improvement works schedule, market channels, staffing requirements, and contingency strategies for adverse seasons. This plan forms the basis of our investor reporting commitments and the target financial projections disclosed in the Information Memorandum.</div>
+            </li>
+          </ul>
+
+          <div class="callout-box">
+            <h5>How We Do It at Aussie Prime Farms</h5>
+            <p>Every property we offer to co-investors has passed a minimum 90-day due diligence process encompassing all eight of the dimensions above, including independent agronomic assessment, soil testing, water audit, infrastructure condition reports, legal title review, and independent valuation. We reject more than nine out of every ten properties we initially evaluate. The one in ten that survives this process is the one we bring to you.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="page-divider">&bull; &bull; &bull;</div>
+
+      <!-- ========== CHAPTER 12 ========== -->
+      <div class="guide-chapter" id="chapter-12">
+        <div class="chapter-number">Chapter Twelve</div>
+        <h2 class="chapter-title">The Co-Ownership Legal Structure</h2>
+        <div class="chapter-intro">The legal architecture of agricultural co-investment is designed to protect your interests as a co-owner while providing the operational flexibility needed to manage a working farm effectively. Understanding this structure is important for every investor.</div>
+        <div class="guide-body">
+          <p>Every property offered by Aussie Prime Farms is held in a separate Special Purpose Vehicle, established specifically for that single investment. This structural separation is a fundamental protection for co-investors: it means that the performance, liabilities, and legal risks of any one property are entirely ring-fenced from those of any other. If one property experiences an adverse season, that has no legal or financial impact on investors in any other SPV.</p>
+
+          <h4>The Special Purpose Vehicle</h4>
+          <p>Each SPV is typically structured as a unit trust, though in some cases a proprietary company structure is used where it provides particular tax or administrative advantages for the specific investment. The unit trust or company is established by Aussie Prime Farms as the responsible entity, with independent legal counsel retained to document and review the structure. The trust deed or company constitution sets out the rights of all unit holders or shareholders in detail, including their entitlement to distributions, their voting rights on major decisions, their information rights, and the mechanism for exit at the end of the investment term.</p>
+
+          <h4>How Your Ownership Interest Is Documented</h4>
+          <p>When you invest in a co-investment offering, you purchase units in the relevant SPV proportional to your investment amount relative to the total co-investment pool. Your unit holding is recorded in the unit register maintained by the responsible entity, which constitutes your legal record of ownership. You receive a co-ownership certificate confirming your unit holding. The SPV itself holds the freehold title to the agricultural property in its name, and as a unit holder you have a beneficial interest in that underlying asset proportional to your units.</p>
+
+          <h4>Your Rights as a Co-Investor</h4>
+          <p>The co-investor agreement and unit trust deed set out a comprehensive suite of investor rights designed to protect your interests throughout the investment term. These include: the right to receive quarterly financial reports and farm performance summaries; the right to vote on major decisions affecting the property (including disposal, significant capital expenditure above agreed thresholds, and changes to the management arrangement); the right to inspect financial statements; and the right to participate in the proceeds of any property sale or refinancing in proportion to your unit holding. We take these governance rights seriously — they exist to hold us accountable to you.</p>
+
+          <h4>Exit Mechanism</h4>
+          <p>After the stated minimum investment term, co-investors who wish to exit have two primary mechanisms available. The first is a secondary transfer, in which units are transferred to a new investor — either sourced through our investor waitlist or independently by the exiting investor. The second is participation in a property sale, which typically occurs at or after the end of the investment term when the investment committee determines conditions are optimal for realising full value from the asset. Proceeds from a property sale are distributed to all co-investors in proportion to their unit holding, after deduction of any outstanding costs and disposal fees as disclosed in the Information Memorandum.</p>
+
+          <h4>ASIC Compliance</h4>
+          <p>Our co-investment structures are designed to comply with the managed investment scheme provisions of the Corporations Act 2001 (Cth) and applicable ASIC regulatory guidance. All investment products issued to retail investors are accompanied by a compliant Product Disclosure Statement. Our legal and compliance team conducts ongoing monitoring of regulatory developments to ensure our structures remain compliant as legislation and regulatory guidance evolve.</p>
+
+          <div class="callout-box">
+            <h5>Your Investment Is Backed by Real Land</h5>
+            <p>Unlike an investment in shares of an agricultural company — which is ultimately a claim on the company's earnings and balance sheet, subject to all the risks of corporate governance and financial markets — your co-investment in an Aussie Prime Farms SPV is ultimately backed by the physical value of Australian agricultural land. Land that has been in productive use for generations, that cannot be manufactured, and that feeds a continent. That is the foundation of your investment.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="page-divider">&bull; &bull; &bull;</div>
+
+      <!-- ========== CHAPTER 13 ========== -->
+      <div class="guide-chapter" id="chapter-13">
+        <div class="chapter-number">Chapter Thirteen</div>
+        <h2 class="chapter-title">Your Step-by-Step Investment Journey</h2>
+        <div class="chapter-intro">From your first visit to our website to the moment your first distribution lands in your bank account, we have designed every step of the investment journey to be clear, straightforward, and supported by our team.</div>
+        <div class="guide-body">
+          <p>We know that the prospect of making a first agricultural co-investment can feel unfamiliar — a different asset class, a different language, a different process from buying shares or choosing a managed fund. We have designed our investment process specifically to reduce that unfamiliarity and give you confidence at every step. Here is exactly what to expect.</p>
+
+          <ol class="numbered-steps">
+            <li>
+              <div><strong>Explore Properties</strong><br>Browse our current investment opportunities at aussieprimefarms.com. Each property listing includes a property overview, location and aerial photography, farm type and enterprise description, headline financial projections, key property statistics, and a summary of the due diligence completed. Our listings are designed to give you a genuinely informative first impression of each opportunity without burying you in detail — the full detail comes in the Information Memorandum at the next stage.</div>
+            </li>
+            <li>
+              <div><strong>Register Interest</strong><br>Submit an expression of interest for your chosen property through our online portal. This is a non-binding step — it simply registers your interest and triggers a follow-up from our investor relations team. We will contact you within one business day to answer initial questions, discuss your investment objectives, and confirm your eligibility for the specific offering.</div>
+            </li>
+            <li>
+              <div><strong>Receive the Information Memorandum</strong><br>We will provide you with the full legal Information Memorandum (IM) for the property. The IM includes the Product Disclosure Statement, the detailed financial model (including base case, conservative case, and downside scenario projections), the agronomic and soil assessment reports, the legal structure documents including the unit trust deed and co-investor agreement, and the management plan for the investment term. Take the time to read the IM carefully. Our investor relations team is available to answer questions on any aspect of the document.</div>
+            </li>
+            <li>
+              <div><strong>Seek Independent Advice</strong><br>We strongly recommend — and for retail investors, regulatory requirements may require — that you consult a qualified financial adviser and solicitor before committing to invest. Your financial adviser can help you assess whether the investment is appropriate for your overall portfolio and circumstances. Your solicitor can review the co-investor agreement to ensure you understand your rights and obligations. We will never discourage you from seeking independent advice — an informed investor is a confident investor, and confident investors are our best long-term clients.</div>
+            </li>
+            <li>
+              <div><strong>Complete KYC/AML Verification</strong><br>In compliance with Australian anti-money laundering and know-your-customer requirements, all investors must complete identity verification before their investment is confirmed. Our online verification process takes approximately 10 minutes and requires photographic identification and proof of address. The process is fully digital and handled through our secure, ASIC-regulated platform.</div>
+            </li>
+            <li>
+              <div><strong>Execute the Investment Deed</strong><br>Once your identity is verified and you have confirmed your intention to invest, you will execute the co-investor agreement electronically through our digital signing platform. This is a legally binding agreement that formalises your commitment to invest and sets out your rights and obligations as a co-owner of the property.</div>
+            </li>
+            <li>
+              <div><strong>Transfer Funds</strong><br>Transfer your investment amount via bank transfer to the property SPV trust account, the details of which are provided in your investment confirmation documentation. Funds are held in the SPV trust account until the co-investment pool reaches the required total, at which point the property acquisition is completed. If the co-investment pool does not reach the required total within the stated subscription period, your funds are returned in full.</div>
+            </li>
+            <li>
+              <div><strong>Receive Confirmation &amp; Welcome Pack</strong><br>Once your funds are received and the property acquisition is completed, you will receive your co-ownership certificate confirming your unit holding, your investor welcome pack including introductory information about the property and farm management team, and your login credentials for our investor portal where you can access all future reports and statements.</div>
+            </li>
+            <li>
+              <div><strong>Receive Quarterly Farm Reports</strong><br>From the first full quarter after your investment is confirmed, you will receive comprehensive quarterly farm performance reports covering production results for the period, financial statements for the SPV, commodity market commentary, seasonal conditions overview, capital works progress, and an outlook for the coming quarter. These reports are prepared by our farm management team and reviewed by our independent accountants.</div>
+            </li>
+            <li>
+              <div><strong>Receive Quarterly Distributions</strong><br>Net farm income distributions are paid directly to your nominated bank account on or before the last business day of each calendar quarter. Your distribution amount is proportional to your unit holding in the SPV. Each distribution is accompanied by a detailed statement explaining the income calculation. We aim to provide distributions that are consistent with or above the projections in the Information Memorandum, though actual amounts will vary with seasonal conditions and commodity prices.</div>
+            </li>
+          </ol>
+        </div>
+      </div>
+
+      <div class="page-divider">&bull; &bull; &bull;</div>
+
+      <!-- ========== CHAPTER 14 ========== -->
+      <div class="guide-chapter" id="chapter-14">
+        <div class="chapter-number">Chapter Fourteen</div>
+        <h2 class="chapter-title">Frequently Asked Questions</h2>
+        <div class="chapter-intro">Honest answers to the questions we hear most often from prospective co-investors. If your question is not answered here, our investor relations team is available to help.</div>
+        <div class="guide-body">
+
+          <div class="faq-item">
+            <div class="faq-q">Do I need to be an accredited or wholesale investor to invest?</div>
+            <p class="faq-a">No — Aussie Prime Farms co-investment products are available to both eligible retail investors and wholesale investors. Our Product Disclosure Statement sets out the eligibility criteria and minimum investment amounts applicable to each investor category. Retail investor protections, including a mandatory cooling-off period and compliant PDS disclosure, apply to all retail offerings. If you are uncertain of your classification, our investor relations team can guide you through the relevant criteria.</p>
+          </div>
+
+          <div class="faq-item">
+            <div class="faq-q">Can I invest through my Self-Managed Superannuation Fund (SMSF)?</div>
+            <p class="faq-a">Yes, subject to your SMSF trust deed and compliance with the Superannuation Industry (Supervision) Act 1993 requirements. Agricultural co-investment through an SMSF is a strategy used by a significant number of our investors, particularly those approaching or in retirement who value the combination of quarterly income distributions and long-term capital preservation that agricultural land provides. We strongly recommend consulting your SMSF administrator and a specialist SMSF adviser before proceeding to ensure the investment is compliant with your fund's specific deed and investment strategy.</p>
+          </div>
+
+          <div class="faq-item">
+            <div class="faq-q">What if I need my money back before the end of the investment term?</div>
+            <p class="faq-a">Co-investments are illiquid for the stated minimum investment term, and this is clearly communicated before you invest. We do not offer early redemption under any circumstances — this is not a managed fund with daily unit pricing. If your circumstances change during the investment term and you need to exit, your options are: to find a willing buyer for your units independently, or to register on our secondary transfer waitlist, where we match sellers with interested new investors on a best-efforts basis. We cannot guarantee that a secondary transfer buyer will be available. For this reason, we strongly advise investors to commit only capital they are confident they will not need access to during the stated term.</p>
+          </div>
+
+          <div class="faq-item">
+            <div class="faq-q">How often will I receive updates on my investment?</div>
+            <p class="faq-a">You will receive quarterly farm performance reports, quarterly financial statements from the SPV, and a comprehensive annual investor review that covers the full year's performance, market outlook, and strategic priorities for the coming year. You also have access to our investor portal at all times, where current property reports and financial statements are available. Additionally, you can contact your dedicated investor relations manager at any time — we pride ourselves on being accessible and responsive to our investors' questions.</p>
+          </div>
+
+          <div class="faq-item">
+            <div class="faq-q">Can I invest in multiple properties at the same time?</div>
+            <p class="faq-a">Yes, and many of our investors choose to do exactly that. Building a diversified agricultural portfolio across two or three properties of different farm types — for example, a cattle station combined with a cropping property — provides natural diversification across commodity exposures, seasonal risk profiles, and return characteristics. A portfolio blending the steady income of a cropping property with the higher total return potential of a mixed farming operation can produce a very compelling risk-adjusted outcome. Our investor relations team can help you model specific portfolio combinations.</p>
+          </div>
+
+          <div class="faq-item">
+            <div class="faq-q">What happens if commodity prices fall significantly during my investment term?</div>
+            <p class="faq-a">Our conservative financial models include explicit downside scenarios that model the impact of commodity price falls of 20–35% on farm income and total returns. In such scenarios, quarterly distributions are likely to be reduced — but they are generally not eliminated, because our farms carry relatively low debt, our operating cost base is managed conservatively, and land values have historically remained resilient or continued to appreciate even during commodity downturns. We will always communicate clearly and promptly if farm performance is tracking below projections, and we will update our outlook in the following quarterly report.</p>
+          </div>
+
+          <div class="faq-item">
+            <div class="faq-q">Is Aussie Prime Farms regulated by ASIC?</div>
+            <p class="faq-a">Yes. We operate under applicable Australian Securities and Investments Commission regulatory frameworks. All retail investment products are issued with a compliant Product Disclosure Statement. Our responsible entity obligations, including the duty to act in the best interests of co-investors, are enforceable under Australian law. We take our regulatory obligations seriously and invest significantly in our compliance and legal team to ensure we meet and exceed applicable standards.</p>
+          </div>
+
+          <div class="faq-item">
+            <div class="faq-q">How do I get started?</div>
+            <p class="faq-a">Visit aussieprimefarms.com and browse our current investment opportunities — each property listing is designed to give you everything you need to make an informed initial assessment. When you find a property that interests you, click "Register Interest" to submit a non-binding expression of interest. Our investor relations team will contact you within one business day to answer any initial questions and guide you through the next steps. Alternatively, you can book a free 30-minute consultation with one of our senior investment advisers through our Consultations page, or join our priority investor waitlist to receive early notification of new property releases.</p>
+          </div>
+
+        </div>
+      </div>
+
+      <div class="page-divider">&bull; &bull; &bull;</div>
+
+      <!-- ========== CHAPTER 15 ========== -->
+      <div class="guide-chapter" id="chapter-15">
+        <div class="chapter-number">Chapter Fifteen</div>
+        <h2 class="chapter-title">Next Steps: Your First Investment</h2>
+        <div class="chapter-intro">You have now read everything you need to understand Australian agricultural co-investment and assess whether it belongs in your investment portfolio. The question is no longer "what is this?" — the question is "what do I do next?"</div>
+        <div class="guide-body">
+          <p>We have written this guide to be genuinely useful, not to sell you something you should not buy. Agricultural co-investment is not right for every investor — it requires patient capital, a genuine appetite for real asset exposure, and an acceptance that farm income can fluctuate with seasons and markets. If those characteristics suit your investment objectives and personal circumstances, we believe it offers one of the most compelling risk-adjusted returns available in the Australian investment landscape today.</p>
+
+          <p>If you have reached this final chapter, you have invested the time to understand what we do, how we do it, and what it means for your capital. That puts you well ahead of most investors who approach us with questions. You are now in a position to make an informed decision about whether to take the next step, and to do so with confidence rather than uncertainty.</p>
+
+          <p>We offer three clear pathways forward. Each is designed for a different stage of readiness, and all of them are completely without obligation. We will not chase you, pressure you, or add you to any marketing list without your explicit consent.</p>
+
+          <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:24px;margin:40px 0;">
+            <div style="background:white;border-radius:12px;padding:32px;box-shadow:0 2px 20px rgba(0,0,0,.08);border-top:4px solid #2D5016;text-align:center;">
+              <div style="font-size:2rem;margin-bottom:12px;">&#x1F331;</div>
+              <div style="font-family:'Playfair Display',serif;font-size:1.15rem;color:#2D5016;font-weight:700;margin-bottom:10px;">Browse Properties</div>
+              <p style="font-size:.88rem;color:#666;line-height:1.65;margin-bottom:20px;">Ready to see what's available right now? Browse our current investment opportunities, review financial projections, and register your interest in any property that appeals.</p>
+              <a href="invest.html" class="btn btn-gold" style="display:inline-block;padding:12px 24px;font-size:.9rem;">View Current Listings &rarr;</a>
+            </div>
+            <div style="background:white;border-radius:12px;padding:32px;box-shadow:0 2px 20px rgba(0,0,0,.08);border-top:4px solid #C8960C;text-align:center;">
+              <div style="font-size:2rem;margin-bottom:12px;">&#x1F4AC;</div>
+              <div style="font-family:'Playfair Display',serif;font-size:1.15rem;color:#2D5016;font-weight:700;margin-bottom:10px;">Book a Consultation</div>
+              <p style="font-size:.88rem;color:#666;line-height:1.65;margin-bottom:20px;">Not quite ready to browse properties, or prefer to talk it through first? Book a free 30-minute consultation with one of our senior investment advisers. No pressure, just honest conversation.</p>
+              <a href="funnel-consultation.html" class="btn btn-outline-green" style="display:inline-block;padding:12px 24px;font-size:.9rem;border:2px solid #2D5016;color:#2D5016;border-radius:8px;font-weight:700;text-decoration:none;">Book Free Consultation &rarr;</a>
+            </div>
+            <div style="background:white;border-radius:12px;padding:32px;box-shadow:0 2px 20px rgba(0,0,0,.08);border-top:4px solid #B85C38;text-align:center;">
+              <div style="font-size:2rem;margin-bottom:12px;">&#x23F0;</div>
+              <div style="font-family:'Playfair Display',serif;font-size:1.15rem;color:#2D5016;font-weight:700;margin-bottom:10px;">Join the Waitlist</div>
+              <p style="font-size:.88rem;color:#666;line-height:1.65;margin-bottom:20px;">Our properties frequently sell out quickly. Join our priority investor waitlist to receive advance notice of new property releases before they are publicly listed — so you never miss an opportunity.</p>
+              <a href="funnel-waitlist.html" class="btn btn-outline-green" style="display:inline-block;padding:12px 24px;font-size:.9rem;border:2px solid #B85C38;color:#B85C38;border-radius:8px;font-weight:700;text-decoration:none;">Join Priority Waitlist &rarr;</a>
+            </div>
+          </div>
+
+          <p>Australian farmland has fed nations and created generational wealth for farming families for over 200 years. The land that produces some of the world's most sought-after beef, the cleanest grain, and the most premium agricultural products is a genuinely finite resource in a world of growing food demand. Through Aussie Prime Farms, that same opportunity is now available to you — without the operational burden, without the need for farming expertise, and without the need for millions of dollars of starting capital. You can co-own a piece of Australia's most productive land, receive quarterly income from it, and participate in its long-term appreciation — all managed by a team that does this full time, every day, for investors like you.</p>
+
+          <p>We look forward to welcoming you as a co-owner of Australian farmland.</p>
+
+          <div class="signature-block">
+            <div class="signature-name">James Hartley</div>
+            <div class="signature-title">CEO &amp; Co-Founder, Aussie Prime Farms</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- CTA Section -->
+      <div class="cta-section">
+        <div style="font-family:'Lato',sans-serif;font-size:.8rem;font-weight:900;letter-spacing:.2em;text-transform:uppercase;color:#C8960C;margin-bottom:16px;">Take the Next Step</div>
+        <h2 style="font-family:'Playfair Display',serif;font-size:clamp(1.8rem,3vw,2.4rem);color:white;margin-bottom:16px;line-height:1.2;">Ready to Invest in Australian Farmland?</h2>
+        <p style="color:rgba(255,255,255,.8);font-size:1rem;max-width:520px;margin:0 auto 36px;line-height:1.7;">Join hundreds of Australians who have already made agricultural co-investment a core part of their financial strategy. Our team is ready to guide you through every step.</p>
+        <div class="btn-row" style="display:flex;gap:16px;justify-content:center;flex-wrap:wrap;">
+          <a href="invest.html" class="btn btn-gold" style="padding:14px 32px;font-size:1rem;">Browse Current Listings</a>
+          <a href="funnel-consultation.html" style="display:inline-block;padding:14px 32px;font-size:1rem;background:rgba(255,255,255,.12);color:white;border:1px solid rgba(255,255,255,.3);border-radius:8px;font-family:'Lato',sans-serif;font-weight:700;text-decoration:none;">Book a Free Consultation</a>
+          <a href="funnel-waitlist.html" style="display:inline-block;padding:14px 32px;font-size:1rem;background:transparent;color:rgba(255,255,255,.7);border:1px solid rgba(255,255,255,.15);border-radius:8px;font-family:'Lato',sans-serif;font-weight:700;text-decoration:none;">Join Priority Waitlist</a>
+        </div>
+      </div>
+
+      <!-- Risk Disclaimer -->
+      <div class="risk-note">
+        <strong style="display:block;margin-bottom:8px;color:#666;">Important Risk Disclosure</strong>
+        This guide is provided by Aussie Prime Farms for general informational purposes only. It does not constitute financial product advice, legal advice, or tax advice. Past performance of Australian agricultural land is not indicative of future results. Investing in agricultural co-investment products involves risk, including the risk of loss of some or all of your invested capital. Returns from farm investments can vary significantly with seasonal conditions, commodity prices, and land market movements. You should read the Product Disclosure Statement for any specific investment product in full before investing, and consider obtaining independent financial, legal, and tax advice from qualified professionals familiar with your individual circumstances. Aussie Prime Farms operates under applicable ASIC regulatory frameworks. ABN: 00 000 000 000.
+      </div>
+
+    </div><!-- /.guide-wrap -->
+  </div><!-- /main guide content -->
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="footer-logo-text">Aussie Prime Farms</div>
+          <div class="footer-tagline">Own the Land That Feeds a Nation</div>
+          <p>We connect everyday Australians with premium agricultural co-investment opportunities, professionally managed end-to-end.</p>
+          <div class="social-links">
+            <a href="#" class="social-link" aria-label="LinkedIn">in</a>
+            <a href="#" class="social-link" aria-label="Facebook">f</a>
+            <a href="#" class="social-link" aria-label="Twitter">&#x1D54F;</a>
+            <a href="#" class="social-link" aria-label="Instagram">ig</a>
+          </div>
+        </div>
+        <div>
+          <h5>Quick Links</h5>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="invest.html">Investment Opportunities</a></li>
+            <li><a href="blog.html">The Journal</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+            <li><a href="guide.html">Investor Guide</a></li>
+            <li><a href="funnel-calculator.html">Returns Calculator</a></li>
+            <li><a href="funnel-consultation.html">Book a Consultation</a></li>
+          </ul>
+        </div>
+        <div>
+          <h5>Contact</h5>
+          <div class="footer-contact-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 13a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            <span>1800 000 000</span>
+          </div>
+          <div class="footer-contact-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            <span>invest@aussieprimefarms.com.au</span>
+          </div>
+          <div class="footer-contact-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            <span>Level 10, 123 Eagle Street<br>Brisbane QLD 4000</span>
+          </div>
+          <div class="footer-newsletter" style="margin-top:24px;">
+            <h5 style="margin-bottom:12px;">Newsletter</h5>
+            <form data-email-form action="#">
+              <input type="email" placeholder="Your email address" required>
+              <button type="submit">Subscribe to the Journal</button>
+            </form>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div class="footer-bottom-left">ABN: 00 000 000 000 &nbsp;|&nbsp; &copy; 2025 Aussie Prime Farms</div>
+        <div class="footer-bottom-right">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Use</a>
+          <a href="#">Disclaimer</a>
+        </div>
+      </div>
+      <div class="disclaimer">This website is for informational purposes only and does not constitute financial advice. Investing in agricultural properties involves risk, including the possible loss of principal. Past performance is not indicative of future results. Please seek independent financial advice before investing.</div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

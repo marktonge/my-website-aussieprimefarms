@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__Claude_Preview__preview_start",
+      "Bash(command -v node npx)",
+      "Read(//usr/local/bin/**)",
+      "WebFetch(domain:unsplash.com)",
+      "Bash(grep -iE \"\\\\.\\(png|jpg|jpeg|webp|svg|gif\\)$\")",
+      "Bash(python3)"
+    ]
+  }
+}

@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Farm Investment Returns Calculator — Aussie Prime Farms</title>
+  <meta name="description" content="Calculate your potential returns from Australian agricultural co-investment. Interactive returns calculator for farm investors.">
+  <meta property="og:title" content="Farm Investment Returns Calculator — Aussie Prime Farms">
+  <meta property="og:description" content="See your projected returns from Australian farm co-investment in 60 seconds.">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=1200">
+  <link rel="icon" href="logo.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,900;1,400;1,700&family=Lato:wght@300;400;700;900&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- Trust Bar -->
+  <div class="trust-bar">
+    Calculate your potential returns in 60 seconds · Used by <span>847</span> investors · Free, no obligation
+  </div>
+
+  <!-- Funnel Nav -->
+  <nav class="funnel-nav">
+    <div class="container">
+      <a href="index.html" style="display:flex;align-items:center;gap:10px;text-decoration:none;">
+        <img src="logo.png" alt="Aussie Prime Farms" style="height:44px;width:auto;">
+        
+      </a>
+      <a href="contact.html" style="font-family:var(--font-sub);font-size:.85rem;color:var(--gray-text);">Need help? 1800 000 000</a>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <div style="text-align:center;padding:72px 24px 48px;background:var(--bg);">
+    <div style="font-family:var(--font-sub);font-size:.85rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--gold);margin-bottom:12px;">Free Tool</div>
+    <h1 style="font-size:clamp(1.8rem,4vw,3rem);margin-bottom:16px;max-width:640px;margin-left:auto;margin-right:auto;">Calculate Your Potential<br>Farm Investment Returns</h1>
+    <p style="max-width:500px;margin:0 auto;font-size:1.05rem;color:var(--gray-text);">Adjust the sliders below to see projected returns from Australian agricultural co-investment. Results update instantly.</p>
+  </div>
+
+  <!-- Calculator -->
+  <section class="calculator-section" id="calc-form">
+    <div class="container">
+      <div class="calc-card">
+        <div class="calc-grid">
+
+          <!-- Left: Inputs -->
+          <div>
+            <h3 style="margin-bottom:32px;color:var(--green-deep);">Your Investment Details</h3>
+
+            <!-- Amount Slider -->
+            <div class="slider-group">
+              <div class="slider-label">
+                <span style="font-family:var(--font-sub);font-weight:700;">Investment Amount</span>
+                <span class="slider-value" id="calc-amount-display">$100,000</span>
+              </div>
+              <input type="range" id="calc-amount" min="25000" max="500000" step="5000" value="100000">
+              <div style="display:flex;justify-content:space-between;font-size:.78rem;color:var(--gray-text);margin-top:6px;">
+                <span>$25,000</span>
+                <span>$500,000</span>
+              </div>
+            </div>
+
+            <!-- Term -->
+            <div class="form-group">
+              <label class="form-label" for="calc-term">Investment Term</label>
+              <select class="form-select" id="calc-term">
+                <option value="3">3 Years</option>
+                <option value="5" selected>5 Years</option>
+                <option value="7">7 Years</option>
+                <option value="10">10 Years</option>
+              </select>
+            </div>
+
+            <!-- Farm Type -->
+            <div class="form-group">
+              <label class="form-label" for="calc-type">Farm Type</label>
+              <select class="form-select" id="calc-type">
+                <option value="mixed">Mixed Farming (11–14% p.a.)</option>
+                <option value="cattle">Beef Cattle (10–13% p.a.)</option>
+                <option value="cropping">Cropping &amp; Grains (8–11% p.a.)</option>
+              </select>
+            </div>
+
+            <!-- Assumptions note -->
+            <div style="background:rgba(45,80,22,.06);border-radius:8px;padding:16px;margin-top:8px;">
+              <div style="font-family:var(--font-sub);font-size:.78rem;font-weight:700;color:var(--green-deep);margin-bottom:4px;">Calculation Assumptions</div>
+              <p style="font-size:.78rem;margin:0;line-height:1.6;">Returns use the midpoint of each farm type's target range. Land appreciation is estimated at 6–9% annually depending on type. Projections are illustrative only.</p>
+            </div>
+          </div>
+
+          <!-- Right: Results -->
+          <div class="results-panel">
+            <div style="font-family:var(--font-sub);font-size:.78rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:rgba(255,255,255,.55);margin-bottom:24px;">Projected Returns</div>
+            <div class="result-row">
+              <span class="result-label">Projected Annual Return</span>
+              <span class="result-value" id="result-annual">$12,500</span>
+            </div>
+            <div class="result-row">
+              <span class="result-label">Total Return Over Term</span>
+              <span class="result-value" id="result-total">$62,500</span>
+            </div>
+            <div class="result-row">
+              <span class="result-label">Total Portfolio Value</span>
+              <span class="result-value" id="result-portfolio">$162,500</span>
+            </div>
+            <div class="result-row">
+              <span class="result-label">Land Appreciation Est.</span>
+              <span class="result-value" id="result-land">$46,933</span>
+            </div>
+            <div style="margin-top:24px;padding:14px;background:rgba(255,255,255,.07);border-radius:8px;font-size:.75rem;color:rgba(255,255,255,.55);line-height:1.6;">
+              ⚠️ Projections are illustrative only and not a guarantee of returns. Past performance is not indicative of future results. Please read the PDS before investing.
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Lead Capture -->
+  <section style="background:var(--white);padding:80px 0;">
+    <div class="container">
+      <div style="max-width:560px;margin:0 auto;text-align:center;" data-form-wrap>
+        <div style="font-family:var(--font-sub);font-size:.85rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--gold);margin-bottom:12px;">Next Step</div>
+        <h2 style="font-size:clamp(1.5rem,3vw,2.2rem);margin-bottom:12px;">Get a Personalised Investment Projection</h2>
+        <p style="margin-bottom:36px;">Our team will build a detailed model based on your specific goals and budget — free, no obligation.</p>
+
+        <form data-form action="#" style="text-align:left;">
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;">
+            <div class="form-group">
+              <label class="form-label">First Name *</label>
+              <input class="form-input" type="text" required placeholder="Jane">
+            </div>
+            <div class="form-group">
+              <label class="form-label">Email Address *</label>
+              <input class="form-input" type="email" required placeholder="jane@example.com">
+            </div>
+          </div>
+          <div class="form-group">
+            <label class="form-label">Phone Number</label>
+            <input class="form-input" type="tel" placeholder="0400 000 000">
+          </div>
+          <input type="hidden" id="capture-amount" name="investment-amount" value="">
+          <button type="submit" class="btn btn-gold btn-full btn-lg" style="margin-top:8px;">Send My Projection →</button>
+          <p class="privacy-note" style="margin-top:10px;">🔒 We respect your privacy. No spam, ever.</p>
+        </form>
+
+        <div class="success-message">
+          <div class="success-icon">📊</div>
+          <h3>Projection Request Sent!</h3>
+          <p>Our team will prepare your personalised investment projection and be in touch within 1 business day.</p>
+          <div style="display:flex;gap:12px;justify-content:center;margin-top:24px;flex-wrap:wrap;">
+            <a href="invest.html" class="btn btn-green">Explore Properties →</a>
+            <a href="funnel-consultation.html" class="btn btn-outline-gold">Book a Consultation</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Social proof strip -->
+  <section style="background:var(--straw);padding:64px 0;">
+    <div class="container">
+      <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:32px;max-width:800px;margin:0 auto;text-align:center;">
+        <div>
+          <div style="font-family:var(--font-heading);font-size:2rem;font-weight:700;color:var(--green-deep);">12.4%</div>
+          <div style="font-family:var(--font-sub);font-size:.85rem;color:var(--gray-text);margin-top:4px;">Average Annual Return</div>
+        </div>
+        <div>
+          <div style="font-family:var(--font-heading);font-size:2rem;font-weight:700;color:var(--green-deep);">$240M+</div>
+          <div style="font-family:var(--font-sub);font-size:.85rem;color:var(--gray-text);margin-top:4px;">Assets Under Management</div>
+        </div>
+        <div>
+          <div style="font-family:var(--font-heading);font-size:2rem;font-weight:700;color:var(--green-deep);">847</div>
+          <div style="font-family:var(--font-sub);font-size:.85rem;color:var(--gray-text);margin-top:4px;">Active Co-Investors</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Minimal Footer -->
+  <footer style="background:#1a2e0a;padding:32px 0;text-align:center;">
+    <div class="container">
+      <p style="color:rgba(255,255,255,.5);font-size:.8rem;margin-bottom:8px;">© 2025 Aussie Prime Farms · ABN: 00 000 000 000</p>
+      <p style="color:rgba(255,255,255,.35);font-size:.75rem;max-width:640px;margin:0 auto;">This is not financial advice. Projections are illustrative only. Investing in agricultural properties involves risk, including the possible loss of principal. Please read the PDS and seek independent financial advice before investing.</p>
+      <div style="margin-top:16px;display:flex;gap:24px;justify-content:center;flex-wrap:wrap;">
+        <a href="#" style="color:rgba(255,255,255,.4);font-size:.8rem;">Privacy Policy</a>
+        <a href="#" style="color:rgba(255,255,255,.4);font-size:.8rem;">Terms of Use</a>
+        <a href="contact.html" style="color:rgba(255,255,255,.4);font-size:.8rem;">Contact</a>
+        <a href="invest.html" style="color:rgba(255,255,255,.4);font-size:.8rem;">View Properties</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

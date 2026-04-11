@@ -1,0 +1,17 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "Aussie Prime Farms (npx serve)",
+      "runtimeExecutable": "npx",
+      "runtimeArgs": ["serve", "/Users/marktonge/Library/CloudStorage/OneDrive-CenturionGlobalInvestmentsTrust/1-UPLOAD/Aussie Prime Farms Github Claude/aussieprimefarms", "--listen", "3000"],
+      "port": 3000
+    },
+    {
+      "name": "Aussie Prime Farms (Python)",
+      "runtimeExecutable": "/usr/bin/python3",
+      "runtimeArgs": ["/Users/marktonge/Library/CloudStorage/OneDrive-CenturionGlobalInvestmentsTrust/1-UPLOAD/Aussie Prime Farms Github Claude/aussieprimefarms/serve.py"],
+      "port": 8000
+    }
+  ]
+}

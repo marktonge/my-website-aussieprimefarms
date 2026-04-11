@@ -1,0 +1,749 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Investment Opportunities — Aussie Prime Farms</title>
+  <meta name="description" content="Browse current co-investment opportunities in premium Australian farmland. Join co-owners already invested in cattle stations, cropping and mixed farming properties delivering 8–16% p.a. target returns." />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Investment Opportunities — Aussie Prime Farms" />
+  <meta property="og:description" content="Browse current co-investment opportunities in premium Australian farmland. Join co-owners already invested in cattle stations, cropping and mixed farming properties." />
+  <meta property="og:image" content="https://images.unsplash.com/photo-1570042225831-d98fa7577f1e?w=1200" />
+  <meta property="og:url" content="https://aussieprimefarms.com.au/invest.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Aussie Prime Farms" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Investment Opportunities — Aussie Prime Farms" />
+  <meta name="twitter:description" content="Browse current co-investment opportunities in premium Australian farmland." />
+  <meta name="twitter:image" content="https://images.unsplash.com/photo-1570042225831-d98fa7577f1e?w=1200" />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,900;1,400;1,700&family=Lato:wght@300;400;700;900&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="css/styles.css" />
+
+  <!-- Leaf Favicon -->
+  <link rel="icon" href="logo.png" type="image/png">
+</head>
+<body>
+
+  <!-- ===================== NAVIGATION ===================== -->
+  <nav id="main-nav">
+    <div class="container">
+      <div class="nav-inner">
+        <!-- Logo -->
+        <a href="index.html" class="nav-logo">
+          <img src="logo.png" alt="Aussie Prime Farms" style="height:44px;width:auto;">
+          
+        </a>
+
+        <!-- Desktop Links -->
+        <div class="nav-links">
+          <a href="index.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="invest.html" class="active">Invest</a>
+          <a href="blog.html">Blog</a>
+          <a href="contact.html">Contact</a>
+        </div>
+
+        <!-- CTA -->
+        <a href="funnel-consultation.html" class="btn btn-gold nav-cta">Start Investing</a>
+
+        <!-- Hamburger -->
+        <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobile-menu">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="invest.html" class="active">Invest</a>
+      <a href="blog.html">Blog</a>
+      <a href="contact.html">Contact</a>
+      <a href="funnel-consultation.html" class="btn btn-gold">Start Investing</a>
+    </div>
+  </nav>
+
+  <!-- ===================== SECTION 1 — PAGE HERO ===================== -->
+  <section class="page-hero">
+    <div class="page-hero-bg" style="background-image: url('https://images.unsplash.com/photo-1570042225831-d98fa7577f1e?w=1200');"></div>
+    <div class="page-hero-overlay" style="background: linear-gradient(to bottom, rgba(45,80,22,.80) 0%, rgba(45,80,22,.65) 100%);"></div>
+    <div class="container">
+      <div class="page-hero-content text-center">
+        <p class="hero-eyebrow">Co-Investment Opportunities</p>
+        <h1 class="hero-title" style="color:#fff;">Current Investment Opportunities</h1>
+        <p class="hero-sub" style="color:rgba(255,255,255,.85);max-width:580px;margin:0 auto;">Join co-owners already invested in Australia's most productive farmland</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== SECTION 2 — FILTER TABS + PROPERTY GRID ===================== -->
+  <section style="background:var(--straw);padding:80px 0;">
+    <div class="container">
+
+      <!-- Filter Tabs -->
+      <div class="category-pills" style="margin-bottom:48px;text-align:center;">
+        <button class="pill active" data-filter-tab="all">All Properties</button>
+        <button class="pill" data-filter-tab="cattle">Cattle Stations</button>
+        <button class="pill" data-filter-tab="cropping">Cropping</button>
+        <button class="pill" data-filter-tab="mixed">Mixed Farming</button>
+      </div>
+
+      <!-- Property Grid -->
+      <div class="grid-3" id="property-grid">
+
+        <!-- Card 1: Ironbark Station -->
+        <div class="property-card fade-up" data-filter-type="cattle">
+          <div class="property-card-image">
+            <img src="https://images.unsplash.com/photo-1548550023-2bdb3c5beed7?w=800" alt="Ironbark Station — Darling Downs cattle station" loading="lazy" />
+            <div class="property-card-badges">
+              <span class="status-badge status-open">Open</span>
+              <span class="tag tag-green">Beef Cattle</span>
+            </div>
+          </div>
+          <div class="property-card-body">
+            <div class="property-location">
+              <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              Queensland — Darling Downs
+            </div>
+            <h3 class="property-name">Ironbark Station</h3>
+            <p class="property-size">4,200 hectares · Beef Cattle</p>
+            <div class="property-stats">
+              <div>
+                <div class="property-stat-label">Entry From</div>
+                <div class="property-stat-value">$50,000</div>
+              </div>
+              <div>
+                <div class="property-stat-label">Target Return</div>
+                <div class="property-stat-value">11–14% p.a.</div>
+              </div>
+              <div>
+                <div class="property-stat-label">Term</div>
+                <div class="property-stat-value">3–5 yrs</div>
+              </div>
+            </div>
+            <div class="progress-wrap">
+              <div class="progress-label">
+                <span>Total Raise: $4.2M</span>
+                <span style="color:var(--green-deep);font-weight:700;">68% Funded</span>
+              </div>
+              <div class="progress-bar">
+                <div class="progress-fill" style="width:68%;"></div>
+              </div>
+            </div>
+            <p style="font-size:.875rem;margin-bottom:20px;">Premium Darling Downs cattle station producing grass-fed beef for export. Established herd of 2,400 head with excellent water infrastructure and fencing.</p>
+            <div class="property-card-actions">
+              <a href="#" class="btn btn-green">View Full Details</a>
+              <a href="funnel-consultation.html" class="btn btn-outline-gold">Express Interest</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 2: Mallee Gold Farm -->
+        <div class="property-card fade-up fade-up-delay-1" data-filter-type="cropping">
+          <div class="property-card-image">
+            <img src="https://images.unsplash.com/photo-1600475133725-d1555aedaeeb?w=800" alt="Mallee Gold Farm — Victorian grain farm" loading="lazy" />
+            <div class="property-card-badges">
+              <span class="status-badge status-open">Open</span>
+              <span class="tag tag-gold">Grains &amp; Cropping</span>
+            </div>
+          </div>
+          <div class="property-card-body">
+            <div class="property-location">
+              <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              Victoria — Mallee Region
+            </div>
+            <h3 class="property-name">Mallee Gold Farm</h3>
+            <p class="property-size">1,800 hectares · Grains &amp; Cropping</p>
+            <div class="property-stats">
+              <div>
+                <div class="property-stat-label">Entry From</div>
+                <div class="property-stat-value">$25,000</div>
+              </div>
+              <div>
+                <div class="property-stat-label">Target Return</div>
+                <div class="property-stat-value">9–12% p.a.</div>
+              </div>
+              <div>
+                <div class="property-stat-label">Term</div>
+                <div class="property-stat-value">3 yrs</div>
+              </div>
+            </div>
+            <div class="progress-wrap">
+              <div class="progress-label">
+                <span>Total Raise: $1.8M</span>
+                <span style="color:var(--green-deep);font-weight:700;">44% Funded</span>
+              </div>
+              <div class="progress-bar">
+                <div class="progress-fill" style="width:44%;"></div>
+              </div>
+            </div>
+            <p style="font-size:.875rem;margin-bottom:20px;">Victorian Mallee grain farm producing wheat, barley and canola. Consistent seasonal yields with proven water-efficient cropping systems.</p>
+            <div class="property-card-actions">
+              <a href="#" class="btn btn-green">View Full Details</a>
+              <a href="funnel-consultation.html" class="btn btn-outline-gold">Express Interest</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 3: Kimberley Downs -->
+        <div class="property-card fade-up fade-up-delay-2" data-filter-type="mixed">
+          <div class="property-card-image">
+            <img src="https://images.unsplash.com/photo-1728303945787-859d8cba5cf3?w=800" alt="Kimberley Downs — Western Australia mixed farming" loading="lazy" />
+            <div class="property-card-badges">
+              <span class="status-badge status-closing">Closing Soon</span>
+              <span class="tag tag-amber">Mixed Farming</span>
+            </div>
+          </div>
+          <div class="property-card-body">
+            <div class="property-location">
+              <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              Western Australia — Kimberley Region
+            </div>
+            <h3 class="property-name">Kimberley Downs</h3>
+            <p class="property-size">8,500 hectares · Mixed Farming</p>
+            <div class="property-stats">
+              <div>
+                <div class="property-stat-label">Entry From</div>
+                <div class="property-stat-value">$75,000</div>
+              </div>
+              <div>
+                <div class="property-stat-label">Target Return</div>
+                <div class="property-stat-value">13–16% p.a.</div>
+              </div>
+              <div>
+                <div class="property-stat-label">Term</div>
+                <div class="property-stat-value">5 yrs</div>
+              </div>
+            </div>
+            <div class="progress-wrap">
+              <div class="progress-label">
+                <span>Total Raise: $8.5M</span>
+                <span style="color:var(--green-deep);font-weight:700;">89% Funded</span>
+              </div>
+              <div class="progress-bar">
+                <div class="progress-fill" style="width:89%;"></div>
+              </div>
+            </div>
+            <p style="font-size:.875rem;margin-bottom:20px;">Expansive Kimberley mixed farming operation combining cattle grazing with irrigated horticulture. Exceptional growth profile with premium land values.</p>
+            <div class="property-card-actions">
+              <a href="#" class="btn btn-green">View Full Details</a>
+              <a href="funnel-consultation.html" class="btn btn-outline-gold">Express Interest</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 4: Riverina Pastoral -->
+        <div class="property-card fade-up" data-filter-type="cattle">
+          <div class="property-card-image">
+            <img src="https://images.unsplash.com/photo-1570042225831-d98fa7577f1e?w=800" alt="Riverina Pastoral — NSW beef cattle property" loading="lazy" />
+            <div class="property-card-badges">
+              <span class="status-badge status-open">Open</span>
+              <span class="tag tag-green">Beef Cattle</span>
+            </div>
+          </div>
+          <div class="property-card-body">
+            <div class="property-location">
+              <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              New South Wales — Riverina
+            </div>
+            <h3 class="property-name">Riverina Pastoral</h3>
+            <p class="property-size">2,600 hectares · Beef Cattle</p>
+            <div class="property-stats">
+              <div>
+                <div class="property-stat-label">Entry From</div>
+                <div class="property-stat-value">$40,000</div>
+              </div>
+              <div>
+                <div class="property-stat-label">Target Return</div>
+                <div class="property-stat-value">10–13% p.a.</div>
+              </div>
+              <div>
+                <div class="property-stat-label">Term</div>
+                <div class="property-stat-value">3–5 yrs</div>
+              </div>
+            </div>
+            <div class="progress-wrap">
+              <div class="progress-label">
+                <span>Total Raise: $2.6M</span>
+                <span style="color:var(--green-deep);font-weight:700;">31% Funded</span>
+              </div>
+              <div class="progress-bar">
+                <div class="progress-fill" style="width:31%;"></div>
+              </div>
+            </div>
+            <p style="font-size:.875rem;margin-bottom:20px;">Prime Riverina pastoral property with Murray River frontage. Mixed enterprise of beef cattle and winter cropping, delivering diversified income streams.</p>
+            <div class="property-card-actions">
+              <a href="#" class="btn btn-green">View Full Details</a>
+              <a href="funnel-consultation.html" class="btn btn-outline-gold">Express Interest</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 5: Eyre Peninsula Grains -->
+        <div class="property-card fade-up fade-up-delay-1" data-filter-type="cropping">
+          <div class="property-card-image">
+            <img src="https://images.unsplash.com/photo-1625246333195-78d9c38ad449?w=800" alt="Eyre Peninsula Grains — South Australia cropping" loading="lazy" />
+            <div class="property-card-badges">
+              <span class="status-badge status-open">Open</span>
+              <span class="tag tag-gold">Cropping &amp; Grains</span>
+            </div>
+          </div>
+          <div class="property-card-body">
+            <div class="property-location">
+              <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              South Australia — Eyre Peninsula
+            </div>
+            <h3 class="property-name">Eyre Peninsula Grains</h3>
+            <p class="property-size">3,100 hectares · Cropping &amp; Grains</p>
+            <div class="property-stats">
+              <div>
+                <div class="property-stat-label">Entry From</div>
+                <div class="property-stat-value">$30,000</div>
+              </div>
+              <div>
+                <div class="property-stat-label">Target Return</div>
+                <div class="property-stat-value">8–11% p.a.</div>
+              </div>
+              <div>
+                <div class="property-stat-label">Term</div>
+                <div class="property-stat-value">3 yrs</div>
+              </div>
+            </div>
+            <div class="progress-wrap">
+              <div class="progress-label">
+                <span>Total Raise: $3.1M</span>
+                <span style="color:var(--green-deep);font-weight:700;">52% Funded</span>
+              </div>
+              <div class="progress-bar">
+                <div class="progress-fill" style="width:52%;"></div>
+              </div>
+            </div>
+            <p style="font-size:.875rem;margin-bottom:20px;">Eyre Peninsula grain farm with deep fertile soils and reliable rainfall. Premium wheat and lentil production with strong export connections.</p>
+            <div class="property-card-actions">
+              <a href="#" class="btn btn-green">View Full Details</a>
+              <a href="funnel-consultation.html" class="btn btn-outline-gold">Express Interest</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 6: Atherton Tablelands -->
+        <div class="property-card fade-up fade-up-delay-2" data-filter-type="mixed">
+          <div class="property-card-image">
+            <img src="https://images.unsplash.com/photo-1464226184884-fa280b87c399?w=800" alt="Atherton Tablelands — Queensland mixed horticulture farm" loading="lazy" />
+            <div class="property-card-badges">
+              <span class="status-badge status-funded">Fully Funded</span>
+              <span class="tag tag-amber">Mixed / Horticulture</span>
+            </div>
+          </div>
+          <div class="property-card-body">
+            <div class="property-location">
+              <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              Queensland — Atherton Tablelands
+            </div>
+            <h3 class="property-name">Atherton Tablelands</h3>
+            <p class="property-size">920 hectares · Mixed / Horticulture</p>
+            <div class="property-stats">
+              <div>
+                <div class="property-stat-label">Entry From</div>
+                <div class="property-stat-value">$35,000</div>
+              </div>
+              <div>
+                <div class="property-stat-label">Target Return</div>
+                <div class="property-stat-value">12–15% p.a.</div>
+              </div>
+              <div>
+                <div class="property-stat-label">Term</div>
+                <div class="property-stat-value">5 yrs</div>
+              </div>
+            </div>
+            <div class="progress-wrap">
+              <div class="progress-label">
+                <span>Total Raise: $1.4M</span>
+                <span style="color:var(--green-deep);font-weight:700;">100% Funded</span>
+              </div>
+              <div class="progress-bar">
+                <div class="progress-fill" style="width:100%;"></div>
+              </div>
+            </div>
+            <p style="font-size:.875rem;margin-bottom:20px;">Premium Atherton Tablelands mixed farm producing tropical fruits, macadamias and beef cattle. Now fully funded — join the waitlist for the next opportunity.</p>
+            <div class="property-card-actions">
+              <a href="#" class="btn btn-green">View Full Details</a>
+              <a href="funnel-consultation.html" class="btn btn-outline-gold">Express Interest</a>
+            </div>
+          </div>
+        </div>
+
+      </div><!-- /grid-3 -->
+    </div>
+  </section>
+
+  <!-- ===================== SECTION 3 — HOW TO INVEST ===================== -->
+  <section style="background:var(--white);padding:80px 0;">
+    <div class="container">
+      <div class="text-center">
+        <h2 class="section-title">How to Invest</h2>
+        <div class="divider-gold center"></div>
+        <p class="section-sub">A simple, transparent process from first enquiry to co-ownership — guided by our investor relations team every step of the way.</p>
+      </div>
+
+      <!-- Horizontal Stepper -->
+      <div style="display:flex;align-items:flex-start;justify-content:center;flex-wrap:wrap;gap:0;margin-top:48px;">
+
+        <!-- Step 1 -->
+        <div style="display:flex;flex-direction:column;align-items:center;flex:1;min-width:140px;position:relative;">
+          <div style="width:52px;height:52px;background:var(--green-deep);color:white;border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:var(--font-heading);font-size:1.2rem;font-weight:700;z-index:1;position:relative;">1</div>
+          <div style="position:absolute;top:26px;left:calc(50% + 26px);right:calc(-50% + 26px);height:2px;background:var(--sage);z-index:0;"></div>
+          <div style="text-align:center;margin-top:16px;padding:0 8px;">
+            <div style="font-family:var(--font-sub);font-size:.85rem;font-weight:700;color:var(--charcoal);">Register Interest</div>
+            <div style="font-size:.78rem;color:var(--gray-text);margin-top:4px;">Submit your details online in minutes</div>
+          </div>
+        </div>
+
+        <!-- Step 2 -->
+        <div style="display:flex;flex-direction:column;align-items:center;flex:1;min-width:140px;position:relative;">
+          <div style="width:52px;height:52px;background:var(--green-deep);color:white;border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:var(--font-heading);font-size:1.2rem;font-weight:700;z-index:1;position:relative;">2</div>
+          <div style="position:absolute;top:26px;left:calc(50% + 26px);right:calc(-50% + 26px);height:2px;background:var(--sage);z-index:0;"></div>
+          <div style="text-align:center;margin-top:16px;padding:0 8px;">
+            <div style="font-family:var(--font-sub);font-size:.85rem;font-weight:700;color:var(--charcoal);">Receive Information Memorandum</div>
+            <div style="font-size:.78rem;color:var(--gray-text);margin-top:4px;">Detailed PDS and property report sent to you</div>
+          </div>
+        </div>
+
+        <!-- Step 3 -->
+        <div style="display:flex;flex-direction:column;align-items:center;flex:1;min-width:140px;position:relative;">
+          <div style="width:52px;height:52px;background:var(--green-deep);color:white;border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:var(--font-heading);font-size:1.2rem;font-weight:700;z-index:1;position:relative;">3</div>
+          <div style="position:absolute;top:26px;left:calc(50% + 26px);right:calc(-50% + 26px);height:2px;background:var(--sage);z-index:0;"></div>
+          <div style="text-align:center;margin-top:16px;padding:0 8px;">
+            <div style="font-family:var(--font-sub);font-size:.85rem;font-weight:700;color:var(--charcoal);">Complete KYC / ID Verification</div>
+            <div style="font-size:.78rem;color:var(--gray-text);margin-top:4px;">Secure digital identity check — takes under 5 min</div>
+          </div>
+        </div>
+
+        <!-- Step 4 -->
+        <div style="display:flex;flex-direction:column;align-items:center;flex:1;min-width:140px;position:relative;">
+          <div style="width:52px;height:52px;background:var(--green-deep);color:white;border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:var(--font-heading);font-size:1.2rem;font-weight:700;z-index:1;position:relative;">4</div>
+          <div style="position:absolute;top:26px;left:calc(50% + 26px);right:calc(-50% + 26px);height:2px;background:var(--sage);z-index:0;"></div>
+          <div style="text-align:center;margin-top:16px;padding:0 8px;">
+            <div style="font-family:var(--font-sub);font-size:.85rem;font-weight:700;color:var(--charcoal);">Transfer Funds</div>
+            <div style="font-size:.78rem;color:var(--gray-text);margin-top:4px;">Secure bank transfer to trust account</div>
+          </div>
+        </div>
+
+        <!-- Step 5 -->
+        <div style="display:flex;flex-direction:column;align-items:center;flex:1;min-width:140px;position:relative;">
+          <div style="width:52px;height:52px;background:var(--green-deep);color:white;border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:var(--font-heading);font-size:1.2rem;font-weight:700;z-index:1;position:relative;">5</div>
+          <div style="position:absolute;top:26px;left:calc(50% + 26px);right:calc(-50% + 26px);height:2px;background:var(--sage);z-index:0;"></div>
+          <div style="text-align:center;margin-top:16px;padding:0 8px;">
+            <div style="font-family:var(--font-sub);font-size:.85rem;font-weight:700;color:var(--charcoal);">Receive Co-Ownership Certificate</div>
+            <div style="font-size:.78rem;color:var(--gray-text);margin-top:4px;">Legal title confirmation issued to you</div>
+          </div>
+        </div>
+
+        <!-- Step 6 — no connecting line -->
+        <div style="display:flex;flex-direction:column;align-items:center;flex:1;min-width:140px;position:relative;">
+          <div style="width:52px;height:52px;background:var(--green-deep);color:white;border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:var(--font-heading);font-size:1.2rem;font-weight:700;z-index:1;position:relative;">6</div>
+          <div style="text-align:center;margin-top:16px;padding:0 8px;">
+            <div style="font-family:var(--font-sub);font-size:.85rem;font-weight:700;color:var(--charcoal);">Receive Quarterly Reports &amp; Distributions</div>
+            <div style="font-size:.78rem;color:var(--gray-text);margin-top:4px;">Cash paid directly to your bank each quarter</div>
+          </div>
+        </div>
+
+      </div><!-- /stepper -->
+    </div>
+  </section>
+
+  <!-- ===================== SECTION 4 — FAQ ACCORDION ===================== -->
+  <section style="background:var(--straw);padding:80px 0;">
+    <div class="container">
+      <div class="text-center" style="margin-bottom:48px;">
+        <h2 class="section-title">Investor FAQ</h2>
+        <div class="divider-gold center"></div>
+      </div>
+
+      <div style="max-width:800px;margin:0 auto;">
+
+        <!-- FAQ 1 -->
+        <div class="faq-item">
+          <button class="faq-question">
+            What is the minimum investment amount?
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">Entry points start from $25,000 for cropping properties and $50,000 for cattle stations. The minimum varies by property — each listing clearly states its minimum co-investment amount.</div>
+          </div>
+        </div>
+
+        <!-- FAQ 2 -->
+        <div class="faq-item">
+          <button class="faq-question">
+            How are returns calculated?
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">Returns are generated from two sources: (1) farming income distributions paid quarterly based on the property's operational profit, and (2) land capital appreciation realised at exit. Target returns shown are projections based on historical performance.</div>
+          </div>
+        </div>
+
+        <!-- FAQ 3 -->
+        <div class="faq-item">
+          <button class="faq-question">
+            What happens if I want to exit my investment?
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">Co-investments are typically illiquid for the stated minimum term. After the minimum term, investors may exit via secondary transfer (subject to available buyers), refinancing, or at the scheduled property sale. We facilitate exit processes for all investors.</div>
+          </div>
+        </div>
+
+        <!-- FAQ 4 -->
+        <div class="faq-item">
+          <button class="faq-question">
+            Is Aussie Prime Farms ASIC regulated?
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">Yes. Aussie Prime Farms operates under applicable ASIC regulatory frameworks. All investment products are issued with a Product Disclosure Statement (PDS). We recommend all investors read the PDS and seek independent financial advice before investing.</div>
+          </div>
+        </div>
+
+        <!-- FAQ 5 -->
+        <div class="faq-item">
+          <button class="faq-question">
+            How are the farms managed?
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">Our in-house team of agronomists, farm managers and operations specialists manage all day-to-day farming activities. We also partner with established local farm managers in each region for on-ground operations.</div>
+          </div>
+        </div>
+
+        <!-- FAQ 6 -->
+        <div class="faq-item">
+          <button class="faq-question">
+            What are the tax implications of farm investment?
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">Agricultural co-investments may have specific tax treatment including potential depreciation benefits, primary production concessions and capital gains implications. We strongly recommend consulting a qualified tax adviser familiar with Australian agricultural investment.</div>
+          </div>
+        </div>
+
+        <!-- FAQ 7 -->
+        <div class="faq-item">
+          <button class="faq-question">
+            How and when do I receive distributions?
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">Cash distributions are paid quarterly, directly to your nominated bank account. You'll also receive detailed quarterly reports on farm performance, revenue, costs and your distribution calculation.</div>
+          </div>
+        </div>
+
+        <!-- FAQ 8 -->
+        <div class="faq-item">
+          <button class="faq-question">
+            Can I visit the property I've co-invested in?
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">Yes! We encourage investors to visit their properties. Annual investor farm days are organised for each property, and individual visits can be arranged by contacting your Investor Relations manager.</div>
+          </div>
+        </div>
+
+      </div><!-- /max-width -->
+    </div>
+  </section>
+
+  <!-- ===================== SECTION 5 — RISK DISCLAIMER ===================== -->
+  <section style="background:var(--white);padding:64px 0;">
+    <div class="container" style="max-width:800px;">
+      <div class="risk-box" style="border:2px solid var(--straw);border-radius:var(--radius);padding:40px;background:#fffdf7;">
+        <div style="display:flex;align-items:center;gap:12px;margin-bottom:20px;">
+          <div style="width:40px;height:40px;background:rgba(200,100,12,.1);border-radius:50%;display:flex;align-items:center;justify-content:center;flex-shrink:0;">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#a04a08" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10.29 3.86L1.82 18a2 2 0 001.71 3h16.94a2 2 0 001.71-3L13.71 3.86a2 2 0 00-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+          </div>
+          <h4 style="font-family:var(--font-sub);font-size:1rem;font-weight:700;color:#a04a08;margin:0;">Important Risk Disclosure</h4>
+        </div>
+        <p style="font-size:.875rem;line-height:1.85;color:var(--gray-text);margin:0;">Investing in agricultural co-investment opportunities involves significant risk, including the risk of losing part or all of your investment. Agricultural investments are subject to risks including weather events, commodity price fluctuations, regulatory changes, water availability, and market conditions. Returns shown are projections only and are not guaranteed. Past performance is not indicative of future results. This website does not constitute financial advice. All investments are made via a formal Product Disclosure Statement. Investors should seek independent financial and legal advice before investing. Aussie Prime Farms Pty Ltd (ABN: 00 000 000 000) is subject to ASIC regulatory requirements.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== SECTION 6 — DUAL CTA ===================== -->
+  <section style="background:var(--straw);padding:64px 0;">
+    <div class="container text-center">
+      <h2 class="section-title">Ready to Take the Next Step?</h2>
+      <div class="divider-gold center"></div>
+      <p class="section-sub">Speak with our investor relations team or download our comprehensive guide to Australian farmland co-investment.</p>
+      <div style="display:flex;gap:20px;justify-content:center;flex-wrap:wrap;margin-top:8px;">
+        <a href="funnel-consultation.html" class="btn btn-green btn-lg">Not sure where to start? Book a Free Consultation</a>
+        <a href="funnel-guide.html" class="btn btn-outline-gold btn-lg">Download the Investor Guide</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+
+        <!-- Brand Column -->
+        <div class="footer-brand">
+          <div style="display:flex;align-items:center;gap:10px;margin-bottom:4px;">
+            <img src="logo.png" alt="Aussie Prime Farms" style="height:44px;width:auto;">
+            <span class="footer-logo-text">Aussie Prime Farms</span>
+          </div>
+          <div class="footer-tagline">Premium Farmland Co-Investment</div>
+          <p>We connect investors with premium Australian agricultural properties, providing co-ownership opportunities in cattle stations, cropping farms and mixed agricultural enterprises.</p>
+          <div class="social-links">
+            <a href="#" class="social-link" aria-label="LinkedIn">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg>
+            </a>
+            <a href="#" class="social-link" aria-label="Facebook">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg>
+            </a>
+            <a href="#" class="social-link" aria-label="Instagram">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+            </a>
+            <a href="#" class="social-link" aria-label="YouTube">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M22.54 6.42a2.78 2.78 0 00-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46A2.78 2.78 0 001.46 6.42 29 29 0 001 12a29 29 0 00.46 5.58A2.78 2.78 0 003.41 19.6C5.12 20.06 12 20.06 12 20.06s6.88 0 8.59-.46a2.78 2.78 0 001.95-1.95A29 29 0 0023 12a29 29 0 00-.46-5.58z"/><polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02" fill="white"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Quick Links Column -->
+        <div class="footer-col">
+          <h5>Quick Links</h5>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="invest.html">Investment Opportunities</a></li>
+            <li><a href="blog.html">Insights &amp; News</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="funnel-consultation.html">Book a Consultation</a></li>
+            <li><a href="funnel-guide.html">Download Investor Guide</a></li>
+          </ul>
+        </div>
+
+        <!-- Contact & Newsletter Column -->
+        <div class="footer-col">
+          <h5>Contact Us</h5>
+          <div class="footer-contact-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            <span>Level 12, 1 Collins Street<br>Melbourne VIC 3000</span>
+          </div>
+          <div class="footer-contact-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 11a19.79 19.79 0 01-3.07-8.67A2 2 0 012 .18h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.91 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+            <span>1800 APF INV<br>(1800 273 468)</span>
+          </div>
+          <div class="footer-contact-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            <span>invest@aussieprimefarms.com.au</span>
+          </div>
+
+          <div class="footer-newsletter" style="margin-top:24px;">
+            <h5 style="margin-bottom:12px;">Stay Informed</h5>
+            <input type="email" placeholder="Your email address" />
+            <button type="submit">Subscribe to Updates</button>
+          </div>
+        </div>
+
+      </div><!-- /footer-grid -->
+
+      <!-- Footer Bottom -->
+      <div class="footer-bottom">
+        <div class="footer-bottom-left">
+          &copy; 2026 Aussie Prime Farms Pty Ltd. ABN: 00 000 000 000. All rights reserved.
+        </div>
+        <div class="footer-bottom-right">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Use</a>
+          <a href="#">PDS</a>
+          <a href="#">ASIC Disclosure</a>
+        </div>
+      </div>
+
+      <!-- Disclaimer -->
+      <div class="disclaimer">
+        Aussie Prime Farms Pty Ltd (ABN: 00 000 000 000) is not a licensed financial adviser. Information presented on this website is general in nature and does not constitute personal financial advice. Past performance is not indicative of future results. All target returns are projections only and are not guaranteed. Potential investors should read the Product Disclosure Statement (PDS) and seek independent financial and legal advice before making any investment decision. Agricultural investments carry inherent risks including seasonal variability, commodity price fluctuations, and regulatory changes. Capital invested may be at risk.
+      </div>
+
+    </div>
+  </footer>
+
+  <!-- ===================== SCRIPTS ===================== -->
+  <script src="js/main.js"></script>
+
+  <script>
+    /* ---- Filter Tab Logic ---- */
+    (function () {
+      var tabs = document.querySelectorAll('[data-filter-tab]');
+      var cards = document.querySelectorAll('[data-filter-type]');
+
+      tabs.forEach(function (tab) {
+        tab.addEventListener('click', function () {
+          var filter = this.getAttribute('data-filter-tab');
+
+          // Update active tab
+          tabs.forEach(function (t) { t.classList.remove('active'); });
+          this.classList.add('active');
+
+          // Show / hide cards
+          cards.forEach(function (card) {
+            if (filter === 'all' || card.getAttribute('data-filter-type') === filter) {
+              card.style.display = '';
+            } else {
+              card.style.display = 'none';
+            }
+          });
+        });
+      });
+    })();
+  </script>
+
+  <style>
+    /* ---- Pill / filter tab styles ---- */
+    .category-pills { display: flex; gap: 10px; flex-wrap: wrap; justify-content: center; }
+    .pill {
+      display: inline-flex; align-items: center;
+      padding: 10px 24px;
+      border-radius: 100px;
+      font-family: var(--font-sub); font-size: .875rem; font-weight: 700;
+      border: 2px solid var(--sage);
+      color: var(--green-deep);
+      background: transparent;
+      cursor: pointer;
+      transition: all 0.25s ease;
+    }
+    .pill:hover { background: var(--green-deep); color: var(--white); border-color: var(--green-deep); }
+    .pill.active { background: var(--green-deep); color: var(--white); border-color: var(--green-deep); }
+
+    /* ---- Stepper responsive ---- */
+    @media (max-width: 767px) {
+      /* Stepper stacks vertically */
+      .stepper-row { flex-direction: column !important; gap: 32px !important; }
+    }
+
+    /* ---- Property grid responsive ---- */
+    @media (max-width: 900px) {
+      .grid-3 { grid-template-columns: 1fr 1fr; }
+    }
+    @media (max-width: 600px) {
+      .grid-3 { grid-template-columns: 1fr; }
+    }
+  </style>
+
+</body>
+</html>

@@ -1,0 +1,689 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About Us — Aussie Prime Farms</title>
+  <meta name="description" content="Meet the team behind Aussie Prime Farms — Australia's leading agricultural co-investment platform. Founded in 2018 by James Hartley and Sophie Anderson, we're on a mission to make premium Australian farmland accessible to every investor." />
+  <meta name="keywords" content="Aussie Prime Farms, about us, agricultural investment, Australian farmland, co-investment, James Hartley, Sophie Anderson, farm investment team" />
+  <meta property="og:title" content="About Us — Aussie Prime Farms" />
+  <meta property="og:description" content="Learn how Aussie Prime Farms was founded in 2018 to give everyday Australians access to premium agricultural land investment." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="https://images.unsplash.com/photo-1416879595882-3373a0480b5b?w=1200" />
+  <link rel="icon" href="logo.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,900;1,400;1,700&family=Lato:wght@300;400;700;900&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+
+  <style>
+    /* ---- Page-specific styles ---- */
+
+    /* Australia Map pulse animation */
+    @keyframes map-pulse {
+      0%   { r: 18; opacity: 0.4; }
+      100% { r: 28; opacity: 0; }
+    }
+
+    /* Map section override for bg colour */
+    .about-map-section {
+      background: var(--bg);
+      padding: 80px 0;
+    }
+
+    /* Our Model section */
+    .our-model-section {
+      background: var(--straw);
+    }
+
+    /* Values section */
+    .values-section {
+      background: var(--straw);
+    }
+
+    /* Responsive tweaks */
+    @media (max-width: 960px) {
+      .about-split-grid {
+        grid-template-columns: 1fr !important;
+      }
+      .about-split-image {
+        min-height: 320px !important;
+      }
+      .map-container {
+        flex-direction: column;
+        gap: 40px;
+      }
+      .map-svg-wrap {
+        flex: none !important;
+        width: 100%;
+        max-width: 400px;
+        margin: 0 auto;
+      }
+      .grid-4 {
+        grid-template-columns: 1fr 1fr !important;
+      }
+    }
+    @media (max-width: 640px) {
+      .grid-3 {
+        grid-template-columns: 1fr !important;
+      }
+      .grid-4 {
+        grid-template-columns: 1fr !important;
+      }
+      .hero-buttons-about {
+        flex-direction: column;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ============================================================
+       NAVIGATION
+       ============================================================ -->
+  <nav id="main-nav">
+    <div class="container">
+      <div class="nav-inner">
+
+        <!-- Logo -->
+        <a href="index.html" class="nav-logo">
+          <img src="logo.png" alt="Aussie Prime Farms" style="height:44px;width:auto;">
+          
+        </a>
+
+        <!-- Desktop links -->
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html" class="active">About</a></li>
+          <li><a href="invest.html">Invest</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+
+        <!-- CTA -->
+        <a href="invest.html" class="btn btn-gold nav-cta">Start Investing</a>
+
+        <!-- Hamburger -->
+        <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+      </div>
+    </div>
+  </nav>
+
+  <!-- Mobile menu -->
+  <div class="mobile-menu" id="mobile-menu">
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="invest.html">Invest</a>
+    <a href="blog.html">Blog</a>
+    <a href="contact.html">Contact</a>
+    <a href="invest.html" class="btn btn-gold">Start Investing</a>
+  </div>
+
+
+  <!-- ============================================================
+       SECTION 1 — PAGE HERO
+       ============================================================ -->
+  <section class="page-hero">
+    <div class="page-hero-bg" style="background-image: url('https://images.unsplash.com/photo-1416879595882-3373a0480b5b?w=1200');"></div>
+    <div class="page-hero-overlay"></div>
+    <div class="container">
+      <div class="page-hero-content">
+        <p class="hero-eyebrow">Our Story</p>
+        <h1 class="hero-title" style="color: #ffffff; max-width: 760px;">
+          We Believe Every Australian Should Have the Opportunity to Own the Land
+        </h1>
+        <p style="color: rgba(255,255,255,0.85); font-size: 1.15rem; max-width: 580px; margin-top: 20px;">
+          For generations, Australian farmland has been inaccessible to ordinary investors. We set out to change that — making co-ownership of premium agricultural properties simple, transparent, and rewarding.
+        </p>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+       SECTION 2 — OUR STORY (split layout)
+       ============================================================ -->
+  <section class="section">
+    <div class="container-wide">
+      <div class="grid-2 about-split-grid" style="gap: 0; align-items: stretch;">
+
+        <!-- Left: image -->
+        <div class="split-image about-split-image">
+          <img
+            src="https://images.unsplash.com/photo-1601995163168-0894a017d6d1?w=1200"
+            alt="Sunrise over Australian hills — the land we love"
+            loading="lazy"
+          />
+        </div>
+
+        <!-- Right: content -->
+        <div class="split-content fade-up">
+          <p class="hero-eyebrow" style="color: var(--gold); font-family: var(--font-sub); font-size: .85rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; margin-bottom: 12px;">
+            Founded 2018
+          </p>
+          <h2 class="section-title" style="color: var(--charcoal);">
+            Built From a Love of the Australian Land
+          </h2>
+          <div class="divider-gold"></div>
+
+          <p style="margin-bottom: 20px;">
+            James Hartley spent 25 years running cattle stations across Queensland and New South Wales. He understood — better than most — the extraordinary wealth-building potential locked inside Australian agricultural land. What frustrated him was simpler: only the very wealthy could access it.
+          </p>
+          <p style="margin-bottom: 20px;">
+            In 2017, James partnered with Sophie Anderson, an agricultural finance specialist from Macquarie Bank who shared his frustration. Together they asked a straightforward question: <em>why can't everyday Australians co-own a working farm the same way they own shares in a company?</em>
+          </p>
+          <p style="margin-bottom: 20px;">
+            The answer was that no credible, transparent platform existed to make it happen. So they built one. Aussie Prime Farms was incorporated in Brisbane in 2018 with a clear mandate — democratise access to Australian farmland investment without compromising on quality, transparency, or returns.
+          </p>
+          <p>
+            Today, we manage over <strong style="color: var(--green-deep);">$240 million</strong> in agricultural assets across <strong style="color: var(--green-deep);">18 properties</strong> nationally, with more than 847 co-investors earning quarterly distributions from some of Australia's most productive farmland.
+          </p>
+
+          <div style="display: flex; gap: 32px; margin-top: 36px; flex-wrap: wrap;">
+            <div>
+              <div style="font-family: var(--font-heading); font-size: 2rem; font-weight: 700; color: var(--green-deep);">$240M<span style="color: var(--gold);">+</span></div>
+              <div style="font-family: var(--font-sub); font-size: .8rem; font-weight: 700; color: var(--gray-text); text-transform: uppercase; letter-spacing: .05em;">Assets Under Management</div>
+            </div>
+            <div>
+              <div style="font-family: var(--font-heading); font-size: 2rem; font-weight: 700; color: var(--green-deep);">18<span style="color: var(--gold);">+</span></div>
+              <div style="font-family: var(--font-sub); font-size: .8rem; font-weight: 700; color: var(--gray-text); text-transform: uppercase; letter-spacing: .05em;">Properties Nationally</div>
+            </div>
+            <div>
+              <div style="font-family: var(--font-heading); font-size: 2rem; font-weight: 700; color: var(--green-deep);">847<span style="color: var(--gold);">+</span></div>
+              <div style="font-family: var(--font-sub); font-size: .8rem; font-weight: 700; color: var(--gray-text); text-transform: uppercase; letter-spacing: .05em;">Co-Investors</div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+       SECTION 3 — OUR MODEL (3 columns)
+       ============================================================ -->
+  <section class="section our-model-section">
+    <div class="container">
+
+      <div class="text-center" style="margin-bottom: 56px;">
+        <h2 class="section-title">How Our Model Works</h2>
+        <div class="divider-gold center"></div>
+        <p class="section-sub" style="margin-bottom: 0;">
+          We've built a simple, proven structure that lets you co-own and profit from real Australian agricultural land — without any of the operational complexity.
+        </p>
+      </div>
+
+      <div class="grid-3">
+
+        <div class="value-card fade-up">
+          <div class="value-icon">🤝</div>
+          <h4>Co-Ownership</h4>
+          <p>Multiple investors share title ownership of a single agricultural property, making premium farmland accessible from just $25,000. Your share is registered and legally protected.</p>
+        </div>
+
+        <div class="value-card fade-up fade-up-delay-1">
+          <div class="value-icon">🚜</div>
+          <h4>Professional Management</h4>
+          <p>Our expert agronomists, farm managers and operations team handle every aspect of running the farm — from livestock and cropping to maintenance and compliance. You simply co-own.</p>
+        </div>
+
+        <div class="value-card fade-up fade-up-delay-2">
+          <div class="value-icon">📊</div>
+          <h4>Transparent Returns</h4>
+          <p>Quarterly cash distributions, annual reports, farm performance dashboards and on-demand investor updates keep you fully informed. No hidden fees, no surprises — ever.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+       SECTION 4 — THE TEAM (4 cards)
+       ============================================================ -->
+  <section class="section" style="background: var(--bg);">
+    <div class="container">
+
+      <div class="text-center" style="margin-bottom: 56px;">
+        <p class="hero-eyebrow" style="color: var(--gold); font-family: var(--font-sub); font-size: .85rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; margin-bottom: 12px;">
+          The People
+        </p>
+        <h2 class="section-title">Meet the Team</h2>
+        <div class="divider-gold center"></div>
+        <p class="section-sub" style="margin-bottom: 0;">
+          We combine deep agricultural expertise with financial rigour and a genuine passion for Australian land. Every person on our team is invested — literally — in your success.
+        </p>
+      </div>
+
+      <div class="grid-4">
+
+        <!-- James Hartley -->
+        <div class="team-card fade-up">
+          <div class="team-photo">
+            <img
+              src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=400"
+              alt="James Hartley — CEO and Co-Founder"
+              loading="lazy"
+            />
+          </div>
+          <div class="team-body">
+            <h3 class="team-name">James Hartley</h3>
+            <p class="team-title">CEO &amp; Co-Founder</p>
+            <p class="team-bio">Former cattle station owner with 25 years hands-on farming experience across Queensland and NSW. James brings unmatched operational credibility to every investment decision.</p>
+            <a href="#" class="linkedin-icon" aria-label="James Hartley on LinkedIn">
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+              LinkedIn
+            </a>
+          </div>
+        </div>
+
+        <!-- Dr. Rachel Nguyen -->
+        <div class="team-card fade-up fade-up-delay-1">
+          <div class="team-photo">
+            <img
+              src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=400"
+              alt="Dr. Rachel Nguyen — Head of Agronomy"
+              loading="lazy"
+            />
+          </div>
+          <div class="team-body">
+            <h3 class="team-name">Dr. Rachel Nguyen</h3>
+            <p class="team-title">Head of Agronomy</p>
+            <p class="team-bio">PhD Agricultural Science from the University of Queensland. Expert in sustainable farming practices and yield optimisation, ensuring every property performs at its peak.</p>
+            <a href="#" class="linkedin-icon" aria-label="Dr. Rachel Nguyen on LinkedIn">
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+              LinkedIn
+            </a>
+          </div>
+        </div>
+
+        <!-- Tom Blackwell -->
+        <div class="team-card fade-up fade-up-delay-2">
+          <div class="team-photo">
+            <img
+              src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=400"
+              alt="Tom Blackwell — Operations Manager"
+              loading="lazy"
+            />
+          </div>
+          <div class="team-body">
+            <h3 class="team-name">Tom Blackwell</h3>
+            <p class="team-title">Operations Manager</p>
+            <p class="team-bio">Former Senior Rural Services Manager at Elders Rural. 18 years managing large-scale agricultural operations across eastern Australia, from staffing to supply chains.</p>
+            <a href="#" class="linkedin-icon" aria-label="Tom Blackwell on LinkedIn">
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+              LinkedIn
+            </a>
+          </div>
+        </div>
+
+        <!-- Sophie Anderson -->
+        <div class="team-card fade-up fade-up-delay-3">
+          <div class="team-photo">
+            <img
+              src="https://images.unsplash.com/photo-1494790108755-2616b612b786?w=400"
+              alt="Sophie Anderson — Investor Relations"
+              loading="lazy"
+            />
+          </div>
+          <div class="team-body">
+            <h3 class="team-name">Sophie Anderson</h3>
+            <p class="team-title">Investor Relations &amp; Co-Founder</p>
+            <p class="team-bio">Former agricultural finance specialist at Macquarie Bank. Passionate about democratising farmland investment, Sophie ensures every co-investor feels informed and valued.</p>
+            <a href="#" class="linkedin-icon" aria-label="Sophie Anderson on LinkedIn">
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+              LinkedIn
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+       SECTION 5 — PROPERTIES MAP
+       ============================================================ -->
+  <section class="about-map-section">
+    <div class="container">
+
+      <div class="text-center" style="margin-bottom: 56px;">
+        <p class="hero-eyebrow" style="color: var(--gold); font-family: var(--font-sub); font-size: .85rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; margin-bottom: 12px;">
+          Where We Farm
+        </p>
+        <h2 class="section-title">Our Properties Across Australia</h2>
+        <div class="divider-gold center"></div>
+        <p class="section-sub" style="margin-bottom: 0;">
+          From tropical Queensland beef country to the rich cropping plains of Victoria and the vast pastoral stations of Western Australia — we invest where the land is proven.
+        </p>
+      </div>
+
+      <div class="map-container">
+
+        <!-- SVG Map of Australia -->
+        <div class="map-svg-wrap">
+          <svg viewBox="0 0 520 480" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Map of Australia showing Aussie Prime Farms property locations">
+
+            <!-- Australia outline (simplified) -->
+            <path
+              d="
+                M 148 62
+                C 155 58, 168 52, 185 50
+                C 202 48, 220 46, 240 44
+                C 258 42, 275 44, 290 48
+                C 310 52, 328 56, 345 60
+                C 362 64, 378 70, 390 80
+                C 400 88, 408 98, 415 110
+                C 422 122, 426 135, 428 148
+                C 430 162, 430 176, 432 190
+                C 434 204, 438 216, 442 228
+                C 448 244, 454 258, 456 272
+                C 460 292, 458 310, 452 326
+                C 446 342, 436 355, 428 366
+                C 418 378, 408 388, 398 396
+                C 386 406, 372 412, 358 416
+                C 342 420, 326 420, 312 418
+                C 298 416, 285 410, 274 404
+                C 262 398, 252 390, 244 382
+                C 234 372, 226 360, 220 352
+                C 212 342, 204 334, 196 330
+                C 186 326, 175 328, 165 330
+                C 154 332, 143 336, 134 332
+                C 124 328, 116 318, 110 308
+                C 104 296, 100 282, 98 268
+                C 96 254, 96 240, 96 226
+                C 96 210, 98 194, 100 178
+                C 102 162, 106 147, 110 134
+                C 116 118, 126 102, 136 90
+                C 140 82, 144 70, 148 62 Z
+              "
+              fill="#E8F0DC"
+              stroke="#B8CCa0"
+              stroke-width="2"
+            />
+
+            <!-- Tasmania -->
+            <path
+              d="M 295 435 C 300 430, 312 428, 318 432 C 326 436, 328 446, 322 452 C 316 458, 303 458, 297 452 C 291 446, 290 440, 295 435 Z"
+              fill="#E8F0DC"
+              stroke="#B8CCa0"
+              stroke-width="2"
+            />
+
+            <!-- State boundary lines (subtle) -->
+            <!-- NT / WA vertical boundary -->
+            <line x1="218" y1="52" x2="200" y2="330" stroke="#C8D8A8" stroke-width="1.5" stroke-dasharray="6,4"/>
+            <!-- QLD / NSW horizontal boundary -->
+            <line x1="300" y1="200" x2="456" y2="230" stroke="#C8D8A8" stroke-width="1.5" stroke-dasharray="6,4"/>
+            <!-- SA / VIC / NSW boundary -->
+            <line x1="218" y1="290" x2="360" y2="300" stroke="#C8D8A8" stroke-width="1.5" stroke-dasharray="6,4"/>
+
+            <!-- State labels -->
+            <text x="145" y="200" font-family="Lato, sans-serif" font-size="13" font-weight="700" fill="#A0B888" text-anchor="middle">WA</text>
+            <text x="260" y="175" font-family="Lato, sans-serif" font-size="13" font-weight="700" fill="#A0B888" text-anchor="middle">NT</text>
+            <text x="260" y="290" font-family="Lato, sans-serif" font-size="13" font-weight="700" fill="#A0B888" text-anchor="middle">SA</text>
+            <text x="370" y="165" font-family="Lato, sans-serif" font-size="13" font-weight="700" fill="#A0B888" text-anchor="middle">QLD</text>
+            <text x="380" y="290" font-family="Lato, sans-serif" font-size="13" font-weight="700" fill="#A0B888" text-anchor="middle">NSW</text>
+            <text x="360" y="375" font-family="Lato, sans-serif" font-size="12" font-weight="700" fill="#A0B888" text-anchor="middle">VIC</text>
+            <text x="307" y="447" font-family="Lato, sans-serif" font-size="10" font-weight="700" fill="#A0B888" text-anchor="middle">TAS</text>
+
+            <!-- ===== QLD Property Dot — Ironbark Station ===== -->
+            <!-- Pulse ring -->
+            <circle cx="370" cy="168" r="18" fill="var(--green-deep)" opacity="0.4">
+              <animate attributeName="r" from="18" to="28" dur="2s" repeatCount="indefinite"/>
+              <animate attributeName="opacity" from="0.4" to="0" dur="2s" repeatCount="indefinite"/>
+            </circle>
+            <!-- Main dot -->
+            <circle cx="370" cy="168" r="12" fill="#2D5016" class="map-pin"/>
+            <!-- Inner highlight -->
+            <circle cx="366" cy="164" r="3" fill="rgba(255,255,255,0.6)"/>
+            <!-- Label -->
+            <text x="386" y="165" font-family="Lato, sans-serif" font-size="11" font-weight="700" fill="#2D5016">QLD</text>
+
+            <!-- ===== VIC Property Dot — Mallee Gold Farm ===== -->
+            <!-- Pulse ring -->
+            <circle cx="360" cy="360" r="18" fill="var(--gold)" opacity="0.4">
+              <animate attributeName="r" from="18" to="28" dur="2.3s" repeatCount="indefinite" begin="0.4s"/>
+              <animate attributeName="opacity" from="0.4" to="0" dur="2.3s" repeatCount="indefinite" begin="0.4s"/>
+            </circle>
+            <!-- Main dot -->
+            <circle cx="360" cy="360" r="12" fill="#C8960C" class="map-pin"/>
+            <!-- Inner highlight -->
+            <circle cx="356" cy="356" r="3" fill="rgba(255,255,255,0.6)"/>
+            <!-- Label -->
+            <text x="376" y="357" font-family="Lato, sans-serif" font-size="11" font-weight="700" fill="#8a6508">VIC</text>
+
+            <!-- ===== WA Property Dot — Kimberley Downs ===== -->
+            <!-- Pulse ring -->
+            <circle cx="130" cy="264" r="18" fill="var(--terracotta)" opacity="0.4">
+              <animate attributeName="r" from="18" to="28" dur="2.6s" repeatCount="indefinite" begin="0.8s"/>
+              <animate attributeName="opacity" from="0.4" to="0" dur="2.6s" repeatCount="indefinite" begin="0.8s"/>
+            </circle>
+            <!-- Main dot -->
+            <circle cx="130" cy="264" r="12" fill="#B85C38" class="map-pin"/>
+            <!-- Inner highlight -->
+            <circle cx="126" cy="260" r="3" fill="rgba(255,255,255,0.6)"/>
+            <!-- Label -->
+            <text x="146" y="261" font-family="Lato, sans-serif" font-size="11" font-weight="700" fill="#B85C38">WA</text>
+
+          </svg>
+        </div>
+
+        <!-- Map legend -->
+        <div class="map-legend">
+          <h3 style="font-family: var(--font-heading); color: var(--charcoal); margin-bottom: 32px;">Our Properties</h3>
+
+          <div class="map-legend-item">
+            <div class="map-dot" style="background: var(--green-deep); width: 16px; height: 16px; border-radius: 50%; flex-shrink: 0;"></div>
+            <div>
+              <div class="map-legend-text" style="color: var(--charcoal);">Ironbark Station, QLD</div>
+              <div style="font-family: var(--font-body); font-size: .85rem; color: var(--gray-text);">Beef Cattle — 12,400 hectares</div>
+            </div>
+          </div>
+
+          <div class="map-legend-item">
+            <div class="map-dot" style="background: var(--gold); width: 16px; height: 16px; border-radius: 50%; flex-shrink: 0;"></div>
+            <div>
+              <div class="map-legend-text" style="color: var(--charcoal);">Mallee Gold Farm, VIC</div>
+              <div style="font-family: var(--font-body); font-size: .85rem; color: var(--gray-text);">Cropping — 4,800 hectares</div>
+            </div>
+          </div>
+
+          <div class="map-legend-item">
+            <div class="map-dot" style="background: var(--terracotta); width: 16px; height: 16px; border-radius: 50%; flex-shrink: 0;"></div>
+            <div>
+              <div class="map-legend-text" style="color: var(--charcoal);">Kimberley Downs, WA</div>
+              <div style="font-family: var(--font-body); font-size: .85rem; color: var(--gray-text);">Mixed Farming — 28,000 hectares</div>
+            </div>
+          </div>
+
+          <div style="margin-top: 40px; padding: 28px; background: var(--straw); border-radius: var(--radius); border-left: 3px solid var(--green-deep);">
+            <p style="font-family: var(--font-sub); font-weight: 700; font-size: .9rem; color: var(--green-deep); margin-bottom: 6px;">15 more properties available</p>
+            <p style="font-size: .875rem; margin-bottom: 16px;">Browse our full portfolio including open, closing and funded investment opportunities.</p>
+            <a href="invest.html" class="btn btn-green" style="font-size: .875rem; padding: 12px 24px;">View All Properties</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+       SECTION 6 — COMPANY VALUES (4 cards)
+       ============================================================ -->
+  <section class="section values-section">
+    <div class="container">
+
+      <div class="text-center" style="margin-bottom: 56px;">
+        <p class="hero-eyebrow" style="color: var(--gold); font-family: var(--font-sub); font-size: .85rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; margin-bottom: 12px;">
+          Our Principles
+        </p>
+        <h2 class="section-title">What We Stand For</h2>
+        <div class="divider-gold center"></div>
+        <p class="section-sub" style="margin-bottom: 0;">
+          These four principles aren't aspirational marketing — they are the commitments we make to every co-investor, every farm manager, and every Australian community we work with.
+        </p>
+      </div>
+
+      <div class="grid-4">
+
+        <div class="value-card fade-up" style="border-top: 3px solid var(--green-deep);">
+          <div class="value-icon">🌿</div>
+          <h4>Transparency</h4>
+          <p>We share the full picture — returns, risks, costs, and farm performance. No surprises, no hidden fees. Our investors always know exactly where their money is and how it is working.</p>
+        </div>
+
+        <div class="value-card fade-up fade-up-delay-1" style="border-top: 3px solid var(--green-deep);">
+          <div class="value-icon">♻️</div>
+          <h4>Sustainability</h4>
+          <p>We invest in farms practising regenerative agriculture, improving soil health and long-term land productivity. Better farming means better returns — and a healthier planet for future generations.</p>
+        </div>
+
+        <div class="value-card fade-up fade-up-delay-2" style="border-top: 3px solid var(--green-deep);">
+          <div class="value-icon">🇦🇺</div>
+          <h4>Australian Ownership</h4>
+          <p>Every property we manage stays in Australian hands. We are proud to support Australian farming families and communities, keeping the economic benefits of our land where they belong.</p>
+        </div>
+
+        <div class="value-card fade-up fade-up-delay-3" style="border-top: 3px solid var(--green-deep);">
+          <div class="value-icon">📈</div>
+          <h4>Proven Returns</h4>
+          <p>Our track record speaks for itself — 12.4% average annual return over 6 years, with 100% of distributions paid on time. Strong performance driven by rigorous property selection and expert management.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+       SECTION 7 — CTA BANNER
+       ============================================================ -->
+  <section class="lead-banner">
+    <div class="container">
+      <div class="lead-banner-inner">
+        <h2>Ready to Invest in Real Australian Land?</h2>
+        <p>Join 847 co-investors already earning from Australia's most productive farmland.</p>
+        <div style="display: flex; gap: 16px; justify-content: center; flex-wrap: wrap;">
+          <a href="invest.html" class="btn btn-gold btn-lg">View Investment Opportunities</a>
+          <a href="funnel-consultation.html" class="btn btn-outline-white btn-lg">Book a Free Consultation</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+       FOOTER
+       ============================================================ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+
+        <!-- Column 1: Brand -->
+        <div class="footer-brand">
+          <a href="index.html" class="nav-logo" style="margin-bottom: 12px; display: inline-flex; gap: 10px; align-items: center;">
+            <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" style="width: 36px; height: 36px;">
+              <circle cx="20" cy="20" r="20" fill="#2D5016"/>
+              <path d="M20 8 C20 8 10 14 10 22 C10 28 14.5 33 20 33 C25.5 33 30 28 30 22 C30 14 20 8 20 8Z" fill="#8FAF6A"/>
+              <path d="M20 12 C20 12 16 20 20 28" stroke="#2D5016" stroke-width="1.5" stroke-linecap="round"/>
+            </svg>
+            <span class="footer-logo-text">Aussie Prime Farms</span>
+          </a>
+          <div class="footer-tagline">Co-Invest in Australian Land</div>
+          <p>Australia's leading agricultural co-investment platform. We make premium farmland investment accessible, transparent, and rewarding for everyday Australians.</p>
+          <div class="social-links">
+            <a href="#" class="social-link" aria-label="Facebook">
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+            </a>
+            <a href="#" class="social-link" aria-label="LinkedIn">
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+            </a>
+            <a href="#" class="social-link" aria-label="Instagram">
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+            </a>
+          </div>
+
+          <!-- Newsletter signup -->
+          <div class="footer-newsletter" style="margin-top: 28px;">
+            <p style="font-family: var(--font-sub); font-size: .8rem; font-weight: 700; color: rgba(255,255,255,.6); text-transform: uppercase; letter-spacing: .08em; margin-bottom: 10px;">Investor Newsletter</p>
+            <input type="email" placeholder="Your email address" />
+            <button type="button">Subscribe for Farm Updates</button>
+          </div>
+        </div>
+
+        <!-- Column 2: Quick Links -->
+        <div class="footer-col">
+          <h5>Quick Links</h5>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="invest.html">Investment Opportunities</a></li>
+            <li><a href="blog.html">Blog &amp; Insights</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+            <li><a href="funnel-guide.html">Free Investor Guide</a></li>
+            <li><a href="funnel-consultation.html">Book a Consultation</a></li>
+          </ul>
+        </div>
+
+        <!-- Column 3: Contact -->
+        <div class="footer-col">
+          <h5>Contact</h5>
+          <div class="footer-contact-item">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            <span>Level 18, 240 Queen Street<br />Brisbane QLD 4000</span>
+          </div>
+          <div class="footer-contact-item">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81a19.79 19.79 0 01-3.07-8.63A2 2 0 012 .18h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.91 7.91a16 16 0 006.72 6.72l1.79-1.79a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7a2 2 0 011.72 2.02z"/></svg>
+            <span>1800 APF FARM<br />(1800 273 327)</span>
+          </div>
+          <div class="footer-contact-item">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            <span>invest@aussieprimefarms.com.au</span>
+          </div>
+          <div class="footer-contact-item">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12,6 12,12 16,14"/></svg>
+            <span>Mon–Fri, 8:30am–5:30pm AEST</span>
+          </div>
+
+          <div style="margin-top: 24px; padding: 16px; border: 1px solid rgba(255,255,255,.1); border-radius: var(--radius-sm);">
+            <p style="font-family: var(--font-sub); font-size: .75rem; font-weight: 700; text-transform: uppercase; letter-spacing: .08em; color: var(--gold); margin-bottom: 4px;">AFSL &amp; Licensing</p>
+            <p style="font-size: .8rem; color: rgba(255,255,255,.5); margin: 0;">AFSL No. 512 847 &nbsp;|&nbsp; ABN 74 618 293 405</p>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Footer bottom -->
+      <div class="footer-bottom">
+        <div class="footer-bottom-left">
+          &copy; 2026 Aussie Prime Farms Pty Ltd. ABN 74 618 293 405. All rights reserved.
+        </div>
+        <div class="footer-bottom-right">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Use</a>
+          <a href="#">Financial Services Guide</a>
+          <a href="#">PDS</a>
+        </div>
+      </div>
+
+      <!-- Disclaimer -->
+      <div class="disclaimer">
+        <p>Aussie Prime Farms Pty Ltd holds Australian Financial Services Licence (AFSL) No. 512 847. This website contains general information only and does not constitute financial product advice. Past performance is not a reliable indicator of future performance. Agricultural investments carry risks including changes in commodity prices, weather conditions, and regulatory requirements. Returns are not guaranteed. Before making any investment decision, you should consider your own financial circumstances and seek independent financial advice. This information has been prepared without taking into account your objectives, financial situation or needs. Read the relevant Product Disclosure Statement (PDS) and Target Market Determination before making any investment decision.</p>
+      </div>
+
+    </div>
+  </footer>
+
+
+  <script src="js/main.js"></script>
+</body>
+</html>

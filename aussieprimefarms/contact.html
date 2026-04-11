@@ -1,0 +1,695 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us — Aussie Prime Farms</title>
+  <meta name="description" content="Get in touch with the Aussie Prime Farms investor relations team. Ask questions, book a free consultation, or learn more about co-owning premium Australian agricultural properties.">
+  <meta property="og:title" content="Contact Us — Aussie Prime Farms">
+  <meta property="og:description" content="Our agricultural investment specialists are ready to answer your questions and guide your first steps into farm co-ownership.">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1416879595882-3373a0480b5b?w=1200">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="logo.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,900;1,400;1,700&family=Lato:wght@300;400;700;900&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <style>
+    /* ── Contact page–specific styles ── */
+    .page-hero {
+      position: relative;
+      min-height: 420px;
+      display: flex;
+      align-items: center;
+      overflow: hidden;
+      padding: 120px 0 80px;
+    }
+    .page-hero-bg {
+      position: absolute;
+      inset: 0;
+      background-image: url('https://images.unsplash.com/photo-1416879595882-3373a0480b5b?w=1200');
+      background-size: cover;
+      background-position: center;
+      z-index: 0;
+    }
+    .page-hero-overlay {
+      position: absolute;
+      inset: 0;
+      background: rgba(30, 52, 10, 0.72);
+      z-index: 1;
+    }
+    .page-hero .container {
+      position: relative;
+      z-index: 2;
+    }
+    .page-hero-eyebrow {
+      font-family: var(--font-sub);
+      font-size: .85rem;
+      font-weight: 700;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 12px;
+    }
+    .page-hero h1 {
+      color: #fff;
+      font-size: clamp(2rem, 4vw, 3rem);
+      margin-bottom: 16px;
+      max-width: 680px;
+    }
+    .page-hero p {
+      color: rgba(255,255,255,.88);
+      font-size: 1.1rem;
+      max-width: 580px;
+      line-height: 1.6;
+    }
+
+    /* ── Contact split layout ── */
+    .contact-section {
+      background: #fff;
+      padding: 96px 0;
+    }
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1.2fr 1fr;
+      gap: 64px;
+      align-items: start;
+    }
+
+    /* ── Form wrap & success ── */
+    [data-form-wrap] {
+      position: relative;
+    }
+    [data-form-wrap] [data-form] {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+    .form-group {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+    .form-label {
+      font-family: var(--font-sub);
+      font-size: .82rem;
+      font-weight: 700;
+      letter-spacing: .06em;
+      text-transform: uppercase;
+      color: var(--charcoal);
+    }
+    .form-input,
+    .form-select,
+    .form-textarea {
+      width: 100%;
+      padding: 12px 14px;
+      border: 1.5px solid #d8d3c8;
+      border-radius: 6px;
+      font-family: var(--font-body);
+      font-size: .97rem;
+      color: var(--charcoal);
+      background: var(--bg);
+      transition: border-color .2s, box-shadow .2s;
+      box-sizing: border-box;
+    }
+    .form-input:focus,
+    .form-select:focus,
+    .form-textarea:focus {
+      outline: none;
+      border-color: var(--green-deep);
+      box-shadow: 0 0 0 3px rgba(45,80,22,.12);
+    }
+    .form-textarea {
+      resize: vertical;
+      min-height: 130px;
+    }
+    .form-checkbox {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      font-size: .9rem;
+      line-height: 1.5;
+      cursor: pointer;
+    }
+    .form-checkbox input[type="checkbox"] {
+      margin-top: 3px;
+      accent-color: var(--green-deep);
+      flex-shrink: 0;
+      width: 16px;
+      height: 16px;
+    }
+    .btn-full {
+      width: 100%;
+    }
+    .btn-lg {
+      padding: 16px 32px;
+      font-size: 1rem;
+    }
+    .privacy-note {
+      font-size: .82rem;
+      color: var(--gray-text);
+      text-align: center;
+    }
+
+    /* ── Success message ── */
+    .success-message {
+      display: none;
+      text-align: center;
+      padding: 48px 32px;
+      background: #f4faf0;
+      border: 1.5px solid #b2d89a;
+      border-radius: 12px;
+    }
+    .success-message.visible {
+      display: block;
+    }
+    .success-icon {
+      font-size: 3rem;
+      margin-bottom: 16px;
+    }
+    .success-message h3 {
+      margin-bottom: 12px;
+      color: var(--green-deep);
+    }
+    .success-message p {
+      color: var(--gray-text);
+      max-width: 380px;
+      margin: 0 auto;
+    }
+
+    /* ── Contact info items ── */
+    .contact-info-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 16px;
+      margin-bottom: 24px;
+    }
+    .contact-info-icon {
+      font-size: 1.4rem;
+      flex-shrink: 0;
+      width: 44px;
+      height: 44px;
+      background: var(--straw);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .contact-info-text h5 {
+      font-family: var(--font-sub);
+      font-size: .8rem;
+      font-weight: 700;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+      color: var(--green-deep);
+      margin-bottom: 4px;
+    }
+    .contact-info-text p {
+      font-size: .97rem;
+      color: var(--charcoal);
+      line-height: 1.5;
+      margin: 0;
+    }
+
+    /* ── Map placeholder ── */
+    .map-placeholder {
+      background: #e8e4db;
+      border-radius: 10px;
+      height: 180px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      color: var(--gray-text);
+      font-size: .9rem;
+      padding: 16px;
+      margin-top: 8px;
+      border: 1.5px dashed #c4bfb4;
+    }
+
+    /* ── Divider gold ── */
+    .divider-gold {
+      width: 48px;
+      height: 3px;
+      background: var(--gold);
+      margin: 16px 0 28px;
+      border-radius: 2px;
+    }
+
+    /* ── FAQ strip ── */
+    .faq-section {
+      background: var(--straw);
+      padding: 80px 0;
+    }
+    .faq-section h2 {
+      text-align: center;
+      margin-bottom: 12px;
+    }
+    .faq-divider-wrap {
+      display: flex;
+      justify-content: center;
+      margin-bottom: 48px;
+    }
+    .faq-wrap {
+      max-width: 800px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 0;
+    }
+    .faq-item {
+      border-bottom: 1px solid #d8d3c8;
+    }
+    .faq-item:first-child {
+      border-top: 1px solid #d8d3c8;
+    }
+    .faq-question {
+      width: 100%;
+      background: none;
+      border: none;
+      padding: 20px 0;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      cursor: pointer;
+      font-family: var(--font-head);
+      font-size: 1.05rem;
+      font-weight: 600;
+      color: var(--charcoal);
+      text-align: left;
+    }
+    .faq-question:hover {
+      color: var(--green-deep);
+    }
+    .faq-icon {
+      flex-shrink: 0;
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      background: var(--green-deep);
+      color: #fff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.1rem;
+      font-weight: 300;
+      transition: transform .25s, background .25s;
+    }
+    .faq-item.open .faq-icon {
+      transform: rotate(45deg);
+      background: var(--gold);
+    }
+    .faq-answer {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height .35s ease;
+    }
+    .faq-answer-inner {
+      padding: 0 0 20px;
+      color: var(--gray-text);
+      font-size: .97rem;
+      line-height: 1.65;
+    }
+    .faq-item.open .faq-answer {
+      max-height: 400px;
+    }
+
+    /* ── Responsive ── */
+    @media (max-width: 900px) {
+      .contact-grid {
+        grid-template-columns: 1fr;
+        gap: 48px;
+      }
+    }
+    @media (max-width: 600px) {
+      .contact-section {
+        padding: 64px 0;
+      }
+      .page-hero {
+        padding: 100px 0 60px;
+        min-height: 360px;
+      }
+      [data-form] > div[style*="grid-template-columns:1fr 1fr"] {
+        grid-template-columns: 1fr !important;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav id="main-nav" aria-label="Main navigation">
+    <div class="container">
+      <div class="nav-inner">
+        <a href="index.html" class="nav-logo" aria-label="Aussie Prime Farms home">
+          <img src="logo.png" alt="Aussie Prime Farms" style="height:44px;width:auto;">
+          
+        </a>
+        <div class="nav-links">
+          <a href="index.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="invest.html">Invest</a>
+          <a href="blog.html">Blog</a>
+          <a href="contact.html" class="active">Contact</a>
+        </div>
+        <a href="invest.html" class="btn btn-gold nav-cta">Start Investing</a>
+        <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobile-menu" aria-hidden="true">
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="invest.html">Invest</a>
+    <a href="blog.html">Blog</a>
+    <a href="contact.html" class="active">Contact</a>
+    <a href="invest.html" class="btn btn-gold">Start Investing</a>
+  </div>
+
+  <!-- Section 1: Page Hero -->
+  <section class="page-hero">
+    <div class="page-hero-bg"></div>
+    <div class="page-hero-overlay"></div>
+    <div class="container">
+      <div class="page-hero-eyebrow">Get in Touch</div>
+      <h1>Let's Talk About Your Investment Journey</h1>
+      <p>Our team of agricultural investment specialists are ready to answer your questions and guide your first steps.</p>
+    </div>
+  </section>
+
+  <!-- Section 2: Contact Split Layout -->
+  <section class="contact-section">
+    <div class="container">
+      <div class="contact-grid">
+
+        <!-- LEFT: Contact Form -->
+        <div data-form-wrap>
+          <h3 style="margin-bottom:8px;">Send Us an Enquiry</h3>
+          <div class="divider-gold"></div>
+          <form data-form action="#">
+            <!-- Two-column row for name + email -->
+            <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;">
+              <div class="form-group">
+                <label class="form-label" for="fullname">Full Name *</label>
+                <input class="form-input" type="text" id="fullname" name="fullname" required placeholder="Jane Smith">
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="email">Email Address *</label>
+                <input class="form-input" type="email" id="email" name="email" required placeholder="jane@example.com">
+              </div>
+            </div>
+            <!-- Two-column row for phone + state -->
+            <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;">
+              <div class="form-group">
+                <label class="form-label" for="phone">Phone Number</label>
+                <input class="form-input" type="tel" id="phone" name="phone" placeholder="0400 000 000">
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="state">State</label>
+                <select class="form-select" id="state" name="state">
+                  <option value="">Select your state</option>
+                  <option>QLD</option><option>NSW</option><option>VIC</option>
+                  <option>WA</option><option>SA</option><option>TAS</option>
+                  <option>ACT</option><option>NT</option>
+                </select>
+              </div>
+            </div>
+            <!-- Two-column row for investor type + budget -->
+            <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;">
+              <div class="form-group">
+                <label class="form-label" for="investor-type">I am a</label>
+                <select class="form-select" id="investor-type" name="investor-type">
+                  <option value="">Select...</option>
+                  <option>New Investor</option>
+                  <option>Existing Investor</option>
+                  <option>Property Owner</option>
+                  <option>Media</option>
+                  <option>Other</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="budget">Investment Budget</label>
+                <select class="form-select" id="budget" name="budget">
+                  <option value="">Select range...</option>
+                  <option>$25,000 – $50,000</option>
+                  <option>$50,000 – $100,000</option>
+                  <option>$100,000 – $250,000</option>
+                  <option>$250,000+</option>
+                  <option>Not sure yet</option>
+                </select>
+              </div>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="message">Your Message</label>
+              <textarea class="form-textarea" id="message" name="message" rows="5" placeholder="Tell us what you'd like to know about investing with Aussie Prime Farms..."></textarea>
+            </div>
+            <div class="form-group">
+              <label class="form-checkbox">
+                <input type="checkbox" required>
+                <span>I agree to be contacted by Aussie Prime Farms regarding my enquiry. View our <a href="#" style="color:var(--green-deep);text-decoration:underline;">Privacy Policy</a>.</span>
+              </label>
+            </div>
+            <button type="submit" class="btn btn-green btn-full btn-lg">Send My Enquiry →</button>
+            <p class="privacy-note" style="margin-top:12px;">🔒 Your information is secure and will never be shared.</p>
+          </form>
+          <!-- Success message shown after submit -->
+          <div class="success-message">
+            <div class="success-icon">✅</div>
+            <h3>Enquiry Sent!</h3>
+            <p>Thank you for reaching out. A member of our investor relations team will contact you within 1 business day.</p>
+            <a href="index.html" class="btn btn-green" style="margin-top:20px;">Back to Home</a>
+          </div>
+        </div>
+
+        <!-- RIGHT: Contact Info -->
+        <div>
+          <h3 style="margin-bottom:8px;">Our Details</h3>
+          <div class="divider-gold"></div>
+
+          <div class="contact-info-item">
+            <div class="contact-info-icon">📞</div>
+            <div class="contact-info-text">
+              <h5>Phone</h5>
+              <p>1800 000 000<br><small style="color:var(--gray-text);">Free call within Australia</small></p>
+            </div>
+          </div>
+
+          <div class="contact-info-item">
+            <div class="contact-info-icon">✉️</div>
+            <div class="contact-info-text">
+              <h5>Email</h5>
+              <p>invest@aussieprimefarms.com.au</p>
+            </div>
+          </div>
+
+          <div class="contact-info-item">
+            <div class="contact-info-icon">📍</div>
+            <div class="contact-info-text">
+              <h5>Office Address</h5>
+              <p>Level 10, 123 Eagle Street<br>Brisbane QLD 4000</p>
+            </div>
+          </div>
+
+          <div class="contact-info-item">
+            <div class="contact-info-icon">🕐</div>
+            <div class="contact-info-text">
+              <h5>Office Hours</h5>
+              <p>Monday – Friday: 8:30am – 5:00pm AEST<br>Saturday: By appointment</p>
+            </div>
+          </div>
+
+          <!-- Map placeholder -->
+          <div class="map-placeholder">
+            <span>📍 Google Maps — Level 10, 123 Eagle Street, Brisbane QLD 4000</span>
+          </div>
+
+          <!-- Social links -->
+          <div style="margin-top:24px;">
+            <h5 style="font-family:var(--font-sub);font-size:.8rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--green-deep);margin-bottom:12px;">Follow Us</h5>
+            <div class="social-links">
+              <a href="#" class="social-link" style="background:var(--straw);color:var(--charcoal);" aria-label="LinkedIn">in</a>
+              <a href="#" class="social-link" style="background:var(--straw);color:var(--charcoal);" aria-label="Facebook">f</a>
+              <a href="#" class="social-link" style="background:var(--straw);color:var(--charcoal);" aria-label="Instagram">ig</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 3: FAQ Strip -->
+  <section class="faq-section">
+    <div class="container">
+      <h2 class="fade-up">Quick Questions</h2>
+      <div class="faq-divider-wrap">
+        <div class="divider-gold" style="margin:0;"></div>
+      </div>
+      <div class="faq-wrap">
+
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            How quickly will I hear back?
+            <span class="faq-icon" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-answer" role="region">
+            <div class="faq-answer-inner">
+              Our investor relations team responds to all enquiries within 1 business day. For urgent matters, call us directly on 1800 000 000.
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            Do I need to visit your office to invest?
+            <span class="faq-icon" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-answer" role="region">
+            <div class="faq-answer-inner">
+              No. The entire investment process can be completed online, including identity verification, document signing and fund transfer. We serve investors across all of Australia.
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            Can I speak with an existing investor?
+            <span class="faq-icon" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-answer" role="region">
+            <div class="faq-answer-inner">
+              Yes — we can arrange a call with an existing co-investor who is happy to share their experience. Request this when you book a free consultation.
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            What information should I have ready for a consultation?
+            <span class="faq-icon" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-answer" role="region">
+            <div class="faq-answer-inner">
+              It's helpful to know your approximate investment budget, preferred investment term, and any specific farm types or regions of interest. But we're happy to chat even if you're still exploring.
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            Is there a minimum meeting or call duration?
+            <span class="faq-icon" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-answer" role="region">
+            <div class="faq-answer-inner">
+              Our free consultations are typically 30 minutes. There's no obligation and no sales pressure — just honest advice about whether agricultural co-investment is right for you.
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="footer-logo-text">Aussie Prime Farms</div>
+          <div class="footer-tagline">Own the Land That Feeds a Nation</div>
+          <p>We connect everyday Australians with premium agricultural co-investment opportunities, professionally managed end-to-end.</p>
+          <div class="social-links">
+            <a href="#" class="social-link" aria-label="LinkedIn">in</a>
+            <a href="#" class="social-link" aria-label="Facebook">f</a>
+            <a href="#" class="social-link" aria-label="Twitter">𝕏</a>
+            <a href="#" class="social-link" aria-label="Instagram">ig</a>
+          </div>
+        </div>
+        <div>
+          <h5>Quick Links</h5>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="invest.html">Investment Opportunities</a></li>
+            <li><a href="blog.html">The Journal</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+            <li><a href="funnel-guide.html">Free Investor Guide</a></li>
+            <li><a href="funnel-calculator.html">Returns Calculator</a></li>
+            <li><a href="funnel-consultation.html">Book a Consultation</a></li>
+          </ul>
+        </div>
+        <div>
+          <h5>Contact</h5>
+          <div class="footer-contact-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 13a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            <span>1800 000 000</span>
+          </div>
+          <div class="footer-contact-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            <span>invest@aussieprimefarms.com.au</span>
+          </div>
+          <div class="footer-contact-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            <span>Level 10, 123 Eagle Street<br>Brisbane QLD 4000</span>
+          </div>
+          <div class="footer-newsletter" style="margin-top:24px;">
+            <h5 style="margin-bottom:12px;">Newsletter</h5>
+            <form data-email-form action="#">
+              <input type="email" placeholder="Your email address" required>
+              <button type="submit">Subscribe to the Journal</button>
+            </form>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div class="footer-bottom-left">ABN: 00 000 000 000 &nbsp;|&nbsp; © 2025 Aussie Prime Farms</div>
+        <div class="footer-bottom-right">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Use</a>
+          <a href="#">Disclaimer</a>
+        </div>
+      </div>
+      <div class="disclaimer">This website is for informational purposes only and does not constitute financial advice. Investing in agricultural properties involves risk, including the possible loss of principal. Past performance is not indicative of future results. Please seek independent financial advice before investing.</div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script>
+    // FAQ accordion
+    document.querySelectorAll('.faq-question').forEach(function(btn) {
+      btn.addEventListener('click', function() {
+        var item = this.closest('.faq-item');
+        var isOpen = item.classList.contains('open');
+        // Close all
+        document.querySelectorAll('.faq-item').forEach(function(i) {
+          i.classList.remove('open');
+          i.querySelector('.faq-question').setAttribute('aria-expanded', 'false');
+        });
+        // Toggle clicked
+        if (!isOpen) {
+          item.classList.add('open');
+          this.setAttribute('aria-expanded', 'true');
+        }
+      });
+    });
+
+    // Contact form submit — show success message
+    var contactForm = document.querySelector('[data-form]');
+    var formWrap = document.querySelector('[data-form-wrap]');
+    var successMsg = document.querySelector('.success-message');
+    if (contactForm) {
+      contactForm.addEventListener('submit', function(e) {
+        e.preventDefault();
+        contactForm.style.display = 'none';
+        successMsg.classList.add('visible');
+      });
+    }
+  </script>
+</body>
+</html>

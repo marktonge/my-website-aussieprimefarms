@@ -96,12 +96,13 @@ p { font-size: 1rem; color: var(--gray-text); line-height: 1.75; }
 #main-nav {
   position: fixed; top: 0; left: 0; right: 0; z-index: 1000;
   height: var(--nav-height);
-  transition: background var(--transition), box-shadow var(--transition);
+  transition: background var(--transition), box-shadow var(--transition), height var(--transition);
   background: transparent;
 }
 #main-nav.scrolled {
   background: var(--white);
   box-shadow: 0 2px 20px rgba(0,0,0,.1);
+  height: 148px;
 }
 .nav-inner { display: flex; align-items: center; justify-content: space-between; height: 100%; }
 .nav-logo { display: flex; align-items: center; gap: 10px; }

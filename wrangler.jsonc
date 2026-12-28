@@ -1,0 +1,12 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "my-website-aussieprimefarms",
+  "compatibility_date": "2026-04-11",
+  "observability": { "enabled": true },
+  "assets": { "directory": "aussieprimefarms" },
+  "compatibility_flags": ["nodejs_compat"],
+  // Only aussieprimefarms.com.au (behind the Cloudflare sign-in) may serve this site.
+  // Its custom domain is managed in the Cloudflare dashboard, so there is no "routes" key here on purpose.
+  "workers_dev": false,
+  "preview_urls": false
+}
